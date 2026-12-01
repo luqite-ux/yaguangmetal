@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 104" width="120" height="104" role="img" aria-label="Jiangsu Yaguang Metal Products Logo">
+  <g fill="#E51A1A">
+    <!-- Top triangle -->
+    <path d="M 60 6 L 86 48 Q 60 36 34 48 Z"/>
+    <!-- Center shield -->
+    <path d="M 34 54 Q 60 42 86 54 Q 82 77 60 92 Q 38 77 34 54 Z"/>
+    <!-- Left wing -->
+    <path d="M 29 56 Q 33 80 54 96 L 6 96 Z"/>
+    <!-- Right wing -->
+    <path d="M 91 56 L 114 96 L 66 96 Q 87 80 91 56 Z"/>
+  </g>
+</svg>
