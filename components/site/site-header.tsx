@@ -25,6 +25,7 @@ export function SiteHeader() {
   const openedByHoverAtRef = useRef<number>(0)
 
   useEffect(() => {
+    openedByHoverAtRef.current = 0
     setMegaOpen(false)
     setMobileOpen(false)
   }, [pathname])
@@ -33,12 +34,14 @@ export function SiteHeader() {
     if (!megaOpen) return
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        openedByHoverAtRef.current = 0
         setMegaOpen(false)
         triggerRef.current?.focus()
       }
     }
     const onPointerDown = (e: PointerEvent) => {
       if (headerRef.current && !headerRef.current.contains(e.target as Node)) {
+        openedByHoverAtRef.current = 0
         setMegaOpen(false)
       }
     }
@@ -106,7 +109,7 @@ export function SiteHeader() {
                       aria-controls="mega-menu"
                       aria-label="Toggle product categories"
                       onClick={() => {
-                        if (megaOpen && Date.now() - openedByHoverAtRef.current < 500) {
+                        if (openedByHoverAtRef.current && Date.now() - openedByHoverAtRef.current < 600) {
                           openedByHoverAtRef.current = 0
                           return
                         }
