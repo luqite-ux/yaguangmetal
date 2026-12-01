@@ -144,17 +144,17 @@ export function HeroCarousel({ banners, heroOverride }: { banners?: string[]; he
                 className="object-cover md:!object-center"
                 style={{ objectPosition: s.mobilePosition }}
               />
-              {s.tone === 'light' && (
-                <div
-                  aria-hidden
-                  className={cn(
-                    'pointer-events-none absolute inset-0',
-                    s.align === 'left'
+              <div
+                aria-hidden
+                className={cn(
+                  'pointer-events-none absolute inset-0',
+                  s.tone === 'light'
+                    ? s.align === 'left'
                       ? 'bg-neutral-950/35 sm:bg-transparent sm:bg-gradient-to-r sm:from-neutral-950/65 sm:via-neutral-950/30 sm:to-transparent'
-                      : 'bg-neutral-950/40 sm:bg-transparent sm:bg-gradient-to-l sm:from-neutral-950/65 sm:via-neutral-950/30 sm:to-transparent',
-                  )}
-                />
-              )}
+                      : 'bg-neutral-950/40 sm:bg-transparent sm:bg-gradient-to-l sm:from-neutral-950/65 sm:via-neutral-950/30 sm:to-transparent'
+                    : 'bg-white/75 sm:bg-transparent sm:bg-gradient-to-l sm:from-white/85 sm:via-white/45 sm:to-transparent',
+                )}
+              />
               <div
                 className={cn(
                   'relative mx-auto flex h-full max-w-[1320px] items-center px-5 pb-16 lg:px-8',
