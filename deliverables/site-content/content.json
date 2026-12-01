@@ -29,7 +29,7 @@
             "title": {
               "fontFamily": "site-sans",
               "fontWeight": 600,
-              "fontSizeDesktop": 58,
+              "fontSizeDesktop": 60,
               "fontSizeMobile": 36
             }
           }
@@ -38,7 +38,7 @@
           "hidden": false,
           "values": {
             "title": {
-              "en": "Jiangsu Yaguang Metal Products Co., Ltd. | Precision Stamped Metal Parts"
+              "en": "Yaguang Metal | Precision Metal Stamping OEM Since 1988"
             },
             "description": {
               "en": "OEM precision metal stamping, roll-forming, and powder-coated appliance assemblies since 1988 across 50,000 m² and 300+ machines."

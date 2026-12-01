@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "gitSha": "30628131f3fb7b1841813cf1e3a7c6f67e8e2748",
+  "gitSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701",
   "browser": "OTHER_BROWSER",
-  "checkedAt": "2026-12-01T18:07:33.010Z",
+  "checkedAt": "2026-12-01T18:23:00.267Z",
   "pageUrl": "https://yaguangmetal.vercel.app/",
   "viewports": {
     "desktop": {
@@ -98,7 +98,7 @@
       ],
       "screenshot": {
         "path": "deliverables/blueprint-evidence/home-desktop.png",
-        "sha256": "e5faea74f6df1a8cfe1862a43887a493f3e6baf6a74a93fc4845d678066e4c3f"
+        "sha256": "bef07635d8cefc1c6b68d17daa26722c7b6216bacd6dd2e1975719515e3e3e89"
       }
     },
     "mobile390": {
@@ -194,7 +194,7 @@
       ],
       "screenshot": {
         "path": "deliverables/blueprint-evidence/home-mobile-390.png",
-        "sha256": "3059002d6e937548747d75a493c019a81958ed9a6e89a544a0443cee61dd38fc"
+        "sha256": "0674b11d9092cc2f05ebeb1dcdb6752d3b465bb72e2d36611e3197e9468f60ed"
       }
     }
   }

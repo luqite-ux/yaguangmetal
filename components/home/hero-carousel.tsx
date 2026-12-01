@@ -138,7 +138,7 @@ export function HeroCarousel({ banners, heroOverride }: { banners?: string[]; he
             >
               <Image
                 src={s.src}
-                alt=""
+                alt={s.title}
                 width={1920}
                 height={800}
                 loading="eager"

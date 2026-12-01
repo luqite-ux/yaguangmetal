@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
+  "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
+  "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
+  "deploymentSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701",
+  "guardVersion": "1",
+  "check": "renewalRecovery",
+  "result": "PASS",
+  "productionVerified": true,
+  "probeDeployment": "dpl_4UyBYorw6aJMc9GiG2MpddDtAMvn",
+  "cleanDeployment": "dpl_6tjkt5Z5KUR7wbmF1nRrAkdovu67",
+  "evidence": {
+    "mode": "active",
+    "path": "/",
+    "http": 200,
+    "expiredMarker": false,
+    "brandVisible": true,
+    "location": null,
+    "verifiedAt": "2026-12-01T18:18:46.000Z"
+  },
+  "verifiedAt": "2026-12-01T18:19:18.129Z"
+}

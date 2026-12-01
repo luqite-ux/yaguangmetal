@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
+  "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
+  "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
+  "deploymentSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701",
+  "reports": [
+    {
+      "schemaVersion": 1,
+      "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
+      "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
+      "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
+      "deploymentSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701",
+      "runId": "guard-no-residue-6c0298e",
+      "ledgerRevision": 0,
+      "coverageComplete": true,
+      "resources": [],
+      "errors": [],
+      "unresolvedIntents": [],
+      "result": "NOT_APPLICABLE"
+    }
+  ]
+}

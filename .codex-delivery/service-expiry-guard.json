@@ -21,10 +21,20 @@
     "/favicon.ico",
     "static-assets"
   ],
-  "guardFiles": ["lib/service-status.ts"],
-  "integrationFiles": ["middleware.ts"],
-  "dependencyFiles": ["lib/admin-session.ts", "lib/site-content/preview-protection.ts"],
-  "expiredPageFiles": ["app/service-expired/page.tsx", "components/service-expired-page.tsx"],
+  "guardFiles": [
+    "lib/service-status.ts"
+  ],
+  "integrationFiles": [
+    "middleware.ts"
+  ],
+  "dependencyFiles": [
+    "lib/admin-session.ts",
+    "lib/site-content/preview-protection.ts"
+  ],
+  "expiredPageFiles": [
+    "app/service-expired/page.tsx",
+    "components/service-expired-page.tsx"
+  ],
   "expiredPage": "app/service-expired/page.tsx",
   "publicRoutes": [
     "/",
@@ -41,12 +51,43 @@
     "expires_on": null,
     "enforcement_enabled": false
   },
-  "productionVerified": false,
-  "productionEvidence": {},
+  "productionVerified": true,
+  "productionEvidence": {
+    "reportPath": "deliverables/service-guard-production-test.json",
+    "probeDeployment": "dpl_4UyBYorw6aJMc9GiG2MpddDtAMvn",
+    "cleanDeployment": "dpl_6tjkt5Z5KUR7wbmF1nRrAkdovu67"
+  },
   "identity": {
     "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
     "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
     "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
-    "deploymentSha": ""
+    "deploymentSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701"
+  },
+  "backendRegistration": {
+    "registered": true,
+    "guardVersion": "1",
+    "evidencePath": "deliverables/service-guard-registration.json"
+  },
+  "productionVerification": {
+    "normal": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-normal.json"
+    },
+    "simulatedExpired": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-simulatedExpired.json"
+    },
+    "renewalRecovery": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-renewalRecovery.json"
+    },
+    "adminReachable": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-adminReachable.json"
+    }
+  },
+  "testResourceCleanup": {
+    "evidencePath": "deliverables/test-resource-cleanup.json",
+    "ledgerRoot": "D:/Cursor/Grand/huanqiu-admin/deliverables/test-resource-runs-service-guard-yaguang"
   }
 }

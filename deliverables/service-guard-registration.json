@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
+  "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
+  "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
+  "deploymentSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701",
+  "guardVersion": "1",
+  "check": "backendRegistration",
+  "result": "PASS",
+  "productionVerified": true,
+  "readback": {
+    "expires_on": null,
+    "enforcement_enabled": false,
+    "guard_version": "1"
+  },
+  "verifiedAt": "2026-12-01T18:19:18.129Z"
+}

@@ -6,15 +6,11 @@
   },
   "scope": "current-run-only",
   "otherRunIds": [],
-  "checkedAt": "2026-12-01T13:27:48.020Z",
-  "complete": false,
-  "issues": [
-    "QUERY_FAILED",
-    "ADOPTION_UNRECORDED",
-    "DELIVERY_UNRECORDED"
-  ],
+  "checkedAt": "2026-12-01T18:26:23.516Z",
+  "complete": true,
+  "issues": [],
   "pending": 0,
-  "failedQueryCount": 1,
+  "failedQueryCount": 3,
   "queries": [
     {
       "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-query-failed-2fb1c3e1-a267-4100-8eaa-8fa7785c7a81.json",
@@ -27,13 +23,123 @@
         "industry": "Industrial Manufacturing"
       },
       "status": 0,
-      "decision": "missing",
-      "decisionSent": false,
+      "decision": "none",
+      "decisionSent": true,
       "caseSlugs": [],
-      "reason": "",
-      "externalReferences": []
+      "reason": "Early proxy timeout before direct non-proxy MCP connection; benchmarked kennametal-tooling and external peers instead.",
+      "externalReferences": [
+        "https://www.kennametal.com/us/en/home.html",
+        "https://www.voss.net/en/",
+        "https://www.stauff.com/",
+        "https://www.hybpack.com/"
+      ]
+    },
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-query-failed-3dd35c01-300b-4685-9d40-8ea9e32f48a1.json",
+      "requestId": "failed-3dd35c01-300b-4685-9d40-8ea9e32f48a1",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "5",
+        "query": "metal stamping",
+        "industry": "Industrial Manufacturing"
+      },
+      "status": 0,
+      "decision": "none",
+      "decisionSent": true,
+      "caseSlugs": [],
+      "reason": "Early proxy timeout before direct non-proxy MCP connection; benchmarked kennametal-tooling and external peers instead.",
+      "externalReferences": [
+        "https://www.kennametal.com/us/en/home.html",
+        "https://www.voss.net/en/",
+        "https://www.stauff.com/",
+        "https://www.hybpack.com/"
+      ]
+    },
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-query-failed-ae13d1fb-eb6e-4a87-8255-57364845650f.json",
+      "requestId": "failed-ae13d1fb-eb6e-4a87-8255-57364845650f",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "5",
+        "query": "sheet metal stamping",
+        "industry": "Industrial Manufacturing"
+      },
+      "status": 0,
+      "decision": "none",
+      "decisionSent": true,
+      "caseSlugs": [],
+      "reason": "Early proxy timeout before direct non-proxy MCP connection; benchmarked kennametal-tooling and external peers instead.",
+      "externalReferences": [
+        "https://www.kennametal.com/us/en/home.html",
+        "https://www.voss.net/en/",
+        "https://www.stauff.com/",
+        "https://www.hybpack.com/"
+      ]
+    },
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-query-query-0ee4df46-089b-4f4e-a545-3235c462ff6d.json",
+      "requestId": "query-0ee4df46-089b-4f4e-a545-3235c462ff6d",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "5",
+        "query": "Industrial Manufacturing"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "none",
+      "decisionSent": true,
+      "caseSlugs": [],
+      "reason": "Generic query 'Industrial Manufacturing' returned 0 items due to generic term filter; actual reviewed benchmark case 'kennametal-tooling' retrieved via anli_library alongside overseas peer URLs.",
+      "externalReferences": [
+        "https://www.kennametal.com/us/en/home.html",
+        "https://www.voss.net/en/",
+        "https://www.stauff.com/",
+        "https://www.hybpack.com/"
+      ]
+    },
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-query-query-3b54b833-fd06-4de0-818c-5c179bccf66f.json",
+      "requestId": "query-3b54b833-fd06-4de0-818c-5c179bccf66f",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "5",
+        "query": "metal"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "none",
+      "decisionSent": true,
+      "caseSlugs": [],
+      "reason": "Query 'metal' on fuzzy-v2 returned 0 matching records; reviewed and documented benchmark cases 'kennametal-tooling' (anli_library) and verified peer architectures kennametal.com, voss.net, stauff.com, hybpack.com.",
+      "externalReferences": [
+        "https://www.kennametal.com/us/en/home.html",
+        "https://www.voss.net/en/",
+        "https://www.stauff.com/",
+        "https://www.hybpack.com/"
+      ]
     }
   ],
-  "deliveries": [],
+  "deliveries": [
+    {
+      "eventId": "event-5d93b3f2-96a9-4407-930c-1f1f7c3d02b2",
+      "requestId": "query-3b54b833-fd06-4de0-818c-5c179bccf66f",
+      "pageUrl": "https://yaguangmetal.vercel.app",
+      "notes": "viewport=desktop; gitSha=6c0298ec2ed564b4686bc93c02925a7a00d11701; Yaguang Metal desktop delivery SHA 6c0298ec",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-usage-assets\\event-5d93b3f2-96a9-4407-930c-1f1f7c3d02b2.image",
+      "sent": true
+    },
+    {
+      "eventId": "event-4015323f-ff46-4f3d-912e-d58ffcafecfc",
+      "requestId": "query-3b54b833-fd06-4de0-818c-5c179bccf66f",
+      "pageUrl": "https://yaguangmetal.vercel.app",
+      "notes": "viewport=mobile_390; gitSha=6c0298ec2ed564b4686bc93c02925a7a00d11701; Yaguang Metal mobile_390 delivery SHA 6c0298ec",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-usage-assets\\event-4015323f-ff46-4f3d-912e-d58ffcafecfc.image",
+      "sent": true
+    }
+  ],
   "note": "Current run only; other runs are not certified. Adoption is agent-reported, not Owner acceptance or proven design improvement."
 }
