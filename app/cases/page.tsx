@@ -7,13 +7,11 @@ import { getTenantSettingsData } from '@/lib/data-loader'
 import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const override = await siteContentMetadata('/cases', 'en')
-  return {
+  return siteContentMetadata('/cases', 'en', {
     title: 'OEM Cases',
     description:
       'Cooperative OEM production programs with Haier, LG Electronics, Hisense, Midea, Samsung, Aucma, Sanyo, and Frestech across Taizhou, Huzhou, and Yangzhou plants.',
-    ...override,
-  }
+  })
 }
 
 export default async function CasesPage() {

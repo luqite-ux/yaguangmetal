@@ -4,18 +4,22 @@ import Link from 'next/link'
 import { notFound, permanentRedirect } from 'next/navigation'
 import { ArrowLeft } from 'lucide-react'
 import { getArticlesData, resolveEntryRedirectSafe } from '@/lib/data-loader'
-import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo-schema'
+import { buildArticleSchema, buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo-schema'
 import { company } from '@/lib/site'
+import { buildCanonicalAndSocialMetadata } from '@/lib/site-content/site-content'
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const articles = await getArticlesData()
   const article = articles.find((a) => a.slug === slug)
   if (!article) return {}
-  return {
+  return buildCanonicalAndSocialMetadata({
+    path: `/news/${article.slug}`,
     title: article.seoTitle || article.title,
     description: article.seoDescription || article.excerpt || article.title,
-  }
+    image: article.featuredImage || undefined,
+    type: 'article',
+  })
 }
 
 export default async function NewsDetailPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -35,12 +39,24 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
     { name: 'News', url: `${company.url}/news` },
     { name: article.title, url: `${company.url}/news/${article.slug}` },
   ])
+  const articleSchema = buildArticleSchema({
+    headline: article.title,
+    description: article.excerpt || article.seoDescription || article.title,
+    url: `${company.url}/news/${article.slug}`,
+    image: article.featuredImage || undefined,
+    datePublished: article.publishedAt || undefined,
+    dateModified: article.publishedAt || undefined,
+    authorName: company.name,
+    publisherName: company.name,
+    publisherLogo: `${company.url}/images/brand/yaguang-logo.png`,
+  })
 
   const paragraphs = article.content.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
 
   return (
     <article className="bg-white py-16 lg:py-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(articleSchema) }} />
       <div className="mx-auto max-w-[920px] px-5 lg:px-8">
         <Link href="/news" className="inline-flex items-center gap-2 text-sm text-steel hover:text-ink">
           <ArrowLeft className="size-4" aria-hidden /> All technical articles

@@ -7,13 +7,11 @@ import { getTenantSettingsData } from '@/lib/data-loader'
 import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const override = await siteContentMetadata('/about', 'en')
-  return {
+  return siteContentMetadata('/about', 'en', {
     title: 'About',
     description:
       'Jiangsu Yaguang Metal Products Co., Ltd.: precision sheet-metal stamping since 1988, 50,000 m² campus, 600 workers, 300+ presses & machines, and 6 branch divisions.',
-    ...override,
-  }
+  })
 }
 
 export default async function AboutPage() {

@@ -7,12 +7,10 @@ import { getArticlesData } from '@/lib/data-loader'
 import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const override = await siteContentMetadata('/news', 'en')
-  return {
+  return siteContentMetadata('/news', 'en', {
     title: 'News',
     description: 'Technical stamping guides, metallurgy updates, and verified announcements from Jiangsu Yaguang Metal Products Co., Ltd.',
-    ...override,
-  }
+  })
 }
 
 export default async function NewsPage() {

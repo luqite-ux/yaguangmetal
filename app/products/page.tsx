@@ -6,13 +6,11 @@ import { getCategoriesData, getProductsData } from '@/lib/data-loader'
 import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const override = await siteContentMetadata('/products', 'en')
-  return {
+  return siteContentMetadata('/products', 'en', {
     title: 'Products',
     description:
       'Twenty precision OEM stamped models across refrigerator stamped assemblies, AC & HVAC components, tubular steel furniture frames and aluminum refrigeration parts.',
-    ...override,
-  }
+  })
 }
 
 export default async function ProductsPage({

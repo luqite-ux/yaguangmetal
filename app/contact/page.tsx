@@ -6,12 +6,10 @@ import { getTenantSettingsData } from '@/lib/data-loader'
 import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const override = await siteContentMetadata('/contact', 'en')
-  return {
+  return siteContentMetadata('/contact', 'en', {
     title: 'Contact',
     description: 'Contact Jiangsu Yaguang Metal Products Co., Ltd. in Taizhou, Jiangsu for OEM stamping quotations.',
-    ...override,
-  }
+  })
 }
 
 export default async function ContactPage() {

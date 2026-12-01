@@ -54,14 +54,14 @@
   "productionVerified": true,
   "productionEvidence": {
     "reportPath": "deliverables/service-guard-production-test.json",
-    "probeDeployment": "dpl_4UyBYorw6aJMc9GiG2MpddDtAMvn",
-    "cleanDeployment": "dpl_6tjkt5Z5KUR7wbmF1nRrAkdovu67"
+    "probeDeployment": "dpl_Ep2tv3BEy2f41dQeLxPU2MCc1tWb",
+    "cleanDeployment": "dpl_CyGYiaA2BgMDitpHz4shQy92pCSC"
   },
   "identity": {
     "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
     "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
     "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
-    "deploymentSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701"
+    "deploymentSha": "f09b9748c22494f863905943d1c7aeb707255d86"
   },
   "backendRegistration": {
     "registered": true,

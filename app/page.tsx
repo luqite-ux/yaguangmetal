@@ -14,7 +14,11 @@ import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site
 import { siteTypographyStyle } from '@/lib/site-content/typography'
 
 export async function generateMetadata() {
-  return siteContentMetadata('/', 'en')
+  return siteContentMetadata('/', 'en', {
+    title: 'Yaguang Metal | Precision Metal Stamping OEM Since 1988',
+    description:
+      'OEM precision metal stamping, roll-forming, and powder-coated appliance assemblies since 1988 across 50,000 m² and 300+ machines.',
+  })
 }
 
 export default async function HomePage() {

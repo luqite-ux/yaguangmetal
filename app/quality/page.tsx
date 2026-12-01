@@ -7,13 +7,11 @@ import { getTenantSettingsData } from '@/lib/data-loader'
 import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const override = await siteContentMetadata('/quality', 'en')
-  return {
+  return siteContentMetadata('/quality', 'en', {
     title: 'Quality & Certificates',
     description:
       'ISO 9001, RoHS, national production permits, credit honors, salt-spray testing laboratory, and 17 verified supplier certificates.',
-    ...override,
-  }
+  })
 }
 
 const checkpoints = [

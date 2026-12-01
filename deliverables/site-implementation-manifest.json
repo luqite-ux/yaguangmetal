@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "gitSha": "6c0298ec2ed564b4686bc93c02925a7a00d11701",
+  "gitSha": "f09b9748c22494f863905943d1c7aeb707255d86",
   "routes": [
     "/",
     "/products",
@@ -99,7 +99,7 @@
       "selector": "#hero-carousel",
       "visibleTitle": "Establish 1988 precision metal stamping authority with 3 untouched factory/product banners and immediate procurement entry",
       "sourceFile": "components/home/hero-carousel.tsx",
-      "sourceHash": "29f0db3b1200fdb178260902e66ed7c071aa3bebacb19ee0f6db1c4747707bdb",
+      "sourceHash": "bba78d89ceaa43213f03eba269d17017ca7b03bc3e40c116992b5daf09758d8b",
       "desktopVisible": true,
       "mobile390Visible": true
     },
@@ -183,6 +183,6 @@
   },
   "browserEvidence": {
     "path": "deliverables/blueprint-evidence/final-browser-evidence.json",
-    "sha256": "cd6f305597d8535ea22727d5222869ec427aed0eee5c24aabb5ac43532a21b9d"
+    "sha256": "93fabbc61f010d6f151b9582a2ec3dd46da89df2b86bad302e259b816ca2bf7f"
   }
 }

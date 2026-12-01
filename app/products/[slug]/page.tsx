@@ -7,6 +7,7 @@ import { ProductGallery } from '@/components/product/product-gallery'
 import { ProductImage } from '@/components/product/product-image'
 import { company } from '@/lib/site'
 import { buildB2BProductSchema, buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo-schema'
+import { buildCanonicalAndSocialMetadata } from '@/lib/site-content/site-content'
 import {
   formatDimsCm,
   formatDimsMm,
@@ -29,12 +30,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = getProduct(slug, products)
   if (!p) return {}
   const seoOverride = settings.productSeoOverrides?.[slug]
-  return {
-    title: seoOverride?.title || p.name,
-    description:
-      seoOverride?.description ||
-      `${p.name}: ${formatDimsCm(p)}, ${formatWeight(p.weightG)}. ${p.overview || 'OEM stamped part from Jiangsu Yaguang Metal Products.'}`,
-  }
+  const title = seoOverride?.title || p.name
+  const description =
+    seoOverride?.description ||
+    `${p.name}: ${formatDimsCm(p)}, ${formatWeight(p.weightG)}. ${p.overview || 'OEM stamped part from Jiangsu Yaguang Metal Products.'}`
+  return buildCanonicalAndSocialMetadata({
+    path: `/products/${p.slug}`,
+    title,
+    description,
+    image: p.images[0],
+  })
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
