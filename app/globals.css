@@ -93,12 +93,15 @@
     -webkit-mask-image: radial-gradient(ellipse 72% 68% at 50% 52%, #000 52%, transparent 100%);
     mask-image: radial-gradient(ellipse 72% 68% at 50% 52%, #000 52%, transparent 100%);
   }
-  .hq-typo {
-    font-size: var(--hq-font-size-mobile, inherit);
+  .hq-typo[style*="--hq-font-size-mobile"] {
+    font-size: var(--hq-font-size-mobile);
   }
   @media (min-width: 1024px) {
-    .hq-typo {
-      font-size: var(--hq-font-size-desktop, var(--hq-font-size-mobile, inherit));
+    .hq-typo[style*="--hq-font-size-desktop"] {
+      font-size: var(--hq-font-size-desktop);
+    }
+    .hq-typo[style*="--hq-font-size-mobile"]:not([style*="--hq-font-size-desktop"]) {
+      font-size: var(--hq-font-size-mobile);
     }
   }
 }

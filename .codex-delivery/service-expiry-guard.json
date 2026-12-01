@@ -24,7 +24,7 @@
   "guardFiles": ["lib/service-status.ts"],
   "integrationFiles": ["middleware.ts"],
   "dependencyFiles": ["lib/admin-session.ts", "lib/site-content/preview-protection.ts"],
-  "expiredPageFiles": ["app/service-expired/page.tsx"],
+  "expiredPageFiles": ["app/service-expired/page.tsx", "components/service-expired-page.tsx"],
   "expiredPage": "app/service-expired/page.tsx",
   "publicRoutes": [
     "/",
