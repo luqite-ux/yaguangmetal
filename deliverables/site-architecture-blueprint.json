@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "templateFamily": "oem-fabrication",
+  "navigation": [
+    {
+      "label": "Home",
+      "route": "/",
+      "level": 0,
+      "source": "B2B standard explicit Home anchor",
+      "referencePeer": "kennametal.com"
+    },
+    {
+      "label": "Products",
+      "route": "/products",
+      "level": 0,
+      "source": "XLSX 产品信息 20 products / 4 series",
+      "referencePeer": "voss.net"
+    },
+    {
+      "label": "Refrigerator Stamped Assemblies",
+      "route": "/products?category=refrigerator-stamped-assemblies",
+      "level": 1,
+      "source": "Refrigerator accessories--001 (10 SKUs)",
+      "referencePeer": "stauff.com"
+    },
+    {
+      "label": "AC & HVAC Components",
+      "route": "/products?category=ac-hvac-components",
+      "level": 1,
+      "source": "air-conditioner parts--002 (8 SKUs)",
+      "referencePeer": "stauff.com"
+    },
+    {
+      "label": "Aluminum Refrigeration Components",
+      "route": "/products?category=aluminum-refrigeration-components",
+      "level": 1,
+      "source": "Refrigerator accessories--004 (1 SKU)",
+      "referencePeer": "stauff.com"
+    },
+    {
+      "label": "Tubular Steel Furniture Frames",
+      "route": "/products?category=tubular-steel-furniture-frames",
+      "level": 1,
+      "source": "tables and chairs--003 (1 SKU)",
+      "referencePeer": "stauff.com"
+    },
+    {
+      "label": "OEM Cases",
+      "route": "/cases",
+      "level": 0,
+      "source": "PPTX Slides 17-24 cooperative brand part programs",
+      "referencePeer": "kennametal.com"
+    },
+    {
+      "label": "Quality & Certificates",
+      "route": "/quality",
+      "level": 0,
+      "source": "PPTX Slides 13-16 & 25-27 QC labs + 17 certs",
+      "referencePeer": "voss.net"
+    },
+    {
+      "label": "About & Facilities",
+      "route": "/about",
+      "level": 0,
+      "source": "PPTX Slides 4-12 6 branches + equipment + molds",
+      "referencePeer": "kennametal.com"
+    },
+    {
+      "label": "FAQ",
+      "route": "/faq",
+      "level": 0,
+      "source": "XLSX FAQ问题 rows 4-29 (26 items)",
+      "referencePeer": "kennametal.com"
+    },
+    {
+      "label": "Contact & RFQ",
+      "route": "/contact",
+      "level": 0,
+      "source": "XLSX 企业资料 + formal info@yaguangmetal.com",
+      "referencePeer": "voss.net"
+    }
+  ],
+  "productTaxonomy": [
+    {
+      "customerProduct": "10 Refrigerator Steel Stamped Components (Backplate, Bottom Plate, Chassis, Reinforcing Bracket, Beams, Door Shell, Compressor Cover)",
+      "category": "Refrigerator Stamped Assemblies",
+      "route": "/products?category=refrigerator-stamped-assemblies",
+      "source": "产品信息!A4:H13"
+    },
+    {
+      "customerProduct": "8 AC & HVAC Stamped Assemblies (Outdoor Chassis, Control Boxes, Duct Partitions, Condenser End Plate, Top Cover)",
+      "category": "AC & HVAC Components",
+      "route": "/products?category=ac-hvac-components",
+      "source": "产品信息!A15:H22"
+    },
+    {
+      "customerProduct": "Aluminum Defrost Drip Tray (0.5–1.5 mm Aluminum Alloy)",
+      "category": "Aluminum Refrigeration Components",
+      "route": "/products?category=aluminum-refrigeration-components",
+      "source": "产品信息!A26:H26"
+    },
+    {
+      "customerProduct": "Indoor-Outdoor Cold-Rolled Steel Chair Frame (1.2–2.0 mm Tube)",
+      "category": "Tubular Steel Furniture Frames",
+      "route": "/products?category=tubular-steel-furniture-frames",
+      "source": "产品信息!A24:H24"
+    }
+  ],
+  "homepageSections": [
+    {
+      "sectionId": "hero-carousel",
+      "type": "hero",
+      "purpose": "Establish 1988 precision metal stamping authority with 3 untouched factory/product banners and immediate procurement entry",
+      "informationGain": "3 distinct safe-area hero slides covering manufacturing scale (1988, 50,000 m2), coil-to-part stamping process, and RoHS/ISO quality control",
+      "factSource": "banner背景图/1,2,3.jpg + PPTX Slides 4-6",
+      "contentType": "carousel-hero",
+      "cta": "Explore Products",
+      "desktopStrategy": "Full-width 600px clamp carousel with alternate left/right high-contrast copy over clean safe areas",
+      "mobile390Strategy": "Compact 420px banner with clear headline, concise summary, and visible CTA button",
+      "referencePeers": [
+        "kennametal.com",
+        "stauff.com"
+      ],
+      "componentDecision": "selected"
+    },
+    {
+      "sectionId": "configurator-3d",
+      "type": "content",
+      "purpose": "Deliver interactive business-driven procedural Three.js sheet-metal stamping configurator with real procurement parameters linked to RFQ",
+      "informationGain": "3/4 isometric 4-step stamping sequence (Slitting -> Stamping -> CNC Punch/Hem -> Coating) + live Sheet Gauge (0.3-2.0mm) & Part Profile/Finish configurator driving 3D view + Inquire button",
+      "factSource": "产品信息 rows 4-26 gauge/finish specs & hybpack interaction pattern",
+      "contentType": "threejs-interactive-demo",
+      "cta": "Inquire with Current Configuration",
+      "desktopStrategy": "Two-column pure #ffffff feathered WebGL stage (right) paired with 4-step progress strip & 2 parameter selectors (left)",
+      "mobile390Strategy": "Compact stacked 3D viewport above parameter selectors and immediate Inquire button with SVG fallback",
+      "referencePeers": [
+        "voss.net"
+      ],
+      "componentDecision": "no-match"
+    },
+    {
+      "sectionId": "manufacturing-footprint",
+      "type": "content",
+      "purpose": "Prove enterprise production capacity across 6 specialized facilities and 4 workshop departments",
+      "informationGain": "50,000 m2 land, 600 employees, 20+ R&D engineers, 300+ machines, 5 stamping + 1 slitting/leveling + 1 mold + 1 powder-coating workshops, 6 branch plants",
+      "factSource": "PPTX Slides 4-5 + 公司/*.jpeg",
+      "contentType": "metrics-and-workshops",
+      "cta": "Tour Facilities & Equipment",
+      "desktopStrategy": "Airy editorial metric strip with asymmetrical factory exterior & robotic stamping line media",
+      "mobile390Strategy": "2x2 metric grid followed by stacked workshop breakdown",
+      "referencePeers": [
+        "kennametal.com"
+      ],
+      "componentDecision": "selected"
+    },
+    {
+      "sectionId": "featured-products",
+      "type": "content",
+      "purpose": "Enable buyers to compare stamped steel and aluminum assemblies across all 4 product series with exact engineering metrics",
+      "informationGain": "Filterable showcase across Refrigerator, AC/HVAC, Aluminum & Furniture Steel series showing real thickness (0.27-2.0mm), ±0.2-0.3mm tolerance, MOQ 500 pcs & quote basket action",
+      "factSource": "产品信息!A4:H26 + 产品（修改）/*.jpg",
+      "contentType": "filterable-product-grid",
+      "cta": "Inspect Full 20-Model Catalog",
+      "desktopStrategy": "4-column clean white square 2000px studio image cards with monospace spec badges and Quick Quote trigger",
+      "mobile390Strategy": "Single-column or compact 2-up scannable product cards with clear title & spec summary",
+      "referencePeers": [
+        "stauff.com",
+        "voss.net"
+      ],
+      "componentDecision": "selected"
+    },
+    {
+      "sectionId": "oem-case-programs",
+      "type": "content",
+      "purpose": "Showcase real Tier-1 appliance OEM cooperative brands, annual supply share, and application scenarios",
+      "informationGain": "Verified OEM parts programs and share metrics for LG, Haier, Hisense (Huzhou AC & Yangzhou Refrig.), Midea, Samsung, Aucma, Sanyo, and Frestech",
+      "factSource": "PPTX Slides 17-24",
+      "contentType": "oem-cases-gallery",
+      "cta": "Explore All OEM Case Programs",
+      "desktopStrategy": "Partner filter ribbon + curated real stamped component case cards linked to /cases",
+      "mobile390Strategy": "Scrollable partner chips + stacked OEM program cards",
+      "referencePeers": [
+        "kennametal.com",
+        "voss.net"
+      ],
+      "componentDecision": "no-match"
+    },
+    {
+      "sectionId": "tooling-qc-metrology",
+      "type": "content",
+      "purpose": "Demonstrate 200T-630T press capacity, in-house mold shop, and ISO/RoHS inspection instrumentation",
+      "informationGain": "200T/250T/315T/400T/500T/630T presses, automatic roll-forming, in-house mold maintenance Kanban, plus salt spray, tensile, gloss, and optical testing lab",
+      "factSource": "PPTX Slides 7-16 + 公司/主要设备 & 检测设备及仪器",
+      "contentType": "capability-split-gallery",
+      "cta": "View Inspection Laboratory",
+      "desktopStrategy": "Two-tab workshop equipment & QC laboratory showcase with clean captions",
+      "mobile390Strategy": "Clean vertical capability cards with swipeable photo thumbnails",
+      "referencePeers": [
+        "kennametal.com"
+      ],
+      "componentDecision": "selected"
+    },
+    {
+      "sectionId": "certificates-trust",
+      "type": "content",
+      "purpose": "Individually display every official certificate, production license, and Tier-1 client commendation plaque",
+      "informationGain": "Individual crisp display of CQM ISO 9001 CN+EN certificates, National Industrial Production License, AAA credit certificates, and LG/Samsung/Midea/Frestech plaques with lightbox",
+      "factSource": "PPTX Slides 25-27 image138..154",
+      "contentType": "certificate-lightbox-grid",
+      "cta": "View All 17 Certificates & Awards",
+      "desktopStrategy": "Structured 4-to-5 column individual card gallery opening high-res lightbox without cropping text",
+      "mobile390Strategy": "2-column tap-to-zoom individual certificate cards",
+      "referencePeers": [
+        "stauff.com"
+      ],
+      "componentDecision": "no-match"
+    },
+    {
+      "sectionId": "oem-workflow-faq",
+      "type": "content",
+      "purpose": "Answer pre-qualification OEM questions on MOQ 500 pcs, 30-day samples, tooling, and QC response without warranty policy violations",
+      "informationGain": "4-step OEM ordering workflow (Drawing -> Mold -> 30-day Sample -> 30-day Mass Delivery) paired with interactive FAQ groups covering real XLSX rows 4-29",
+      "factSource": "XLSX FAQ问题!A4:D29",
+      "contentType": "workflow-and-accordion",
+      "cta": "View Full 26 Procurement FAQs",
+      "desktopStrategy": "Split 1/3 OEM workflow steps + 2/3 grouped accordion questions",
+      "mobile390Strategy": "Compact stacked step pills above full-width expandable FAQ accordion",
+      "referencePeers": [
+        "kennametal.com"
+      ],
+      "componentDecision": "selected"
+    },
+    {
+      "sectionId": "rfq-conversion",
+      "type": "content",
+      "purpose": "Convert qualified engineering and procurement visitors with a configurator-bound RFQ form and mandatory 4-digit CAPTCHA",
+      "informationGain": "Live prefill from 3D Configurator & Quote Tray, explicit MOQ 500 pcs target, 4-digit image CAPTCHA (captchaScope=home-rfq), and verified contact channels (info@yaguangmetal.com, +86 17768606618)",
+      "factSource": "XLSX 企业资料 + policy CAPTCHA contract",
+      "contentType": "rfq-form-and-contact",
+      "cta": "Submit OEM Inquiry",
+      "desktopStrategy": "Two-column contact summary card + clean structured RFQ form with prefilled configuration box",
+      "mobile390Strategy": "Single-column touch-friendly RFQ form with visible CAPTCHA challenge",
+      "referencePeers": [
+        "voss.net",
+        "kennametal.com"
+      ],
+      "componentDecision": "no-match"
+    }
+  ]
+}

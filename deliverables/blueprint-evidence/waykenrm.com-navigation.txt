@@ -1,0 +1,2 @@
+Observed live DOM navigation on https://waykenrm.com/: Home | Services | Solutions | Industries | Resources | About | GET A QUOTE
+Captured from peer-wayken-home.json

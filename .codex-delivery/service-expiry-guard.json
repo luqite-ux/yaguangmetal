@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "guardVersion": "1",
+  "guardFiles": ["lib/service-status.ts"],
+  "integrationFiles": ["middleware.ts"],
+  "dependencyFiles": ["lib/admin-session.ts", "lib/site-content/preview-protection.ts"],
+  "expiredPage": "app/service-expired/page.tsx",
+  "publicRoutes": [
+    "/",
+    "/products",
+    "/products/rear-backplate-assembly",
+    "/cases",
+    "/quality",
+    "/about",
+    "/faq",
+    "/news",
+    "/contact"
+  ],
+  "safeDefaults": {
+    "expires_on": null,
+    "enforcement_enabled": false
+  },
+  "productionVerified": false,
+  "productionEvidence": {},
+  "identity": {
+    "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
+    "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
+    "environmentId": "",
+    "deploymentSha": ""
+  }
+}

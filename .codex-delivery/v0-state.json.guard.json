@@ -1,0 +1,22 @@
+{
+  "attempts": [
+    {
+      "id": "36eda87c-6a90-46b5-8804-715f0f69d9ae",
+      "fingerprint": "d300e7e763a7659cd3a843a1eb42186195e36471e5b40efef0aad95850c597e7",
+      "purpose": "initial",
+      "scope": [
+        "complete multi-route B2B site"
+      ],
+      "missing_files": [],
+      "chat_id": "nuKxzlUEc6i",
+      "sent_at": "2026-12-01T13:31:20.657Z",
+      "pending": false,
+      "reserved_usd": 7,
+      "cost_usd": 1.3117366,
+      "message_id": "DzmqfogxJ7gLB5HwztcbnKeSfYRhqT3c",
+      "received_at": "2026-12-01T13:31:31.935Z",
+      "reconciled_at": "2026-12-01T14:02:33.252Z"
+    }
+  ],
+  "legacy_recovery_count": 0
+}

@@ -1,0 +1,73 @@
+{
+  "id": "peer-voss-products",
+  "requested_url": "https://www.voss.net/en/products/",
+  "kind": "peer",
+  "status": 200,
+  "final_url": "https://www.voss.net/en/products/",
+  "title": "Our products | VOSS | VOSS",
+  "bodyBg": "rgb(255, 254, 251)",
+  "bodyFont": "\"Helvetica neue LT Pro\", sans-serif",
+  "h1Text": "Products and innovations made by VOSS",
+  "h1Font": "\"Helvetica neue LT Pro\", sans-serif",
+  "h1Size": "64px",
+  "navCount": 15,
+  "navSample": [
+    {
+      "text": "Skip main navigation",
+      "href": "#content"
+    },
+    {
+      "text": "DE",
+      "href": "/de/produkte/"
+    },
+    {
+      "text": "EN",
+      "href": "/en/products/"
+    },
+    {
+      "text": "Downloads",
+      "href": "/en/downloads/"
+    },
+    {
+      "text": "CAD",
+      "href": "/en/cad/"
+    },
+    {
+      "text": "Find a sales partner",
+      "href": "/en/find-a-sales-partner/"
+    },
+    {
+      "text": "DE",
+      "href": "/de/produkte/"
+    },
+    {
+      "text": "EN",
+      "href": "/en/products/"
+    },
+    {
+      "text": "Industry solutions",
+      "href": "/en/industry-solutions/"
+    },
+    {
+      "text": "All Industries",
+      "href": "/en/industry-solutions/"
+    },
+    {
+      "text": "Automobile",
+      "href": "/en/industry-solutions/industry/automobile/"
+    },
+    {
+      "text": "Mobile machinery",
+      "href": "/en/industry-solutions/industry/mobile-machinery/"
+    }
+  ],
+  "h2Sample": [
+    "Our system expertise is your added value",
+    "Your system partner for fluid management"
+  ],
+  "canvasCount": 0,
+  "imgCount": 9,
+  "textExcerpt": "Skip main navigation Search Downloads CAD Find a sales partner EN Industry solutions All Industries Automobile Mobile machinery Stationary machinery Agricultural technology Rail vehicle technology Marine and offshore Energy generation and storage Energy infrastructure Data Centers Products All categories Ready-to-install lines Modules Quick connect systems Tube couplings Valves Sensors Measuring couplings Manifolds and in-line connectors Pre-assembly devices and tools Company About us Expertise Responsibility and sustainability For suppliers Locations News & Know-how News Press Know-how Career Career at VOSS Vacancies What we do What we stand for Career opportunities Professionals Students and graduates Pupils and apprentices All about applying Contact Contact Homepage Products Products and innovations made by VOSS As a system partner for fluid management, we offer you customized connect",
+  "screenshot": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\blueprint-evidence\\peer-voss-products.png",
+  "screenshot_sha256": "b27fca7563977a7499ff2f3e1a8a5b3f77bd67488e187ebf0fe01202f6922cf0"
+}

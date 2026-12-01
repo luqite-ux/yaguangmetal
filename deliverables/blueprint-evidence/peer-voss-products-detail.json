@@ -1,0 +1,136 @@
+{
+  "id": "peer-voss-products-detail",
+  "url": "https://www.voss.net/en/products/",
+  "status": 200,
+  "title": "Our products | VOSS | VOSS",
+  "navs": [
+    {
+      "text": "Skip main navigation",
+      "href": "#content"
+    },
+    {
+      "text": "DE",
+      "href": "/de/produkte/"
+    },
+    {
+      "text": "EN",
+      "href": "/en/products/"
+    },
+    {
+      "text": "Downloads",
+      "href": "/en/downloads/"
+    },
+    {
+      "text": "CAD",
+      "href": "/en/cad/"
+    },
+    {
+      "text": "Find a sales partner",
+      "href": "/en/find-a-sales-partner/"
+    },
+    {
+      "text": "DE",
+      "href": "/de/produkte/"
+    },
+    {
+      "text": "EN",
+      "href": "/en/products/"
+    },
+    {
+      "text": "Industry solutions",
+      "href": "/en/industry-solutions/"
+    },
+    {
+      "text": "All Industries",
+      "href": "/en/industry-solutions/"
+    },
+    {
+      "text": "Automobile",
+      "href": "/en/industry-solutions/industry/automobile/"
+    },
+    {
+      "text": "Mobile machinery",
+      "href": "/en/industry-solutions/industry/mobile-machinery/"
+    },
+    {
+      "text": "Stationary machinery",
+      "href": "/en/industry-solutions/industry/stationary-machinery/"
+    },
+    {
+      "text": "Agricultural technology",
+      "href": "/en/industry-solutions/industry/agricultural-technology/"
+    },
+    {
+      "text": "Rail vehicle technology",
+      "href": "/en/industry-solutions/industry/rail-vehicle-technology/"
+    },
+    {
+      "text": "Marine and offshore",
+      "href": "/en/industry-solutions/industry/marine-and-offshore/"
+    },
+    {
+      "text": "Energy generation and storage",
+      "href": "/en/industry-solutions/industry/energy-generation-and-storage/"
+    },
+    {
+      "text": "Energy infrastructure",
+      "href": "/en/industry-solutions/industry/energy-infrastructure/"
+    },
+    {
+      "text": "Data Centers",
+      "href": "/en/data-center-liquid-cooling/"
+    },
+    {
+      "text": "Products",
+      "href": "/en/products/"
+    },
+    {
+      "text": "All categories",
+      "href": "/en/products/"
+    },
+    {
+      "text": "Ready-to-install lines",
+      "href": "/en/products/productcategory/ready-to-install-lines"
+    },
+    {
+      "text": "Modules",
+      "href": "/en/products/productcategory/modules/"
+    },
+    {
+      "text": "Quick connect systems",
+      "href": "/en/products/productcategory/quick-connect-systems/"
+    },
+    {
+      "text": "Tube couplings",
+      "href": "/en/products/productcategory/tube-couplings/"
+    },
+    {
+      "text": "Valves",
+      "href": "/en/products/productcategory/valves/"
+    },
+    {
+      "text": "Sensors",
+      "href": "/en/products/productcategory/sensors/"
+    },
+    {
+      "text": "Measuring couplings",
+      "href": "/en/products/productcategory/measuring-couplings/"
+    },
+    {
+      "text": "Manifolds and in-line connectors",
+      "href": "/en/products/productcategory/manifolds-and-in-line-connectors/"
+    },
+    {
+      "text": "Pre-assembly devices and tools",
+      "href": "/en/products/productcategory/pre-assembly-devices-and-tools/"
+    }
+  ],
+  "headings": [
+    "Products and innovations made by VOSS",
+    "Our system expertise is your added value",
+    "Your system partner for fluid management"
+  ],
+  "text": "Skip main navigation Search Downloads CAD Find a sales partner EN Industry solutions All Industries Automobile Mobile machinery Stationary machinery Agricultural technology Rail vehicle technology Marine and offshore Energy generation and storage Energy infrastructure Data Centers Products All categories Ready-to-install lines Modules Quick connect systems Tube couplings Valves Sensors Measuring couplings Manifolds and in-line connectors Pre-assembly devices and tools Company About us Expertise Responsibility and sustainability For suppliers Locations News & Know-how News Press Know-how Career Career at VOSS Vacancies What we do What we stand for Career opportunities Professionals Students and graduates Pupils and apprentices All about applying Contact Contact Homepage Products Products and innovations made by VOSS As a system partner for fluid management, we offer you customized connection solutions and perfectly coordinated system components. Our products are available worldwide and are manufactured to the highest quality standards. Our system expertise is your added value From individual components to ready-to-install line concepts and supplementary system components - every sin",
+  "screenshot": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\blueprint-evidence\\peer-voss-products-detail.png",
+  "screenshot_sha256": "dbbf14548f19822bc8bd23d3a6382308f2f9ab73ebe4a6dc8d644a16bd5413d7"
+}

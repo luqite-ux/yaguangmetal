@@ -1,9 +1,10 @@
 import type { MetadataRoute } from 'next'
-import { products } from '@/lib/products'
+import { getArticlesData, getProductsData } from '@/lib/data-loader'
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = 'https://yaguangmetal.com'
   const lastModified = new Date()
+  const [products, articles] = await Promise.all([getProductsData(), getArticlesData()])
 
   const staticRoutes = ['', '/products', '/cases', '/quality', '/about', '/faq', '/news', '/contact']
 
@@ -19,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: 'weekly' as const,
       priority: 0.7,
+    })),
+    ...articles.map((article) => ({
+      url: `${base}/news/${article.slug}`,
+      lastModified: article.publishedAt ? new Date(article.publishedAt) : lastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
     })),
   ]
 }

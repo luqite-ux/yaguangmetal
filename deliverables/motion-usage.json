@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "queries": [
+    {
+      "query": "hover",
+      "at": "2026-12-01T12:47:20.093Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-hover-motion",
+        "original-cta-motion"
+      ]
+    },
+    {
+      "query": "content",
+      "at": "2026-12-01T13:10:44.482Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": []
+    }
+  ],
+  "decision": "undecided",
+  "items": []
+}

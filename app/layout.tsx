@@ -1,10 +1,7 @@
 import type { Metadata } from 'next'
 import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google'
 import { QuoteProvider } from '@/components/quote/quote-provider'
-import { QuoteTray } from '@/components/quote/quote-tray'
-import { SiteHeader } from '@/components/site/site-header'
-import { SiteFooter } from '@/components/site/site-footer'
-import { RfqSection } from '@/components/rfq/rfq-section'
+import { ChromeShell } from '@/components/site/chrome-shell'
 import { AnalyticsListener } from '@/components/site/analytics-listener'
 import { company } from '@/lib/site'
 import { buildOrganizationAndWebsiteSchema, serializeJsonLd } from '@/lib/seo-schema'
@@ -71,11 +68,7 @@ export default function RootLayout({
         />
         <QuoteProvider>
           <AnalyticsListener />
-          <SiteHeader />
-          <main>{children}</main>
-          <RfqSection />
-          <SiteFooter />
-          <QuoteTray />
+          <ChromeShell>{children}</ChromeShell>
         </QuoteProvider>
         {tenantId && (
           <script

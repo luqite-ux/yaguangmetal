@@ -1,0 +1,47 @@
+{
+  "customer_key": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal",
+  "team_id": "team_v0pxRIIzSUGJleUTRNSz6GS4",
+  "checked_at": "2026-12-01T13:51:13.542Z",
+  "billing": {
+    "complete": true,
+    "source": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\.codex-delivery\\v0-usage.json",
+    "total_usd": 1.3117366,
+    "chat_ids": [
+      "nuKxzlUEc6i"
+    ],
+    "reconciled_attempt_ids": [
+      "36eda87c-6a90-46b5-8804-715f0f69d9ae"
+    ]
+  },
+  "request": {
+    "purpose": "source_recovery",
+    "scope": [
+      "app/page.tsx",
+      "components/site-header.tsx",
+      "components/site-footer.tsx",
+      "components/hero-carousel.tsx",
+      "components/configurator-3d.tsx",
+      "components/catalog-showcase.tsx",
+      "components/oem-trust-sections.tsx",
+      "components/rfq-section.tsx"
+    ],
+    "estimated_usd": 5
+  },
+  "source": {
+    "inspection": "incomplete",
+    "download_verified": true,
+    "empty_verified": false,
+    "version_id": "b_TfSyWXVXYGU",
+    "local_repair_possible": false,
+    "missing_files": [
+      "app/page.tsx",
+      "components/site-header.tsx",
+      "components/site-footer.tsx",
+      "components/hero-carousel.tsx",
+      "components/configurator-3d.tsx",
+      "components/catalog-showcase.tsx",
+      "components/oem-trust-sections.tsx",
+      "components/rfq-section.tsx"
+    ]
+  }
+}

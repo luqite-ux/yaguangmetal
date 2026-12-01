@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "fontFamilies": [
+    {
+      "key": "site-sans",
+      "label": "Plus Jakarta Sans"
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "path": "/",
+      "label": "Homepage",
+      "modules": [
+        {
+          "key": "hero",
+          "type": "hero",
+          "label": "Primary homepage banner",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "eyebrow",
+              "type": "text",
+              "label": "Eyebrow",
+              "localized": true,
+              "required": true,
+              "maxLength": 90
+            },
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Primary heading",
+              "localized": true,
+              "required": true,
+              "maxLength": 120,
+              "typography": {
+                "fontFamilies": [
+                  "site-sans"
+                ],
+                "fontWeights": [
+                  500,
+                  600,
+                  700
+                ],
+                "fontSize": {
+                  "min": 32,
+                  "max": 68
+                },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 600,
+                  "fontSizeDesktop": 58,
+                  "fontSizeMobile": 36
+                }
+              }
+            },
+            {
+              "key": "body",
+              "type": "textarea",
+              "label": "Banner description",
+              "localized": true,
+              "required": true,
+              "maxLength": 360
+            },
+            {
+              "key": "primary_label",
+              "type": "text",
+              "label": "Primary button",
+              "localized": true,
+              "required": true,
+              "maxLength": 50
+            },
+            {
+              "key": "secondary_label",
+              "type": "text",
+              "label": "Secondary button",
+              "localized": true,
+              "required": true,
+              "maxLength": 50
+            }
+          ]
+        },
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Homepage SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "SEO title",
+              "localized": true,
+              "required": true,
+              "maxLength": 90
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "SEO description",
+              "localized": true,
+              "required": true,
+              "maxLength": 180
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

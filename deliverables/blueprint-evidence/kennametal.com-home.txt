@@ -1,0 +1,37 @@
+{
+  "id": "peer-kennametal-home",
+  "url": "https://www.kennametal.com/us/en/home.html",
+  "status": 200,
+  "title": "Kennametal | Solutions for the Most Demanding Industries",
+  "navs": [
+    {
+      "text": "Sign In",
+      "href": "https://mrwrewards.urewards.com/login"
+    }
+  ],
+  "headings": [
+    "Metal Cutting",
+    "Holemaking",
+    "Turning",
+    "Solid End Milling",
+    "Tool Holders & Adapters",
+    "Indexable Milling",
+    "Small Parts & Swiss Type",
+    "Earth Cutting & Wear Solutions",
+    "Construction",
+    "Carbide Wear Parts",
+    "Mining",
+    "Boron Nitride Solutions",
+    "Conforma Clad Coatings",
+    "Additive Manufacturing",
+    "Quick Access",
+    "Contact Sales",
+    "Catalogs",
+    "New Products",
+    "Collaboration Space",
+    "Smart Manufacturing Integrations"
+  ],
+  "text": "US (EN) (833) 893-1514 Chat with an Expert Contact Sign In Take your manufacturing to the next level! See Promotions Loading METAL CUTTING Holemaking Turning Solid End Milling Tool Holders & Adapters Indexable Milling Small Parts & Swiss Type EARTH CUTTING & WEAR SOLUTIONS Construction Carbide Wear Parts Mining Boron Nitride Solutions Conforma Clad Coatings Additive Manufacturing QUICK ACCESS Contact Sales Catalogs New Products Collaboration Space Smart Manufacturing Integrations Find a Distributor WHY CREATE AN ACCOUNT? UNLOCK YOUR FULL TOOLING POTENTIAL—CREATE YOUR FREE ACCOUNT TODAY! See product price and availability Create and manage your tooling solutions and projects Get recommended solutions based on your project requirements Add your machines to view compatible tooling and specific machining data Collaborate with your team Business accounts can easily create and manage quotes and orders, configure custom tooling and utilize Quick Order features Create Account CREATE. COLLABORATE. INNOVATE. Build tooling solutions, interact with 3D models, download digital assets Organize your projects, solutions and machines in one place Get recommended tooling solutions by providing your ",
+  "screenshot": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\blueprint-evidence\\peer-kennametal-home.png",
+  "screenshot_sha256": "3afe7464aeb23d1da256569b0fc813b4d204564c989557dceb420186780f3211"
+}

@@ -1,0 +1,2 @@
+Observed live DOM navigation on https://www.kennametal.com/us/en/home.html: Products | Industries | Services | Resources | Contact
+Captured from peer-kennametal-home.json

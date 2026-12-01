@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { notFound } from 'next/navigation'
-import { ArrowLeft } from 'lucide-react'
+import { notFound, permanentRedirect } from 'next/navigation'
+import { ArrowLeft, CheckCircle2 } from 'lucide-react'
 import { AddToQuoteButton } from '@/components/product/add-to-quote-button'
+import { ProductGallery } from '@/components/product/product-gallery'
 import { ProductImage } from '@/components/product/product-image'
 import { company } from '@/lib/site'
 import { buildB2BProductSchema, buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo-schema'
@@ -13,52 +14,68 @@ import {
   getProduct,
   getSeries,
   materialLabels,
-  products,
+  products as staticProducts,
   productsInSeries,
 } from '@/lib/products'
+import { getCategoriesData, getProductsData, getTenantSettingsData, resolveEntryRedirectSafe } from '@/lib/data-loader'
 
 export function generateStaticParams() {
-  return products.map((p) => ({ slug: p.slug }))
+  return staticProducts.map((p) => ({ slug: p.slug }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
-  const p = getProduct(slug)
+  const [products, settings] = await Promise.all([getProductsData(), getTenantSettingsData()])
+  const p = getProduct(slug, products)
   if (!p) return {}
+  const seoOverride = settings.productSeoOverrides?.[slug]
   return {
-    title: p.name,
-    description: `${p.name}: ${formatDimsCm(p)}, ${formatWeight(p.weightG)}. OEM stamped part from Jiangsu Yaguang Metal Products.`,
+    title: seoOverride?.title || p.name,
+    description:
+      seoOverride?.description ||
+      `${p.name}: ${formatDimsCm(p)}, ${formatWeight(p.weightG)}. ${p.overview || 'OEM stamped part from Jiangsu Yaguang Metal Products.'}`,
   }
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const p = getProduct(slug)
-  if (!p) notFound()
-  const s = getSeries(p.series)
-  const related = productsInSeries(p.series).filter((r) => r.slug !== p.slug).slice(0, 3)
+  const [products, categories] = await Promise.all([getProductsData(), getCategoriesData()])
+  const p = getProduct(slug, products)
+  if (!p) {
+    const redirected = await resolveEntryRedirectSafe('product', slug)
+    if (redirected && redirected !== slug) {
+      permanentRedirect(`/products/${redirected}`)
+    }
+    notFound()
+  }
+  const s = getSeries(p.series, categories)
+  const related = productsInSeries(p.series, products).filter((r) => r.slug !== p.slug).slice(0, 3)
 
-  const rows: [string, string][] = [
-    ['Series', s.title],
-    ['Material', materialLabels[p.material]],
-    ['Dimensions (L x W x H)', formatDimsCm(p)],
-    ['Dimensions in millimeters', formatDimsMm(p)],
-    ['Unit weight', formatWeight(p.weightG)],
-    ['Dimensional tolerance', p.tolerance ?? '±0.2–0.3 mm'],
-    ...(p.tube ? ([['Tube wall thickness', p.tube]] as [string, string][]) : []),
-    ['Process', s.process],
-    ['Minimum order quantity', '500 pcs'],
-    ['Quality check', 'Order-based technical inspection & outgoing quality verification'],
-  ]
+  const rows: [string, string][] = p.specsMap
+    ? Object.entries(p.specsMap)
+    : [
+        ...(p.model ? ([['Model code', p.model]] as [string, string][]) : []),
+        ['Series', s.title],
+        ['Material', materialLabels[p.material]],
+        ['Dimensions (L × W × H)', `${formatDimsCm(p)} (${formatDimsMm(p)})`],
+        ['Unit weight', formatWeight(p.weightG)],
+        ...(p.thickness ? ([['Thickness gauge', p.thickness]] as [string, string][]) : []),
+        ['Dimensional tolerance', p.tolerance ?? '±0.2–0.3 mm'],
+        ...(p.tube ? ([['Tube wall thickness', p.tube]] as [string, string][]) : []),
+        ['Process', p.process || s.process],
+        ...(p.finish ? ([['Surface & finish', p.finish]] as [string, string][]) : []),
+        ['Minimum order quantity', p.moq ?? '500 pcs'],
+        ['Quality verification', 'ISO 9001, RoHS, first-article CMM & outgoing batch inspection'],
+      ]
 
   const productSchema = buildB2BProductSchema({
     name: p.name,
-    sku: p.slug.toUpperCase(),
+    sku: p.model || p.slug.toUpperCase(),
     url: `${company.url}/products/${p.slug}`,
-    image: `${company.url}${p.image || s.image || '/images/products/ref-backplate.jpg'}`,
+    image: p.image,
     brandName: company.short,
     manufacturerName: company.name,
-    description: `${p.name} — ${s.blurb}`,
+    description: p.overview || `${p.name} — ${s.blurb}`,
     category: s.title,
     additionalProperty: rows.map(([name, value]) => ({ name, value })),
   })
@@ -77,23 +94,22 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <ArrowLeft className="size-4" aria-hidden /> All products
         </Link>
 
-        <div className="mt-8 grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-20">
-          <ProductImage
-            product={p}
-            sizes="(min-width:1024px) 700px, 100vw"
-            priority
-            className="aspect-square rounded-lg border border-hairline lg:aspect-[4/3]"
-          />
+        <div className="mt-8 grid gap-12 lg:grid-cols-[1.08fr_1fr] lg:gap-20">
+          <ProductGallery images={p.images?.length ? p.images : [p.image]} name={p.name} />
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-brand">{s.short}</p>
+            <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.18em]">
+              <span className="text-brand">{s.short}</span>
+              {p.model && <span className="text-steel">· {p.model}</span>}
+            </div>
             <h1 className="mt-3 text-balance text-4xl font-semibold leading-[1.08] tracking-tight lg:text-5xl">{p.name}</h1>
-            <p className="mt-5 text-base leading-relaxed text-steel">{s.blurb}</p>
+            <p className="mt-5 text-base leading-relaxed text-steel">{p.overview || s.blurb}</p>
+
             <div className="mt-8 flex flex-wrap gap-3">
               <AddToQuoteButton slug={p.slug} name={p.name} variant="full" />
               {p.configuratorPart && (
                 <Link
                   href="/#configurator-3d"
-                  className="inline-flex h-12 items-center rounded-full border border-slate-300 px-7 text-sm font-medium hover:border-ink"
+                  className="inline-flex h-12 items-center rounded-full border border-neutral-300 px-7 text-sm font-medium hover:border-ink"
                 >
                   Open in 3D configurator
                 </Link>
@@ -113,6 +129,31 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 ))}
               </tbody>
             </table>
+
+            {p.features?.length ? (
+              <div className="mt-8 border-t border-hairline pt-6">
+                <h2 className="font-mono text-xs uppercase tracking-[0.14em] text-steel">Engineering highlights</h2>
+                <ul className="mt-4 space-y-2.5 text-sm text-ink">
+                  {p.features.map((feat) => (
+                    <li key={feat} className="flex items-start gap-2.5">
+                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+
+            {p.applications?.length ? (
+              <div className="mt-6 flex flex-wrap items-center gap-2 border-t border-hairline pt-6">
+                <span className="mr-1 font-mono text-[11px] uppercase tracking-[0.14em] text-steel">Applications:</span>
+                {p.applications.map((app) => (
+                  <span key={app} className="rounded-full border border-hairline bg-white px-3 py-1 text-xs text-ink">
+                    {app}
+                  </span>
+                ))}
+              </div>
+            ) : null}
           </div>
         </div>
 

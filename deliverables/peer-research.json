@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "customerIndustry": "Precision Sheet Metal Stamping & Appliance Subassemblies OEM",
+  "products": [
+    "Refrigerator Backplates, Base Chassis & Structural Beams",
+    "AC Outdoor Base Chassis, Condenser End Plates & Electrical Enclosures",
+    "Aluminum Alloy Defrost Drip Trays",
+    "Cold-Rolled Steel Chair Frames"
+  ],
+  "targetBuyers": [
+    "Appliance OEM Sourcing Managers",
+    "HVAC R&D Mechanical Engineers",
+    "Industrial Enclosure Procurement Directors"
+  ],
+  "peers": [
+    {
+      "url": "https://www.kennametal.com/us/en/home.html",
+      "normalizedDomain": "kennametal.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "United States",
+        "sourceUrl": "https://www.kennametal.com/us/en/about-us.html",
+        "whyCompetitor": "Leading US industrial metalwork & precision hardware components manufacturer (anli score 90) with clear Products/Industries/Services taxonomy and engineering RFQ path"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.kennametal.com/us/en/home.html",
+          "observation": "Inspected rendered 1440px homepage DOM & screenshot (peer-kennametal-home.json)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/kennametal.com-home.txt",
+            "sha256": "510585d239d7333521f595f422e326ad61260f1b5d5a9894621dd8ac162105e0"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.kennametal.com/us/en/home.html",
+          "observation": "Inspected top-level navigation links and category hierarchy (5 primary nodes)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/kennametal.com-navigation.txt",
+            "sha256": "f90ccc4ef4f4a0d181ea7a75b9bd16ea1fb2378f139b79ac40f8ee56b88b5d02"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.kennametal.com/us/en/products.html",
+          "observation": "Inspected product taxonomy and fabrication specification flow (peer-kennametal-products.json)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/kennametal.com-products.txt",
+            "sha256": "389d6dc8f508dc7b6c56f99839ffcb5db552f0c975966b5bbe746db0628863fd"
+          }
+        }
+      ],
+      "homeSections": [
+        "hero-industrial-value",
+        "metal-cutting-solutions",
+        "earth-cutting-wear-solutions",
+        "quick-access-hub",
+        "smart-manufacturing",
+        "engineering-support"
+      ],
+      "navigation": [
+        "Products",
+        "Industries",
+        "Services",
+        "Resources",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Metal Cutting",
+        "Earth Cutting & Wear",
+        "Carbide Wear Parts",
+        "Additive Manufacturing"
+      ],
+      "adopt": [
+        "Clear category-first nav separating Products, Industries, and Engineering Services",
+        "Technical catalog quick-access and application-led discovery",
+        "High-legibility contrast across header search & catalog links"
+      ],
+      "reject": [
+        "Heavy dark hero banner slab before category preview",
+        "Account creation / ecommerce loyalty gating before RFQ contact"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.kennametal.com/us/en/home.html",
+          "observation": "Verified HTTP 200 live render and screenshot in deliverables/blueprint-evidence/peer-kennametal-home.png"
+        }
+      ]
+    },
+    {
+      "url": "https://www.voss.net/en/",
+      "normalizedDomain": "voss.net",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "Germany",
+        "sourceUrl": "https://www.voss.net/en/company/",
+        "whyCompetitor": "European industrial metal component system partner (designScore 92) organized around product families and OEM engineering buyers"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.voss.net/en/",
+          "observation": "Inspected rendered 1440px homepage DOM & screenshot (peer-voss-home.json)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/voss.net-home.txt",
+            "sha256": "2a88130294425a302739ae0b3ac87dbcbdea97383e929341d7e12d332abb4a6b"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.voss.net/en/",
+          "observation": "Inspected top-level navigation links and category hierarchy (5 primary nodes)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/voss.net-navigation.txt",
+            "sha256": "b493ba1d276bf7f42f4ac91eea094d896bd729b831a52e126f0fbca61526544f"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.voss.net/en/",
+          "observation": "Inspected product taxonomy and fabrication specification flow (peer-voss-products.json)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/voss.net-products.txt",
+            "sha256": "03b45ff6bb5301a9b635aad3a4726e149cd764cf4ba72035bf5568f4f4f021b4"
+          }
+        }
+      ],
+      "homeSections": [
+        "split-hero-partner",
+        "application-pillars",
+        "innovation-highlights",
+        "product-highlights",
+        "technical-resources",
+        "company-expertise",
+        "locations-footprint",
+        "updates"
+      ],
+      "navigation": [
+        "Industry solutions",
+        "Products",
+        "Company",
+        "News & Know-how",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "System Components",
+        "Ready-to-Install Assemblies",
+        "Custom Modules",
+        "Technical Data"
+      ],
+      "adopt": [
+        "Restrained high-contrast industrial typography",
+        "Dual product-family and industry-scenario discovery paths",
+        "Dedicated downloads/engineering knowledge separation"
+      ],
+      "reject": [
+        "Corporate purple gradient washes inside product hero",
+        "Conglomerate-heavy multi-tier career/subsidiary navigation"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.voss.net/en/",
+          "observation": "Verified HTTP 200 live render and screenshot in deliverables/blueprint-evidence/peer-voss-home.png"
+        }
+      ]
+    },
+    {
+      "url": "https://stauff.com/en/",
+      "normalizedDomain": "stauff.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "Germany",
+        "sourceUrl": "https://stauff.com/en/about-stauff",
+        "whyCompetitor": "Global industrial hardware manufacturer (designScore 88) pairing part-number specification catalogs with engineering RFQ workflows"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://stauff.com/en/",
+          "observation": "Inspected rendered 1440px homepage DOM & screenshot (peer-stauff-home.json)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/stauff.com-home.txt",
+            "sha256": "deb8ab1680c5ad5ab54daa3dfdcfcb17c51a6eb9ca00c9d446f67dc5848c6e1e"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://stauff.com/en/",
+          "observation": "Inspected top-level navigation links and category hierarchy (6 primary nodes)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/stauff.com-navigation.txt",
+            "sha256": "e31bea6ebe22f6ca21fd186baad640571a61e029d4d7173476448cdc8a997b66"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://stauff.com/en/category",
+          "observation": "Inspected product taxonomy and fabrication specification flow (peer-stauff-products.json)",
+          "checkedAt": "2026-12-01T13:25:55.548Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/stauff.com-products.txt",
+            "sha256": "27f013a22457d2892dde97a0dfc6fddad9a26fb22bfa1c60dd5e346aa7a1b215"
+          }
+        }
+      ],
+      "homeSections": [
+        "hero-solutions-carousel",
+        "port-to-port-overview",
+        "category-trio",
+        "application-sectors",
+        "company-90s-metrics",
+        "quality-advantages",
+        "updates"
+      ],
+      "navigation": [
+        "Products and Services",
+        "Components",
+        "Systems",
+        "Services",
+        "About STAUFF",
+        "News"
+      ],
+      "productTaxonomy": [
+        "Components",
+        "Assemblies",
+        "Engineering Services"
+      ],
+      "adopt": [
+        "Clear Components vs Assemblies vs Engineering Services grouping",
+        "Structured specification tables & part-number lookup ergonomics"
+      ],
+      "reject": [
+        "Regional popup modal interruption on load",
+        "E-commerce cart/checkout flows instead of B2B OEM RFQ workflow"
+      ],
+      "evidence": [
+        {
+          "url": "https://stauff.com/en/",
+          "observation": "Verified HTTP 200 live render and screenshot in deliverables/blueprint-evidence/peer-stauff-home.png"
+        }
+      ]
+    }
+  ],
+  "designAndInteractiveReferences": [
+    {
+      "url": "https://antigravity.google/",
+      "role": "Light clean modern tech aesthetic, generous whitespace, high-legibility grotesk scale, clean above-the-fold typography",
+      "copiedElements": "NONE — zero copy, brand, imagery, or text reused"
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "role": "Restrained technical typography rhythm and structured section progression on solid neutral ground (strictly excluding dark theme)",
+      "copiedElements": "NONE — zero copy, brand, imagery, or text reused"
+    },
+    {
+      "url": "https://www.hybpack.com/",
+      "role": "Interactive business procedural Three.js showcase mechanics: 3/4 isometric cycle step bar + 2 real-time procurement inputs updating 3D geometry/fitment + Configure-to-RFQ button",
+      "copiedElements": "NONE — strictly adapted to sheet-metal stamping process on pure #ffffff light background with feathered edges, zero dark blue background"
+    }
+  ],
+  "caseIntake": []
+}

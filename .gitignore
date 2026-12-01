@@ -19,6 +19,12 @@ yarn-error.log*
 # env files
 .env*
 
+# local temporary delivery binaries (keep small manifests & service-expiry-guard.json tracked)
+.codex-delivery/source/
+.codex-delivery/clean-r2-media/
+.codex-delivery/clean-media-cjk-previews/
+.codex-delivery/clean-media-cjk-report.json
+
 # vercel
 .vercel
 

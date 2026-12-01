@@ -2,20 +2,27 @@ import type { Metadata } from 'next'
 import { Mail, MapPin, Phone } from 'lucide-react'
 import { SectionHeading } from '@/components/site/section-heading'
 import { company } from '@/lib/site'
+import { getTenantSettingsData } from '@/lib/data-loader'
+import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
-export const metadata: Metadata = {
-  title: 'Contact',
-  description: 'Contact Jiangsu Yaguang Metal Products Co., Ltd. in Taizhou, Jiangsu for OEM stamping quotations.',
+export async function generateMetadata(): Promise<Metadata> {
+  const override = await siteContentMetadata('/contact', 'en')
+  return {
+    title: 'Contact',
+    description: 'Contact Jiangsu Yaguang Metal Products Co., Ltd. in Taizhou, Jiangsu for OEM stamping quotations.',
+    ...override,
+  }
 }
 
-const items = [
-  { icon: Mail, label: 'Email', value: company.email, href: `mailto:${company.email}` },
-  { icon: Phone, label: 'Phone / WhatsApp', value: company.phone, href: company.phoneHref },
-  { icon: MapPin, label: 'Factory address', value: company.address },
-]
+export default async function ContactPage() {
+  const [settings, snapshot] = await Promise.all([getTenantSettingsData(), getSiteContentSafe('en')])
+  const items = [
+    { icon: Mail, label: 'Email', value: settings.email, href: `mailto:${settings.email}` },
+    { icon: Phone, label: 'Telephone / Mobile', value: settings.phone, href: `tel:${settings.phone.replace(/[^+\d]/g, '')}` },
+    { icon: MapPin, label: 'Factory address', value: settings.address || company.address },
+  ]
 
-export default function ContactPage() {
-  return (
+  const body = (
     <div className="bg-white py-16 lg:py-24">
       <div className="mx-auto max-w-[1320px] px-5 lg:px-8">
         <SectionHeading
@@ -42,4 +49,6 @@ export default function ContactPage() {
       </div>
     </div>
   )
+
+  return snapshot ? <div data-hq-content-version={snapshot.version}>{body}</div> : body
 }

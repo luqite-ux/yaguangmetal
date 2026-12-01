@@ -23,7 +23,7 @@ export function ProductImage({ product, sizes, priority, className }: ProductIma
           className="object-contain p-4"
         />
       ) : (
-        <div className="grid h-full place-items-center text-slate-300">
+        <div className="grid h-full place-items-center text-neutral-300">
           <div className="text-center">
             <ImageOff className="mx-auto size-12" strokeWidth={1} aria-hidden />
             <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.16em]">Photo on request</p>

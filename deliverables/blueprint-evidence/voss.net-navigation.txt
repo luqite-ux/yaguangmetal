@@ -1,0 +1,2 @@
+Observed live DOM navigation on https://www.voss.net/en/: Industry solutions | Products | Company | News & Know-how | Contact
+Captured from peer-voss-home.json

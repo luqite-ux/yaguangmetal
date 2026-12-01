@@ -1,0 +1,64 @@
+Build a complete, high-craft Next.js (App Router, Tailwind CSS) B2B OEM manufacturing website for **Jiangsu Yaguang Metal Products Co., Ltd.** (`yaguangmetal.com`), a precision sheet-metal stamping and appliance hardware manufacturer founded in 1988.
+
+## STRICT VISUAL & INTERACTIVE DESIGN DIRECTION (OWNER MANDATE)
+1. **Overall Palette & Aesthetic**:
+   - **Bright, crisp, modern high-tech pure white (`#FFFFFF`) canvas** across body, sections, product cards, category cards, and 3D stage. **Strictly NO dark or black overall theme.** **Strictly NO cool-blue/tint full-page background washes** below the header/hero; use architectural whitespace (`#FFFFFF` primary ground, subtle hairline borders `#E2E8F0`, deep charcoal-navy ink `#0F172A`, muted slate `#475569`, brand logo crimson `#DC1E1E`, machined steel gray accents).
+   - Reference generous layout rhythm and modern clean tech restraint inspired by clean editorial benchmarks (never copying any reference brand, text, or imagery). Avoid rigid boxy CSS card walls; rely on crisp spacing, clean hairlines, monospace dimensional specs, and purposeful asymmetry.
+
+2. **Hero Carousel (All 3 Customer Banners Untouched)**:
+   - Use **all 3 attached real factory/precision banners** verbatim inside a 3-slide Hero Carousel with Previous/Next buttons + dot indicators and clean ~580–600px desktop height:
+     - Slide 1 (`banner/1.jpg`): Copy aligned **LEFT** in crisp white over the open dark dusk sky (keep factory bays on right uncovered). Headline: "Precision Metal Stamping Since 1988". CTA: "Explore Products" -> `/products`.
+     - Slide 2 (`banner/2.jpg`): Copy aligned **RIGHT** in crisp white over dark steel space (keep steel coils & parts on left uncovered). Headline: "End-to-End Coil Slitting, Stamping & Powder Coating". CTA: "Launch 3D Configurator" -> `#configurator-3d`.
+     - Slide 3 (`banner/3.jpg`): Bright silver caliper & metal blocks on left -> Copy aligned **RIGHT** using **dark `#0F172A` high-contrast typography** directly on bright silver-white space (**NO dark/gray overlay filter over Slide 3**). Headline: "ISO 9001 & RoHS Verified Stamping Quality". CTA: "View Quality & Certificates" -> `/quality`.
+
+3. **Procedural Three.js Interactive 3D Business Configurator (`#configurator-3d`, inspired by functional B2B industrial interaction)**:
+   - Build a genuine, pure procedural **Three.js** interactive **Sheet-Metal Progressive Stamping & Structural Assembly** viewer in the core technology band immediately below the Hero (**strictly NO abstract particle blobs, glowing spheres, or decorative grids**).
+   - **3/4 Isometric 4-Step Progressive Cycle** with clickable progress strip & Replay:
+     - `01 Coil Slitting & Blank Leveling` -> flat galvanized/aluminum sheet blank enters
+     - `02 200T–630T Rib & Louver Stamping` -> structural ribs & cooling louvers extrude in 3D
+     - `03 CNC Punching & Edge Hemming` -> mounting holes & 90° structural flanges fold upward
+     - `04 Electrostatic Coating & OQC Sweep` -> finish shader updates cleanly with inspection pass
+   - **Two Real Procurement Controls**:
+     1. **Part Series / Profile Selector**: Switch real Yaguang geometries: *Compressor Cover Plate (688 x 197 x 6 mm)*, *AC Outdoor Base Chassis (790 x 317 x 37 mm)*, *Aluminum Defrost Drip Tray (630 x 100 x 75 mm)* + real Finish selector (*Galvanized Steel*, *High-Gloss White Coat*, *Matte Black Powder Coat*, *Brushed Aluminum*).
+     2. **Sheet Gauge / Thickness Slider (`0.3 mm – 2.0 mm`)**: Dynamically adjusts 3D plate extrusion thickness and updates the live press tonnage fitment readout (*200T–315T High-Speed Line* vs *400T–630T Deep-Draw Line*, tolerance `±0.2–0.3 mm`, MOQ `500 pcs`).
+   - **"Inquire with Current Configuration" Button**: Smooth-scrolls to `#rfq-form` and pre-fills part profile, sheet thickness (mm), finish, and MOQ `500 pcs` into the inquiry message automatically.
+   - **Visual Integration & Performance Fallback**: Light-mode studio key/rim directional light casting soft shadow onto `#FFFFFF` floor, edges smoothly feathered via CSS `mask-image: radial-gradient(...)` with zero visible canvas border box. Include instant clean architectural SVG blueprint preview while WebGL initializes and automatic graceful static fallback when WebGL is unavailable or `prefers-reduced-motion: reduce` is active.
+
+4. **Header, Navigation & Architecture**:
+   - Sticky crisp `#FFFFFF` header featuring the official red 3-piece geometric triangle **Logo linking to `/`** with `object-contain` preserving natural ratio.
+   - Top nav links: **Home** (`/`), **Products** (`/products` with hover/click 4-category visual Mega-Menu + mobile accordion), **OEM Cases** (`/cases`), **Quality & Certificates** (`/quality`), **About** (`/about`), **FAQ** (`/faq`), **Contact** (`/contact`), plus pill button **Request Quote** (`#rfq-form`).
+
+5. **Authentic Product Catalog, OEM Cases, Certificates & Compliance (100% Real Customer Data)**:
+   - **4 Product Series (20 Canonical Models)** + Material filter (*Galvanized & Cold-Rolled Steel* vs *Aluminum Alloy*), Quote Basket multi-select tray, and full specification tables on `/products` and `/products/[slug]`:
+     - *Refrigerator Stamped Assemblies (10)*: Rear Backplate Assembly (152.2x68.9x4.5 cm, 3000 g), Bottom Steel Plate Assembly (90.3x23.9x65.2 cm, 3000 g), Refrigerator Chassis Assembly (89.5x20.0x3.5 cm, 2100 g), Stamped Reinforcing Bracket (56.0x7.0x2.0 cm, 430 g), Lower Beam (90.2x11.9x4.7 cm, 1389 g), Door Vertical Mullion Beam (91.4x4.0x1.1 cm, 430 g), Outer Door Shell Panel (62.6x54.7x2.8 cm, 2368 g), Upper Front Beam (88.3x6.2x4.9 cm, 1045 g), Middle Front Mullion Beam (89.8x6.6x5.5 cm, 1265 g), Compressor Cover Plate (68.8x19.7x0.6 cm, 311 g).
+     - *AC & HVAC Components (8)*: AC Outdoor Base Chassis Assembly (79.0x31.7x3.7 cm, 2183 g), AC Perforated Partition & Enclosure (32.5x23.0x9.5 cm, 590 g), AC Control Box Housing (33.0x24.5x10.0 cm, 600 g), AC Air-Duct Partition Assembly (52.5x27.0x43.0 cm, 1670 g), Condenser Tube-Sheet End Plate (30.5x8.5x1.0 cm, 140 g, ±0.2 mm), Sealed Control Box Housing (19.6x10.3x9.5 cm, 244 g), Integrated Riveted Partition Shroud (50.8x23.2x12.6 cm, 545 g), Exhaust Hood & Top Cover Plate (80.0x25.8x2.9 cm, 1270 g).
+     - *Tubular Steel Furniture Frames (1)*: Indoor-Outdoor Cold-Rolled Steel Chair Frame (43.0x37.0x73.0 cm, 3201 g, tube 1.2–2.0 mm).
+     - *Aluminum Refrigeration Components (1)*: Aluminum Defrost Drip Tray (63.0x10.0x7.5 cm, 80 g).
+   - **Verified Company Scale**: Founded **1988**, **50,000 m²** campus, **600 workers**, **20+ R&D engineers**, **300+ metal processing machines** (including 200T–630T stamping presses, automated roll-forming, coil slitting, powder coating), **5 stamping workshops + 1 steel coil slitting/leveling workshop + 1 mold workshop + 1 powder-coating workshop**, and **6 affiliated plants** (Taizhou HQ, Qingdao Branch, Jiangsu Xincheng Electrical General Factory, Huzhou Huixing Metal Products, Yangzhou Branch, Xincheng Logistics).
+   - **OEM Cases Module (`/cases` + Home preview)**: Showcase cooperative Tier-1 OEM programs and annual supply scale: **LG Electronics**, **Haier**, **Hisense** (Huzhou AC & Yangzhou Refrigerator), **Midea**, **Samsung**, **Aucma**, **Sanyo**, **Frestech**.
+   - **Individual Certificates & Partner Honors Showcase (`/quality` + Home band)**: Showcase every certificate and award card individually with click-to-zoom modal (CQM ISO 9001 CN+EN, Industrial Production License, AAA Credit honors, LG/Samsung/Midea/Frestech plaques & trophies).
+   - **RFQ Inquiry Forms & CAPTCHA**: Include Company, Email, Phone/WhatsApp, Configured Specs / Selected Products, Quantities, Drawing Notes, and a **4-digit Image Verification Code (CAPTCHA)** input with refresh button.
+   - **CRITICAL PROHIBITIONS**:
+     - Storefront in **100% clean English** (NO Chinese text anywhere).
+     - **STRICTLY ZERO occurrences of "warranty", "warranties", "guarantee", "guaranteed"** anywhere in headlines, specs, FAQs, or footer! Use neutral phrasing like "Order-based technical inspection & outgoing quality verification".
+     - Footer copyright must read exactly: Copyright © 2026 Jiangsu Yaguang Metal Products Co., Ltd. All rights reserved.
+     - Official contact: `info@yaguangmetal.com`, `+86 17768606618`, `Bianbei Village, Yuxi Town, Jiangyan District, Taizhou, Jiangsu Province, China`. Zero invented social media icons.
+
+## VERIFIED CUSTOMER VISUAL ASSETS (ATTACHED R2 HTTPS URLS)
+- [logo] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/brand/yaguang-logo.png
+- [logo_svg] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/brand/yaguang-logo.svg
+- [banner_1] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/banner/1.jpg
+- [banner_2] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/banner/2.jpg
+- [banner_3] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/banner/3.jpg
+- [product_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ref-backplate.jpg
+- [product_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ref-chassis.jpg
+- [product_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ref-door-shell.jpg
+- [product_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ac-chassis.jpg
+- [product_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ac-control-box.jpg
+- [product_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/alu-drip-tray.jpg
+- [factory_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/factory/hq-gate.jpg
+- [factory_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/factory/robotic-stamping-line.png
+- [cert_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/quality/iso9001-en.jpg
+- [qc_rep] https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/quality/salt-spray-lab.jpg
+
+Return a full multi-page Next.js App Router frontend with clean modular TypeScript components (`/`, `/products`, `/products/[slug]`, `/cases`, `/quality`, `/about`, `/faq`, `/contact`) and responsive desktop (1440px) + mobile (390px) parity.

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "sourceIntegrityResult": "PASS",
+  "sourceAttachmentsResult": "PASS",
+  "archivePath": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\.codex-delivery\\source\\yaguangmetal-v0-source.zip",
+  "archiveBytes": 16906429,
+  "archiveSha256": "319a7408f832749d2225634e530b9802c02f53eaf7544ded37e84cfbe95fd130",
+  "versionId": "b_viQgX0GKocU",
+  "chatId": "nuKxzlUEc6i",
+  "projectId": "EVW3cMYlwyA",
+  "verifiedAt": "2026-12-01T14:02:33.252Z",
+  "routes": [
+    {
+      "file": "app/page.tsx",
+      "bytes": 504,
+      "sha256": "00bfc95a9f4e376656c998f737aa41d571d204fd08f4828d5d123e779b9cda5e"
+    },
+    {
+      "file": "app/products/page.tsx",
+      "bytes": 1243,
+      "sha256": "3189d133ad7a0bf1ad337a77491a42e9490a9b4677af9cb59296b74bb4549a55"
+    },
+    {
+      "file": "app/products/[slug]/page.tsx",
+      "bytes": 4896,
+      "sha256": "febd2fef93dd7dcc0b36744a24279f4db7f96e569206149d5afbdda630dbe2a5"
+    },
+    {
+      "file": "app/cases/page.tsx",
+      "bytes": 2741,
+      "sha256": "a3a877833836c546587c983059255e3a63991a198508c091c0682227d949757e"
+    },
+    {
+      "file": "app/quality/page.tsx",
+      "bytes": 4383,
+      "sha256": "fe09ed26e4bf58538adb47e2050f94078578a20aae4bc5122728dad18f0d0c38"
+    },
+    {
+      "file": "app/about/page.tsx",
+      "bytes": 4705,
+      "sha256": "cb3929e2cbf8af60b027d73c7618e1bc55de65d0514c79f87dde75dd5908afd6"
+    },
+    {
+      "file": "app/faq/page.tsx",
+      "bytes": 3124,
+      "sha256": "2ba0779a0f103d060d2b11c644ebd28b1927f536a572971c6f153ada85e78e50"
+    },
+    {
+      "file": "app/contact/page.tsx",
+      "bytes": 1883,
+      "sha256": "9fa0a33f0c780e6d9c9dad4b596b6d7cd5d02dfd39ca3934a303c2e6ef45a1d2"
+    },
+    {
+      "file": "app/layout.tsx",
+      "bytes": 2644,
+      "sha256": "5b1a0bd1573fc4bb5480a3a6a4729de19b810c428f2f34ee008e02e361f71648"
+    },
+    {
+      "file": "components/configurator/stamping-scene.tsx",
+      "bytes": 15719,
+      "sha256": "dc4b6003cbcd4227a8cbb439650cb6ea75ea561a1bf46be782d15c1c6797a197"
+    },
+    {
+      "file": "components/configurator/configurator.tsx",
+      "bytes": 14392,
+      "sha256": "f6b80ab511c8843b74cad54c7f189dd9330f48bb44542ad0159fffd6f4303331"
+    },
+    {
+      "file": "components/home/hero-carousel.tsx",
+      "bytes": 8892,
+      "sha256": "0ac7a7064db77b9ee528852aea4185d69fc82320641c4032d02c01f4e8f37587"
+    },
+    {
+      "file": "components/site/site-header.tsx",
+      "bytes": 10628,
+      "sha256": "07d321dca207e663f0f9c50fd4630512539b1833cc2fe241cbcb0b936563141d"
+    },
+    {
+      "file": "components/site/site-footer.tsx",
+      "bytes": 3583,
+      "sha256": "433832ec9c1620ad3826e5e44ab73f94456f78dba70c5cad205bde8f69fc60b6"
+    }
+  ],
+  "attachments": [
+    {
+      "key": "logo",
+      "file": "public/images/brand/yaguang-logo.png",
+      "inputSha256": "3ad60c83bff695f31e91a813ffa5ce4396a2f5f82160092c76467fbbf7d5501f",
+      "actualSha256": "3ad60c83bff695f31e91a813ffa5ce4396a2f5f82160092c76467fbbf7d5501f",
+      "match": true
+    },
+    {
+      "key": "banner_1",
+      "file": "public/images/banner/1.jpg",
+      "inputSha256": "c12b49f22f4ee6a61caf3bf8f2db7f0a40fee955f3f1aa16aa2cf6a1787b58dc",
+      "actualSha256": "c12b49f22f4ee6a61caf3bf8f2db7f0a40fee955f3f1aa16aa2cf6a1787b58dc",
+      "match": true
+    },
+    {
+      "key": "banner_2",
+      "file": "public/images/banner/2.jpg",
+      "inputSha256": "835ae7fd2eaf67b1d30dc1611113e5754a22303125329562cfa5b0639cbce322",
+      "actualSha256": "835ae7fd2eaf67b1d30dc1611113e5754a22303125329562cfa5b0639cbce322",
+      "match": true
+    },
+    {
+      "key": "banner_3",
+      "file": "public/images/banner/3.jpg",
+      "inputSha256": "a774a9b8bb82628ea6d88b5b4c3bce23866c7d526f9216d71e5e89bd813067a3",
+      "actualSha256": "a774a9b8bb82628ea6d88b5b4c3bce23866c7d526f9216d71e5e89bd813067a3",
+      "match": true
+    },
+    {
+      "key": "ref-backplate.jpg",
+      "file": "public/images/products/ref-backplate.jpg",
+      "inputSha256": "ff260bab89b0fdb26b8dc1c497dba3308bbab21ad576cd123e73c8b35f80ec1b",
+      "actualSha256": "ff260bab89b0fdb26b8dc1c497dba3308bbab21ad576cd123e73c8b35f80ec1b",
+      "match": true
+    },
+    {
+      "key": "ref-chassis.jpg",
+      "file": "public/images/products/ref-chassis.jpg",
+      "inputSha256": "045dcaa27e8f8463aff540ca19fef27a9ea6eed8103cbb71494db0b8a36a54f1",
+      "actualSha256": "045dcaa27e8f8463aff540ca19fef27a9ea6eed8103cbb71494db0b8a36a54f1",
+      "match": true
+    },
+    {
+      "key": "ref-door-shell.jpg",
+      "file": "public/images/products/ref-door-shell.jpg",
+      "inputSha256": "d79e1299f1ac03a64d04ca01f5bec8b4214bafc387be010d872ef0d4b82f6b77",
+      "actualSha256": "d79e1299f1ac03a64d04ca01f5bec8b4214bafc387be010d872ef0d4b82f6b77",
+      "match": true
+    },
+    {
+      "key": "ac-chassis.jpg",
+      "file": "public/images/products/ac-chassis.jpg",
+      "inputSha256": "fd82989a6e13c21129a13b499355dcccbd64ddca6109733897df17d68061b180",
+      "actualSha256": "fd82989a6e13c21129a13b499355dcccbd64ddca6109733897df17d68061b180",
+      "match": true
+    },
+    {
+      "key": "ac-control-box.jpg",
+      "file": "public/images/products/ac-control-box.jpg",
+      "inputSha256": "b3a5d75b4187d1e30911a7040eaeb14dc6913f9654423e27bcdf13521ef37af6",
+      "actualSha256": "b3a5d75b4187d1e30911a7040eaeb14dc6913f9654423e27bcdf13521ef37af6",
+      "match": true
+    },
+    {
+      "key": "alu-drip-tray.jpg",
+      "file": "public/images/products/alu-drip-tray.jpg",
+      "inputSha256": "fa8e7dc003a212cf909fd1c43f6cb1e4d491be18684f7239949fab723c26d5f7",
+      "actualSha256": "fa8e7dc003a212cf909fd1c43f6cb1e4d491be18684f7239949fab723c26d5f7",
+      "match": true
+    },
+    {
+      "key": "hq-gate.jpg",
+      "file": "public/images/factory/hq-gate.jpg",
+      "inputSha256": "1f7db19095ec0a06c6c48d0ce2fef1f606fb9476c92420750c631f9ec0694be8",
+      "actualSha256": "1f7db19095ec0a06c6c48d0ce2fef1f606fb9476c92420750c631f9ec0694be8",
+      "match": true
+    },
+    {
+      "key": "robotic-stamping-line.png",
+      "file": "public/images/factory/robotic-stamping-line.png",
+      "inputSha256": "2175960ed1c01f601722a7b7e5d0721c7ac02289cb6d68422de34dcc0cdb14f8",
+      "actualSha256": "2175960ed1c01f601722a7b7e5d0721c7ac02289cb6d68422de34dcc0cdb14f8",
+      "match": true
+    },
+    {
+      "key": "iso9001-en.jpg",
+      "file": "public/images/quality/iso9001-en.jpg",
+      "inputSha256": "62908223acb46e2caa862606ba7097a84831a23bfc183d5852b43edff70efd54",
+      "actualSha256": "62908223acb46e2caa862606ba7097a84831a23bfc183d5852b43edff70efd54",
+      "match": true
+    },
+    {
+      "key": "salt-spray-lab.jpg",
+      "file": "public/images/quality/salt-spray-lab.jpg",
+      "inputSha256": "1351199fd65e0cc604c720fff1933270afaa49bebc60b8bde37551d70529a4b7",
+      "actualSha256": "1351199fd65e0cc604c720fff1933270afaa49bebc60b8bde37551d70529a4b7",
+      "match": true
+    }
+  ],
+  "attachmentHashesMatch": true,
+  "originalV0Output": "USABLE_SOURCE: final completed 124-file version b_viQgX0GKocU downloaded cleanly from single $1.3117366 initial call"
+}

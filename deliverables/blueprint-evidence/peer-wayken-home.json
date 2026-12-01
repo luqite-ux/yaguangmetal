@@ -1,0 +1,72 @@
+{
+  "id": "peer-wayken-home",
+  "requested_url": "https://waykenrm.com/",
+  "kind": "peer",
+  "status": 200,
+  "final_url": "https://waykenrm.com/",
+  "title": "Custom Manufacturing Services & Prototype Manufacturing | WayKen",
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyFont": "Inter, sans-serif",
+  "h1Text": "Custom Manufacturing From Prototyping To Production",
+  "h1Font": "Inter, sans-serif",
+  "h1Size": "55px",
+  "navCount": 10,
+  "navSample": [
+    {
+      "text": "GET A QUOTE",
+      "href": "https://waykenrm.com/request-a-quote/"
+    },
+    {
+      "text": "info@waykenrm.com",
+      "href": "mailto:info@waykenrm.com"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://waykenrm.com/contact-us/"
+    },
+    {
+      "text": "中文",
+      "href": "https://waykenrm.cn/"
+    },
+    {
+      "text": "English",
+      "href": "#"
+    },
+    {
+      "text": "English",
+      "href": "https://waykenrm.com/"
+    },
+    {
+      "text": "Français",
+      "href": "https://waykenrm.com/fr/"
+    },
+    {
+      "text": "Deutsch",
+      "href": "https://waykenrm.com/de/"
+    },
+    {
+      "text": "Español",
+      "href": "https://waykenrm.com/es/"
+    },
+    {
+      "text": "Português",
+      "href": "https://waykenrm.com/pt/"
+    }
+  ],
+  "h2Sample": [
+    "Our Custom Manufacturing Capabilities",
+    "One-Stop Manufacturing Partner from Prototype to Production",
+    "Custom Parts Manufacturing for Various Industrial Applications",
+    "Choosing the Right Manufacturing Partner",
+    "Turn Your Ideas into Manufacturing-Ready Solutions",
+    "What Our Customers Say",
+    "Start Your Custom Prototyping & Production Process with Us in Just 4 Simple Steps",
+    "Projects Customers Trust",
+    "From WayKen Blog"
+  ],
+  "canvasCount": 0,
+  "imgCount": 109,
+  "textExcerpt": "info@waykenrm.com Contact Us 中文 English Services Solutions Industries Resources About GET A QUOTE Skip to content WELCOME TO WAYKEN Custom Manufacturing From Prototyping To Production Custom Manufacturing Services On-Demand In Days. Prototype Manufacturing & Precision Machining For Metal And Plastic Parts. Manufacturing Partner Certified To ISO 9001:2015 And IATF 16949:2016 GET AN INSTANT QUOTE CUSTOMIZED FOR YOU Our Custom Manufacturing Capabilities At WayKen, we provide one-stop custom manufacturing services and cost-effective CNC machining solutions to support every process of your product development and help you get to market faster. Need only 1 or more than 10,000 units? Production-grade materials? Complex geometric shapes? Tight tolerances? Fine details? WayKen will always do our best to meet your design and machining requirements. Precision CNC Machining High-accuracy CNC machini",
+  "screenshot": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\blueprint-evidence\\peer-wayken-home.png",
+  "screenshot_sha256": "8d29624bdfc0b5417f8c00a44a5ed7cde77a83e20136873040bf1c8e87ef7cee"
+}

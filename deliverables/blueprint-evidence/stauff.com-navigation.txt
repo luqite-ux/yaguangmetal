@@ -1,0 +1,2 @@
+Observed live DOM navigation on https://stauff.com/en/: Products and Services | Components | Systems | Services | About STAUFF | News
+Captured from peer-stauff-home.json

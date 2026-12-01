@@ -1,24 +1,128 @@
+import { r2Url } from '@/lib/media-r2'
+
+export interface CaseGalleryItem {
+  title: string
+  imageUrl: string
+}
+
 export interface OemCase {
   id: string
   name: string
   sector: string
+  shareBadge: string
+  summary: string
   programs: string[]
+  gallery: CaseGalleryItem[]
 }
 
 export const oemCases: OemCase[] = [
-  { id: 'lg', name: 'LG Electronics', sector: 'Home appliances', programs: ['Appliance stamped assemblies'] },
-  { id: 'haier', name: 'Haier', sector: 'Home appliances', programs: ['Refrigeration and air-conditioning hardware'] },
+  {
+    id: 'haier',
+    name: 'Haier Group',
+    sector: 'Refrigeration & Cold-Chain Appliances',
+    shareBadge: '54% Share · RMB 190M Annual Supply',
+    summary:
+      'Primary sheet-metal backplate, chassis, door beam, hinge, and defrost tray supplier across Haier domestic and commercial refrigerator assembly lines.',
+    programs: [
+      '1252 vertical beam & stamped rear panel assemblies',
+      '4703 perforated upper front beams & center mullions',
+      'BM21 embossed rear plates & upper door hinges',
+    ],
+    gallery: [
+      { title: 'Haier 1252 Vertical Stamped Backplate', imageUrl: r2Url('cases/haier-1252-vertical-back-assembly.jpg') },
+      { title: 'Haier 4703 Perforated Top Beam', imageUrl: r2Url('cases/haier-4703-top-beam-stamped.jpg') },
+      { title: 'Haier BM21 Embossed Rear Plate', imageUrl: r2Url('cases/haier-bm21-backplate-embossed.jpg') },
+      { title: 'Haier Upper Hinge Stamped Pair', imageUrl: r2Url('cases/haier-upper-hinge-pair.jpg') },
+    ],
+  },
+  {
+    id: 'lg',
+    name: 'LG Electronics',
+    sector: 'Global Refrigerator & Appliance Platforms',
+    shareBadge: '30%+ Share · RMB 240M + 10M Supply',
+    summary:
+      'Long-term cooperative Tier-1 partner recognized with LG Cost Competitiveness 1st Place and Excellent Cooperation Awards for precision compressor bases and beams.',
+    programs: [
+      'Compressor mounting base chassis & support plates',
+      'Stamped refrigerator backplates & upper/lower beams',
+      'Yangzhou refrigerator structural stamping line supply',
+    ],
+    gallery: [
+      { title: 'LG Cost Competitiveness 1st Place', imageUrl: r2Url('certificates/17-lg-cost-competitiveness-1st.jpg') },
+      { title: 'Compressor Base Chassis Assembly', imageUrl: r2Url('products/refrigerator-chassis-assembly-1.jpg') },
+      { title: 'Stamped Refrigerator Backplate', imageUrl: r2Url('products/rear-backplate-assembly-1.jpg') },
+    ],
+  },
   {
     id: 'hisense',
-    name: 'Hisense',
-    sector: 'Home appliances',
-    programs: ['Huzhou air-conditioner program', 'Yangzhou refrigerator program'],
+    name: 'Hisense Group',
+    sector: 'Huzhou HVAC & Yangzhou Refrigeration',
+    shareBadge: '40% Combined Share · RMB 140M',
+    summary:
+      'Dual-division Tier-1 partner serving Huzhou Air-Conditioning (RMB 80M / 23% procurement share) and Yangzhou Refrigeration (RMB 60M / 17% share).',
+    programs: [
+      '915 roll-formed center beams & 722 upper front beams',
+      '572 vertical mullions & stamped compressor cover shields',
+      'Split AC outdoor chassis, electrical boxes & partitions',
+    ],
+    gallery: [
+      { title: 'Hisense 915 Center Beam Assembly', imageUrl: r2Url('cases/hisense-915-middle-beam.jpg') },
+      { title: 'Hisense 722 Upper Front Beam', imageUrl: r2Url('cases/hisense-722-upper-beam.jpg') },
+      { title: 'Hisense 572 Punched Vertical Beam', imageUrl: r2Url('cases/hisense-572-vertical-beam.jpg') },
+    ],
   },
-  { id: 'midea', name: 'Midea', sector: 'Home appliances', programs: ['Appliance stamped assemblies'] },
-  { id: 'samsung', name: 'Samsung', sector: 'Home appliances', programs: ['Appliance stamped assemblies'] },
-  { id: 'aucma', name: 'Aucma', sector: 'Refrigeration', programs: ['Refrigeration hardware'] },
-  { id: 'sanyo', name: 'Sanyo', sector: 'Home appliances', programs: ['Appliance stamped assemblies'] },
-  { id: 'frestech', name: 'Frestech', sector: 'Refrigeration', programs: ['Refrigeration hardware'] },
+  {
+    id: 'midea',
+    name: 'Midea Group',
+    sector: 'HVAC & Residential Refrigeration Systems',
+    shareBadge: 'Multi-Plant OEM Hardware Partner',
+    summary:
+      'Precision stamped condenser side plates, coated top hoods, evaporator guide rails, and electrical boxes supporting Midea residential HVAC platforms.',
+    programs: [
+      'Outdoor condenser end plates & weather-resistant top covers',
+      'Evaporator guide strips, wire-tube cold plates & partitions',
+    ],
+    gallery: [
+      { title: 'Midea Top Cover Stamped Panel', imageUrl: r2Url('cases/midea-top-cover-panel.jpg') },
+      { title: 'Midea Evaporator Guide Rail', imageUrl: r2Url('cases/midea-guide-rail-strip.jpg') },
+      { title: 'Midea Evaporator Coil & Cold Plate', imageUrl: r2Url('cases/midea-evaporator-coil-plate.jpg') },
+    ],
+  },
+  {
+    id: 'samsung',
+    name: 'Samsung Electronics',
+    sector: 'Precision Evaporators & Stamped Assemblies',
+    shareBadge: '2010 Quality Excellence Winner',
+    summary:
+      'Supplier of multi-layer wire-on-tube and finned evaporator assemblies recognized with the Samsung Electronics (Suzhou) Quality Excellence Award.',
+    programs: [
+      'Multi-tier wire-on-tube & roll-bond evaporator sub-assemblies',
+      'Precision appliance stamping verified by salt-spray labs',
+    ],
+    gallery: [
+      { title: 'Samsung Multi-Layer Evaporator 1', imageUrl: r2Url('cases/samsung-wire-evaporator-1.jpg') },
+      { title: 'Samsung Finned Evaporator 2', imageUrl: r2Url('cases/samsung-wire-evaporator-2.jpg') },
+      { title: 'Samsung Quality Excellence Plaque', imageUrl: r2Url('certificates/12-samsung-quality-excellence-2010.jpg') },
+    ],
+  },
+  {
+    id: 'sanyo-frestech-aucma',
+    name: 'Sanyo, Frestech & Aucma',
+    sector: 'Commercial Freezers & Cold-Chain Lines',
+    shareBadge: '3% Aucma Share · Key Supplier Honors',
+    summary:
+      'Cooperative OEM programs providing deep-drawn aluminum drip pans, compressor support plates, and structural beams to regional appliance leaders.',
+    programs: [
+      'Aucma cold-chain cabinet hardware (RMB 10M annual supply)',
+      'Henan Xinfei / Frestech Key Cooperative Supplier program',
+      'Sanyo stamped compressor cover & base support plates',
+    ],
+    gallery: [
+      { title: 'Sanyo Compressor Support Plate', imageUrl: r2Url('cases/sanyo-compressor-plate.jpg') },
+      { title: 'Frestech Key Supplier Plaque', imageUrl: r2Url('certificates/13-frestech-key-supplier-2006.jpg') },
+      { title: 'Deep-Drawn Aluminum Drip Tray', imageUrl: r2Url('cases/haier-defrost-drip-tray.jpg') },
+    ],
+  },
 ]
 
 export type CertCategory = 'Management system' | 'Licence' | 'Credit' | 'Partner honor'
@@ -27,73 +131,183 @@ export interface Certificate {
   id: string
   title: string
   issuer: string
+  year?: string
   category: CertCategory
   description: string
-  image?: string
+  image: string
   imageWidth?: number
   imageHeight?: number
 }
 
 export const certificates: Certificate[] = [
   {
-    id: 'iso9001-en',
-    title: 'ISO 9001 Quality Management System Certificate',
-    issuer: 'CQM · English edition',
+    id: 'c01',
+    title: 'CQM ISO 9001 Quality Management System Certificate (English)',
+    issuer: 'China Quality Mark Certification Group (CQM)',
+    year: 'ISO 9001',
     category: 'Management system',
     description:
-      'Quality management system certification covering metal stamping, spray-coating parts and refrigeration fittings.',
-    image: '/images/quality/iso9001-en.jpg',
-    imageWidth: 160,
-    imageHeight: 213,
+      'English edition of ISO 9001 certification covering stamping of metal products, spray-coating parts, and refrigeration fittings for Jiangsu Yaguang Metal Products Co., Ltd.',
+    image: r2Url('certificates/08-iso9001-cqm-english.jpg'),
   },
   {
-    id: 'iso9001-cn',
-    title: 'ISO 9001 Quality Management System Certificate',
-    issuer: 'CQM · Chinese-language original',
+    id: 'c02',
+    title: 'CQM ISO 9001 Quality Management System Certificate (Original)',
+    issuer: 'China Quality Mark Certification Group (CQM)',
+    year: 'ISO 9001',
     category: 'Management system',
     description:
-      'The original-language edition of the same ISO 9001 certification, available for supplier audits.',
+      'Official registered CQM Quality Management System certificate held by Jiangsu Yaguang Metal Products Co., Ltd. for supplier audits.',
+    image: r2Url('certificates/07-iso9001-cqm-chinese.jpg'),
   },
   {
-    id: 'production-licence',
-    title: 'Industrial Production License',
-    issuer: 'Issued to Jiangsu Yaguang Metal Products Co., Ltd.',
+    id: 'c03',
+    title: 'National Industrial Product Production License',
+    issuer: 'AQSIQ — People’s Republic of China',
+    year: 'Verified Permit',
     category: 'Licence',
-    description: 'Registration confirming authorized industrial production of our product scope.',
+    description:
+      'Statutory national manufacturing production license confirming authorized regulated fabrication of industrial appliance accessories.',
+    image: r2Url('certificates/06-national-industrial-production-license.jpg'),
   },
   {
-    id: 'aaa-credit',
-    title: 'AAA Credit Enterprise Honors',
-    issuer: 'Credit rating recognition',
-    category: 'Credit',
-    description: 'AAA-grade credit honors awarded to the company for trading and financial standing.',
-  },
-  {
-    id: 'lg-honor',
-    title: 'LG Electronics Partner Recognition',
+    id: 'c04',
+    title: 'LG Electronics — Cost Competitiveness Excellent Supplier (1st Place)',
     issuer: 'LG Electronics',
+    year: 'Rank #1',
     category: 'Partner honor',
-    description: 'Partner recognition presented by LG Electronics in appreciation of supply cooperation.',
+    description:
+      '1st Place supplier excellence plaque recognizing Yaguang’s tooling cost engineering and batch manufacturing competitiveness for LG Refrigerator divisions.',
+    image: r2Url('certificates/17-lg-cost-competitiveness-1st.jpg'),
   },
   {
-    id: 'samsung-honor',
-    title: 'Samsung Partner Recognition',
-    issuer: 'Samsung',
+    id: 'c05',
+    title: 'Samsung Electronics Suzhou — Quality Excellence Award',
+    issuer: 'Samsung Electronics (Suzhou) Co., Ltd.',
+    year: '2010',
     category: 'Partner honor',
-    description: 'Partner recognition presented by Samsung in appreciation of supply cooperation.',
+    description:
+      'Quality excellence plaque presented to Jiangsu Xincheng Electrical General Factory (Yaguang Group) for dimensional and surface consistency.',
+    image: r2Url('certificates/12-samsung-quality-excellence-2010.jpg'),
   },
   {
-    id: 'midea-honor',
-    title: 'Midea Partner Recognition',
-    issuer: 'Midea',
+    id: 'c06',
+    title: 'LG Electronics — Certificate of Commendation (Excellent Partner)',
+    issuer: 'LG Electronics (LGETR)',
+    year: '2006',
     category: 'Partner honor',
-    description: 'Partner recognition presented by Midea in appreciation of supply cooperation.',
+    description:
+      'Formal signed commendation certificate from LG Electronics acknowledging reliable supply-chain delivery and component craftsmanship.',
+    image: r2Url('certificates/11-lg-commendation-certificate-2006.jpg'),
   },
   {
-    id: 'frestech-honor',
-    title: 'Frestech Partner Recognition',
-    issuer: 'Frestech',
+    id: 'c07',
+    title: 'Henan Xinfei (Frestech) — Key Cooperative Supplier Plaque',
+    issuer: 'Henan Xinfei Electric Co., Ltd.',
+    year: '2006',
     category: 'Partner honor',
-    description: 'Partner recognition presented by Frestech in appreciation of supply cooperation.',
+    description:
+      'Key Strategic Cooperative Supplier distinction awarded to Jiangsu Xincheng Electrical General Factory by Frestech.',
+    image: r2Url('certificates/13-frestech-key-supplier-2006.jpg'),
+  },
+  {
+    id: 'c08',
+    title: 'LG Electronics — Excellent Cooperative Supplier Commendation Plaque',
+    issuer: 'LG Electronics Refrigerator Division',
+    year: 'Partner Award',
+    category: 'Partner honor',
+    description:
+      'Commendation award recognizing Jiangsu Yaguang Metal Products Co., Ltd. for high-volume refrigerator structural supply.',
+    image: r2Url('certificates/09-lg-excellent-supplier-plaque.jpg'),
+  },
+  {
+    id: 'c09',
+    title: 'LG Electronics — Annual Cooperation Partner Metal Trophy',
+    issuer: 'LG Electronics',
+    year: 'Partner Trophy',
+    category: 'Partner honor',
+    description:
+      'Commemorative supplier sculpture recognizing sustained annual collaboration across LG appliance stamping lines.',
+    image: r2Url('certificates/15-lg-annual-partner-metal-trophy.jpg'),
+  },
+  {
+    id: 'c10',
+    title: 'Annual Excellent Cooperative Supplier — Crystal Diamond Trophy',
+    issuer: 'OEM Appliance Partner',
+    year: '2005',
+    category: 'Partner honor',
+    description:
+      'Crystal supplier honor recognizing outstanding dimensional repeatability and on-time production execution.',
+    image: r2Url('certificates/16-diamond-excellent-supplier-trophy.jpg'),
+  },
+  {
+    id: 'c11',
+    title: 'Outstanding Cooperative Supplier — Crystal Award Shield',
+    issuer: 'OEM Appliance Partner',
+    year: 'Partner Award',
+    category: 'Partner honor',
+    description:
+      'Crystal commendation shield awarded for reliable multi-plant stamped component fulfillment.',
+    image: r2Url('certificates/10-outstanding-supplier-crystal-award.jpg'),
+  },
+  {
+    id: 'c12',
+    title: 'Cooperative Supplier Excellence — Golden Trophy',
+    issuer: 'Enterprise & Industrial Honor',
+    year: 'Honor Trophy',
+    category: 'Partner honor',
+    description:
+      'Golden supplier excellence trophy honoring dependable manufacturing performance and industrial quality discipline.',
+    image: r2Url('certificates/14-golden-supplier-trophy.jpg'),
+  },
+  {
+    id: 'c13',
+    title: 'AAA Enterprise Credit Rating Plaque',
+    issuer: 'United Credit Rating Co., Ltd. (Jiangsu)',
+    year: '2006–2007',
+    category: 'Credit',
+    description:
+      'Highest AAA corporate credit rating granted to Jiangsu Yaguang Metal Products Co., Ltd. for financial and commercial integrity.',
+    image: r2Url('certificates/01-credit-aaa-rating.jpg'),
+  },
+  {
+    id: 'c14',
+    title: 'Provincial Special-Grade Credit Enterprise Plaque',
+    issuer: 'China Construction Bank Jiangsu Credit Committee',
+    year: '1996',
+    category: 'Credit',
+    description:
+      'Provincial banking special-grade credit classification documenting long-standing corporate stability.',
+    image: r2Url('certificates/02-provincial-special-credit-1996.jpg'),
+  },
+  {
+    id: 'c15',
+    title: 'AA Enterprise Credit Rating Plaque',
+    issuer: 'China Construction Bank Jiangsu Credit Committee',
+    year: '1997',
+    category: 'Credit',
+    description:
+      'Consecutive AA corporate credit standing awarded for consistent commercial governance.',
+    image: r2Url('certificates/03-credit-aa-rating-1997.jpg'),
+  },
+  {
+    id: 'c16',
+    title: 'High Contract & Keep Promise Business Enterprise',
+    issuer: 'Taizhou Administration for Industry & Commerce',
+    year: '1998',
+    category: 'Credit',
+    description:
+      'Municipal recognition certifying honest contract fulfillment and transparent commercial conduct.',
+    image: r2Url('certificates/04-contract-honoring-creditworthy-1998.jpg'),
+  },
+  {
+    id: 'c17',
+    title: 'National Medium-Sized Industrial Enterprise Plaque',
+    issuer: 'Ministry of Agriculture of the PRC',
+    year: 'National Honor',
+    category: 'Licence',
+    description:
+      'National industrial-scale distinction conferred on Jiangsu Yaguang’s multi-workshop manufacturing operations.',
+    image: r2Url('certificates/05-national-medium-enterprise.jpg'),
   },
 ]

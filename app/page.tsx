@@ -1,4 +1,4 @@
-import { HeroCarousel } from '@/components/home/hero-carousel'
+import { HeroCarousel, type HeroOverride } from '@/components/home/hero-carousel'
 import { Configurator } from '@/components/configurator/configurator'
 import {
   CapabilityBand,
@@ -9,19 +9,49 @@ import {
   ToolingMetrologyBand,
   WorkflowFaqBand,
 } from '@/components/home/home-sections'
+import { getCategoriesData, getProductsData, getTenantSettingsData } from '@/lib/data-loader'
+import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
+import { siteTypographyStyle } from '@/lib/site-content/typography'
 
-export default function HomePage() {
-  return (
+export async function generateMetadata() {
+  return siteContentMetadata('/', 'en')
+}
+
+export default async function HomePage() {
+  const [settings, seriesList, productList, snapshot] = await Promise.all([
+    getTenantSettingsData(),
+    getCategoriesData(),
+    getProductsData(),
+    getSiteContentSafe('en'),
+  ])
+
+  const homePage = snapshot?.pages.find((p) => p.path === '/')
+  const heroMod = homePage?.modules.find((m) => m.key === 'hero')
+  const heroVals = (heroMod?.values ?? {}) as Record<string, unknown>
+  const heroOverride: HeroOverride | undefined = heroMod
+    ? {
+        eyebrow: typeof heroVals.eyebrow === 'string' ? heroVals.eyebrow : undefined,
+        title: typeof heroVals.title === 'string' ? heroVals.title : undefined,
+        body: typeof heroVals.body === 'string' ? heroVals.body : undefined,
+        primary_label: typeof heroVals.primary_label === 'string' ? heroVals.primary_label : undefined,
+        secondary_label: typeof heroVals.secondary_label === 'string' ? heroVals.secondary_label : undefined,
+        titleStyle: siteTypographyStyle(heroMod.styles, 'title', { 'site-sans': 'var(--font-geist-sans)' }),
+      }
+    : undefined
+
+  const content = (
     <>
-      <HeroCarousel />
+      <HeroCarousel banners={settings.banners} heroOverride={heroOverride} />
       <Configurator />
       <StatsBand />
-      <SeriesShowcase />
+      <SeriesShowcase seriesList={seriesList} productList={productList} />
       <ToolingMetrologyBand />
       <CapabilityBand />
-      <CasesPreview />
-      <CertificatesBand />
-      <WorkflowFaqBand />
+      <CasesPreview cases={settings.cases} />
+      <CertificatesBand certs={settings.certificates} />
+      <WorkflowFaqBand faqs={settings.faqs.slice(0, 4)} />
     </>
   )
+
+  return snapshot ? <div data-hq-content-version={snapshot.version}>{content}</div> : content
 }

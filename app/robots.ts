@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/admin/', '/api/', '/thank-you', '/thank-you/'],
+        disallow: ['/admin/', '/api/', '/service-expired', '/thank-you', '/thank-you/'],
       },
     ],
     sitemap: 'https://yaguangmetal.com/sitemap.xml',

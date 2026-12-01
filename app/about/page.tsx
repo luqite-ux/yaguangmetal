@@ -1,28 +1,39 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { SectionHeading } from '@/components/site/section-heading'
-import { equipment, plants, scaleStats, workshops } from '@/lib/site'
+import { r2Url } from '@/lib/media-r2'
+import { scaleStats, workshops } from '@/lib/site'
+import { getTenantSettingsData } from '@/lib/data-loader'
+import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
-export const metadata: Metadata = {
-  title: 'About',
-  description:
-    'Jiangsu Yaguang Metal Products: precision sheet-metal stamping since 1988, with a 50,000 m² campus, 600 workers and six affiliated plants.',
+export async function generateMetadata(): Promise<Metadata> {
+  const override = await siteContentMetadata('/about', 'en')
+  return {
+    title: 'About',
+    description:
+      'Jiangsu Yaguang Metal Products Co., Ltd.: precision sheet-metal stamping since 1988, 50,000 m² campus, 600 workers, 300+ presses & machines, and 6 branch divisions.',
+    ...override,
+  }
 }
 
-export default function AboutPage() {
-  return (
+export default async function AboutPage() {
+  const [settings, snapshot] = await Promise.all([getTenantSettingsData(), getSiteContentSafe('en')])
+  const branches = settings.branches
+  const equipmentItems = settings.equipment
+
+  const body = (
     <div className="bg-white py-16 lg:py-24">
       <div className="mx-auto max-w-[1320px] px-5 lg:px-8">
         <SectionHeading
           as="h1"
           eyebrow="About Yaguang"
           title="Stamping metal for appliance makers since 1988."
-          description="Jiangsu Yaguang Metal Products Co., Ltd. is a precision sheet-metal stamping and appliance hardware manufacturer based in Taizhou, Jiangsu."
+          description="Jiangsu Yaguang Metal Products Co., Ltd. is a precision sheet-metal stamping and appliance hardware manufacturer headquartered in Jiangyan District, Taizhou, Jiangsu."
         />
 
-        <div className="relative mt-14 aspect-[16/8] overflow-hidden rounded-lg border border-hairline">
+        <div className="relative mt-14 aspect-[16/8] overflow-hidden rounded-lg border border-hairline bg-white">
           <Image
-            src="/images/factory/robotic-stamping-line.png"
+            src={r2Url('equipment/robotic-stamping-cell.jpg')}
             alt="Robot-assisted stamping press line on the Yaguang factory floor"
             fill
             priority
@@ -45,16 +56,13 @@ export default function AboutPage() {
 
         <div className="mt-24 grid gap-14 lg:grid-cols-2 lg:gap-24">
           <section aria-labelledby="story">
-            <h2 id="story" className="text-2xl font-semibold tracking-tight">Our story</h2>
+            <h2 id="story" className="text-2xl font-semibold tracking-tight">Our story & systems</h2>
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-steel">
               <p>
-                Founded in 1988, Yaguang grew from a regional stamping shop into a vertically integrated supplier
-                for refrigerator and air-conditioner programs. Today 600 workers and more than 20 R&D engineers
-                operate over 300 metal processing machines on a 50,000 m² campus.
+                Founded in 1988, Jiangsu Yaguang Metal Products Co., Ltd. grew from a precision stamping operation into a vertically integrated appliance hardware group occupying 50,000 m² with 600 employees and over 20 R&D engineers.
               </p>
               <p>
-                We slit and level our own coil, build our own dies, stamp on 200T–630T presses and finish parts in our
-                own powder-coating workshop, so one team is accountable for each part from steel coil to dispatch.
+                Every process—from steel coil slitting and leveling to progressive die stamping on 200T–630T lines, automated roll-forming, electrostatic powder coating, and inspection—operates under end-to-end ERP traceability and 6S floor discipline aligned with ISO 9001, ISO 14001, and IATF 16949 management systems.
               </p>
             </div>
           </section>
@@ -74,28 +82,47 @@ export default function AboutPage() {
           </section>
         </div>
 
-        <div className="mt-24 grid gap-14 lg:grid-cols-2 lg:gap-24">
-          <section aria-labelledby="network">
-            <h2 id="network" className="text-2xl font-semibold tracking-tight">Six affiliated plants</h2>
-            <ul className="mt-5 divide-y divide-hairline border-y border-hairline">
-              {plants.map((p) => (
-                <li key={p.name} className="flex items-baseline justify-between gap-4 py-3.5 text-[15px]">
-                  <span className="font-medium">{p.name}</span>
-                  <span className="font-mono text-xs uppercase tracking-[0.1em] text-steel">{p.kind}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
-          <section aria-labelledby="equipment">
-            <h2 id="equipment" className="text-2xl font-semibold tracking-tight">Core equipment</h2>
-            <ul className="mt-5 grid sm:grid-cols-2">
-              {equipment.map((e) => (
-                <li key={e} className="border-t border-hairline py-4 pr-4 text-sm">{e}</li>
-              ))}
-            </ul>
-          </section>
-        </div>
+        <section aria-labelledby="network" className="mt-24">
+          <h2 id="network" className="text-2xl font-semibold tracking-tight">Six affiliated plants & logistics divisions</h2>
+          <p className="mt-2 text-sm text-steel">Strategically positioned across Jiangsu, Zhejiang, and Shandong to serve Tier-1 appliance production lines JIT.</p>
+          <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            {branches.map((p) => (
+              <li key={p.name} className="overflow-hidden rounded-lg border border-hairline bg-white">
+                <div className="relative aspect-[16/10] w-full bg-white">
+                  <Image src={p.image} alt={p.name} fill sizes="(min-width:1024px) 400px, 48vw" className="object-cover" />
+                </div>
+                <div className="border-t border-hairline p-4">
+                  <div className="flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-[0.12em]">
+                    <span className="text-brand">{p.kind}</span>
+                    <span className="text-steel">{p.place}</span>
+                  </div>
+                  <h3 className="mt-1.5 text-base font-semibold text-ink">{p.name}</h3>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section aria-labelledby="equipment" className="mt-24">
+          <h2 id="equipment" className="text-2xl font-semibold tracking-tight">Core machinery & automated lines</h2>
+          <p className="mt-2 text-sm text-steel">Over 300 metalworking presses, roll-forming lines, robotic transfer cells, and automated powder-coating systems.</p>
+          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {equipmentItems.map((e) => (
+              <li key={e.title} className="overflow-hidden rounded-lg border border-hairline bg-white">
+                <div className="relative aspect-[4/3] w-full bg-white">
+                  <Image src={e.image} alt={e.title} fill sizes="(min-width:1024px) 300px, 48vw" className="object-cover" />
+                </div>
+                <div className="border-t border-hairline px-3.5 py-3">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-brand">{e.group}</p>
+                  <p className="mt-1 text-sm font-medium text-ink">{e.title}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </div>
   )
+
+  return snapshot ? <div data-hq-content-version={snapshot.version}>{body}</div> : body
 }

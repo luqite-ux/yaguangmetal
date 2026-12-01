@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "sha256": "a774a9b8bb82628ea6d88b5b4c3bce23866c7d526f9216d71e5e89bd813067a3",
+      "url_or_path": "banners/3.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "纯工程线条材质高光在右下角极细区域误检为笔画，画面实际无任何中文文字",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "8c34a9430bc77e0c93f044aadfe460facd1484a28ff0d9ac40df751ce126de04",
+      "url_or_path": "products/refrigerator-chassis-assembly-2.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "产品钢板冲压筋条反光在OCR中误判，实图无后期文字",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "88585715457198fa937d133b2c3b6886a7f631bdd3db4a7934b9f55c69f3502a",
+      "url_or_path": "products/compressor-cover-plate-2.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "压机盖板本体物理百叶散热筋与模号压印实拍，无后期叠加文字",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "fd82989a6e13c21129a13b499355dcccbd64ddca6109733897df17d68061b180",
+      "url_or_path": "products/ac-outdoor-base-chassis-assembly-1.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "空调外机底盘冲压纹理实拍被OCR误检，画面无后期文字",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "8119923b61674d8c511a23c857fdf3eb8303449794cc20b6664f93dcc5a01c23",
+      "url_or_path": "products/ac-outdoor-base-chassis-assembly-2.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "空调外机底盘冲压纹理实拍被OCR误检，画面无后期文字",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "bd47b19308fea45951a7b470b0edb3bab7743699f897d72a36d73c3444e8f317",
+      "url_or_path": "products/ac-control-box-housing-1.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "电器盒本体冲孔特征被OCR误判，无后期文字",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "859b95bc03e0d76fc1703f59884f58555c19065dad844da6461b283fa8648d9a",
+      "url_or_path": "products/ac-control-box-housing-2.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "电器盒本体冲孔特征被OCR误判，无后期文字",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "f26b7dcd8b7ba366dde01a94fd5139c4ba9ec6ff605bf56a29634ce21b8c8fef",
+      "url_or_path": "certificates/01-credit-aaa-rating.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "AAA企业信用等级牌匾（2006-2007，联合资信）实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "f0792199022d13f386f8ef67f343fdfd24055148b752c755e49835dc923be323",
+      "url_or_path": "certificates/02-provincial-special-credit-1996.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "建设银行江苏省分行省特级信用企业牌匾实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "df1190c7edfa03b802e71a2cef872f6603d1cd4e6f3d2a19db2ae300b3fda075",
+      "url_or_path": "certificates/03-credit-aa-rating-1997.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "AA级企业信用等级牌匾实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "7f9f816daf0cd66d04dcfc1cf4a97aa3c95c2ec12cdbb6dd4e828bad1b2e49ca",
+      "url_or_path": "certificates/04-contract-honoring-creditworthy-1998.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "重合同守信用企业奖牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "a089bbbf5196829a537fa576d4d9dd7e9aa99a148ef9dd588cd39c0fc6e4fd92",
+      "url_or_path": "certificates/05-national-medium-enterprise.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "中华人民共和国农业部国家中型企业牌匾实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "dc7b152ce49b9bbe2a9be66483c9e504edc94287e78c647fc48b483919f51f72",
+      "url_or_path": "certificates/06-national-industrial-production-license.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "全国工业产品生产许可证扫描原件",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "ac5d9af6d7a212308e5030973b111a70eb2d448f0e298b28b78bc849603fea54",
+      "url_or_path": "certificates/07-iso9001-cqm-chinese.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "CQM方圆标志认证ISO9001质量管理体系证书（中文版）原件",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "62908223acb46e2caa862606ba7097a84831a23bfc183d5852b43edff70efd54",
+      "url_or_path": "certificates/08-iso9001-cqm-english.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "CQM ISO9001 Quality Management System Certificate (English)原件",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "c48dcd7d9520113c2df27cb785d799a574c576368f77b053cfb7bb325241162f",
+      "url_or_path": "certificates/09-lg-excellent-supplier-plaque.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "LG电子优秀协力社奖励牌匾实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "f38b3050e1c15bfd45a717a697049abc25a2d8bd0de20482be4c381cc5d13e69",
+      "url_or_path": "certificates/10-outstanding-supplier-crystal-award.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "优秀协力社水晶奖杯实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "64c96f1f4b5c19dba08152ab403eac6f21cb7d74dfeace78b40ab9ab2838c7d8",
+      "url_or_path": "certificates/11-lg-commendation-certificate-2006.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "LG电子2006年优秀协力社奖状原件实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "248259491573f3d1d1dd46881b1767a7f798ed9337dbb44873ed0b04ee85d694",
+      "url_or_path": "certificates/12-samsung-quality-excellence-2010.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "苏州三星电子2010年度质量优异奖牌匾实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "4a8e7b8561b58c0e2034feb9cf11e479b6110b47ce3f663d4a42b83c5c54fcc4",
+      "url_or_path": "certificates/13-frestech-key-supplier-2006.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "河南新飞电器重点合作供应商牌匾实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "28cb6831e6f99b5841dc4c2434d70d4b20303e8a24e8187e681fca996dee6ccd",
+      "url_or_path": "certificates/14-golden-supplier-trophy.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "合作供应商金色奖杯底座铭牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "580387e37a562eb98dedadc0cb76ce2c260e189fcb939865ec87bd7a434ce39e",
+      "url_or_path": "certificates/15-lg-annual-partner-metal-trophy.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "LG电子年度协力伙伴金属奖杯实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "728d6c4ae5048016ffbc7d002e09e65fe19247b1336393bf69396e341aa8eaa1",
+      "url_or_path": "certificates/16-diamond-excellent-supplier-trophy.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "年度优秀协力社钻石水晶奖杯实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "df0653b43d8f39ebda564081ee174b3b70392f3aff95bf3b5cc0423f713558c4",
+      "url_or_path": "certificates/17-lg-cost-competitiveness-1st.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "LG电子原价竞争力优秀协力社第1名奖牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "1f7db19095ec0a06c6c48d0ce2fef1f606fb9476c92420750c631f9ec0694be8",
+      "url_or_path": "company/hq-gate.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "厂区大门石碑实拍：江苏亚光金属制品有限公司",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "05243b48ffb0862aef64123c21279d1fb4fdbf8628a5245de4a7b88dc71fb90c",
+      "url_or_path": "company/huzhou-branch.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "湖州分公司车间厂房实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "b12b4957646d73a2dff09c2b131e3c6bd6f26e6257b6c955b020ca927223ea2a",
+      "url_or_path": "company/yangzhou-branch.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "扬州分公司车间内墙企业标语实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "09835373e11cff1023f7124cec080e1e46c3416a39e880727f4aea5f0b67903a",
+      "url_or_path": "company/xingcheng-plant.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "江苏信成电器总厂大门石碑实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "729ff456fd1699defb9dd7bc207cb073c6b2b20aa98ec717d54da8d9f24e3cdb",
+      "url_or_path": "company/mold-rack-zone-a.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "模具货架区物理货位编号A架实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "f0bb3f9cb7fc763af5cab00dbafa9a0d6a17e7e4afac2424c6bb4b2001d2b84d",
+      "url_or_path": "equipment/press-630t.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "630T冲床机身物理安全警示标牌与机身铭牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "c310b28082c39700b9698b182a1654aad329f24e2a66e8c503c991da606ccff7",
+      "url_or_path": "equipment/press-315t.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "315T冲床机身物理安全标牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "6bcb664487d06d8b49697101783d8784165018b79b0213c333a92ec2da814b68",
+      "url_or_path": "equipment/press-250t.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "250T冲床机身上部扬州锻压物理铭牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "e4ddffb768416e18ae9ede10b69e8c4e5725763d903a75ace41354fc0ed87924",
+      "url_or_path": "equipment/crane-20t.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "车间天车物理安全标牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "cc57c6c64b5e620d5457277563938ba243713cc609295162b8504b79419ef709",
+      "url_or_path": "equipment/robotic-stamping-cell.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "恩耐捷自动化机械手设备本体贴纸标牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "d7e82acffb5be11cc608185838ca37fb5297d5bea4a0391c4e79b44a5d155d96",
+      "url_or_path": "equipment/bottom-plate-line.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "车间实拍中墙面物理管理看板及亚光自动化物理横幅实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "0bbfe34d41a542fd6a52ac9730eaeb8726db879cb7b2c3b3125c42820d2c1823",
+      "url_or_path": "equipment/chassis-auto-line.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "自动化产线护栏与设备实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "de1c980d90796a3d67e1939007ae91ece445a7ca166c5eaa832f9639176299ff",
+      "url_or_path": "equipment/beam-roll-forming-line.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "成型滚压机组机身标牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "a30fa6e3a07798b6bd90015f7602eb7959b5ca471e7ad714c858bec09ebead03",
+      "url_or_path": "equipment/powder-coating-line.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "喷涂车间物理门牌亚光喷涂流水线实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "392dce28ffbc07f0c716a4449e14c894d08674f4b643b23e19f45427fd550ef9",
+      "url_or_path": "equipment/pneumatic-welding-jig.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "焊接工装机身安全警示贴纸实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "f946c7625c419a6182a62967476b9e3b38f6c44cd32d9d5a009138e0ffe73d73",
+      "url_or_path": "equipment/heavy-spot-welder.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "点焊机机身纸质操作规程实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "462446dcafd7389c2693ec6bd6dd4e16beaab8262dfe3f86af31efbc626dd58f",
+      "url_or_path": "equipment/mf-spot-welder.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "中频点焊机面板与设备实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "3b5a8adf93e089f6c5aa04c8aad6516f77a34918ef7782244eeb9e78ec091985",
+      "url_or_path": "equipment/brush-polisher.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "打磨机设备制造商机身铭牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "1509c15b07da565b347696743188f6d621cb0fa2743a191396779055c0f2ed2e",
+      "url_or_path": "equipment/belt-sander.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "砂磨机机身物理铭牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "343f3afe813dc1e33e771c2a0a7a9a4c6f16f41da07f473fe7e162bb9baeec77",
+      "url_or_path": "quality/testing-center.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "检测中心建筑外墙红色物理标牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "b9693bd133411d08672e99a860447f88afda68d98352c64f9e081cd7a7a19758",
+      "url_or_path": "quality/performance-lab.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "性能检测室实验室门牌物理标识实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "b1d6a2e17ad32ae7a59516d90f0cba64d28c4424ed24c990c5926ebde45382ad",
+      "url_or_path": "quality/sample-sealing-room.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "封样室玻璃隔断物理标牌及内墙看板实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "1351199fd65e0cc604c720fff1933270afaa49bebc60b8bde37551d70529a4b7",
+      "url_or_path": "quality/salt-spray-lab.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "盐雾实验室物理玻璃文字标牌实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "ef8eadd8280b1a0ef515392683dce3e4723c696b63e8153baa14af1bcd410ca0",
+      "url_or_path": "quality/constant-temp-humidity.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "恒温恒湿试验箱面板中文操作标签与作业指导书实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "291e127e088753d3a6263ad30481e736d7f4d54daec223fd68ff72d303c3d10c",
+      "url_or_path": "quality/high-low-temp-chamber.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "高低温试验箱面板标识及仪器标签实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "80751187edd21274123a4d9d24b851b718090785658fccb6f445cc06034b8f7d",
+      "url_or_path": "quality/tensile-tester.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "拉力试验机墙面物理作业规定实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "54d2688d83cceb628da48451a18eea9e2b1c8ddec2c4ef6184256e1ae43faf71",
+      "url_or_path": "quality/coating-thickness-gauge.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "测厚仪仪器实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "b5133e62d29a6f85b2460efa11d66d4aa07eba0446ea8f90aef418d2b09a7da9",
+      "url_or_path": "quality/gloss-meter.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "DR61光泽度仪机身丝印标识实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "eb68fb2c935a41eb9199797e6a18c51bb2abb175ca24242247a2b9a590051f2a",
+      "url_or_path": "quality/lux-meter.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "照度计仪器液晶屏实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "2f2538ebc6c57f10da5501d070b89dd85023bf9f0d98d27df8a7d36d6f924934",
+      "url_or_path": "quality/analytical-balance.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "分析天平玻璃罩仪表面板实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "f397d95eedb8b93fbf072a6c53693bd26a26b55d4cb5ee7bba1b079b37a558ee",
+      "url_or_path": "quality/height-gauge-300.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "高度尺游标物理刻度数字实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    },
+    {
+      "sha256": "2fd9e510975fbb2d31631732ad3c0a97d56bb900994e7295b8e1f2074139756a",
+      "url_or_path": "quality/torque-tester.jpg",
+      "classification": "IN_SCENE_CJK",
+      "reason": "扭矩仪表盘物理刻度实拍",
+      "reviewed_at": "2026-12-01T22:35:00+08:00"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pages": {
+    "home": {
+      "order": [
+        "hero",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Taizhou, Jiangsu · Est. 1988"
+            },
+            "title": {
+              "en": "Precision Metal Stamping Since 1988"
+            },
+            "body": {
+              "en": "50,000 m² of stamping, tooling and coating capacity supplying refrigerator and air-conditioner platforms."
+            },
+            "primary_label": {
+              "en": "Explore Products"
+            },
+            "secondary_label": {
+              "en": "Launch 3D Configurator"
+            }
+          },
+          "styles": {
+            "title": {
+              "fontFamily": "site-sans",
+              "fontWeight": 600,
+              "fontSizeDesktop": 58,
+              "fontSizeMobile": 36
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Jiangsu Yaguang Metal Products Co., Ltd. | Precision Stamped Metal Parts"
+            },
+            "description": {
+              "en": "OEM precision metal stamping, roll-forming, and powder-coated appliance assemblies since 1988 across 50,000 m² and 300+ machines."
+            }
+          }
+        }
+      }
+    }
+  }
+}

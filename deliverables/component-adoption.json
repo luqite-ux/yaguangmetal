@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "sectionId": "hero-carousel",
+      "query": "hero staggered entrance motion",
+      "candidates": [
+        {
+          "componentId": "original-hero-motion",
+          "confidence": 0.85,
+          "productionReady": true
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-hero-motion",
+      "version": "1.0.0+af1c84bac3c7ec8c587cc1b12a052b0775de66baad118121ade6baf0e79ba720",
+      "packageHash": "af1c84bac3c7ec8c587cc1b12a052b0775de66baad118121ade6baf0e79ba720",
+      "location": "/",
+      "importPath": "components/hero-motion-banner.tsx",
+      "rationale": "Provides immediate first-frame CTAs with layered editorial heading entrance for Hero banners"
+    },
+    {
+      "sectionId": "configurator-3d",
+      "query": "custom b2b configurator-3d threejs-interactive-demo",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "MCP catalog search returned no domain-specific component matching Yaguang sheet-metal 3D stamping configurator, Tier-1 OEM cases, individual certificate gallery, or tenant CAPTCHA RFQ flow."
+    },
+    {
+      "sectionId": "manufacturing-footprint",
+      "query": "section reveal scroll choreography",
+      "candidates": [
+        {
+          "componentId": "react-bits:animated-content",
+          "confidence": 0.88,
+          "productionReady": true
+        }
+      ],
+      "decision": "selected",
+      "componentId": "react-bits:animated-content",
+      "version": "1.0.0+2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
+      "packageHash": "2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
+      "location": "/",
+      "importPath": "components/animated-reveal.tsx",
+      "rationale": "Bidirectional scroll reveal with GSAP and prefers-reduced-motion fallback, keeping unvisited bands unrevealed until scrolled into view"
+    },
+    {
+      "sectionId": "featured-products",
+      "query": "product navigation mega menu and card hover",
+      "candidates": [
+        {
+          "componentId": "original-product-mega-menu",
+          "confidence": 0.92,
+          "productionReady": true
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-product-mega-menu",
+      "version": "1.0.0+b6da9fbffb385e7aa02966b05512f0f0e8764d9f8a09e3e23447a03824a54822",
+      "packageHash": "b6da9fbffb385e7aa02966b05512f0f0e8764d9f8a09e3e23447a03824a54822",
+      "location": "/",
+      "importPath": "components/site-header.tsx",
+      "rationale": "5-column visual mega menu with viewport edge clamping, keyboard nav, and 110ms close grace timer"
+    },
+    {
+      "sectionId": "oem-case-programs",
+      "query": "custom b2b oem-case-programs oem-cases-gallery",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "MCP catalog search returned no domain-specific component matching Yaguang sheet-metal 3D stamping configurator, Tier-1 OEM cases, individual certificate gallery, or tenant CAPTCHA RFQ flow."
+    },
+    {
+      "sectionId": "tooling-qc-metrology",
+      "query": "section reveal scroll choreography",
+      "candidates": [
+        {
+          "componentId": "react-bits:animated-content",
+          "confidence": 0.88,
+          "productionReady": true
+        }
+      ],
+      "decision": "selected",
+      "componentId": "react-bits:animated-content",
+      "version": "1.0.0+2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
+      "packageHash": "2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
+      "location": "/",
+      "importPath": "components/animated-reveal.tsx",
+      "rationale": "Bidirectional scroll reveal with GSAP and prefers-reduced-motion fallback, keeping unvisited bands unrevealed until scrolled into view"
+    },
+    {
+      "sectionId": "certificates-trust",
+      "query": "custom b2b certificates-trust certificate-lightbox-grid",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "MCP catalog search returned no domain-specific component matching Yaguang sheet-metal 3D stamping configurator, Tier-1 OEM cases, individual certificate gallery, or tenant CAPTCHA RFQ flow."
+    },
+    {
+      "sectionId": "oem-workflow-faq",
+      "query": "faq grouped accordion",
+      "candidates": [
+        {
+          "componentId": "original-grouped-faq",
+          "confidence": 0.91,
+          "productionReady": true
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-grouped-faq",
+      "version": "1.0.0+2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+      "packageHash": "2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+      "location": "/",
+      "importPath": "components/grouped-faq.tsx",
+      "rationale": "Grouped accordion keeping long 26-question OEM technical FAQs scannable on desktop and 390px"
+    },
+    {
+      "sectionId": "rfq-conversion",
+      "query": "custom b2b rfq-conversion rfq-form-and-contact",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "MCP catalog search returned no domain-specific component matching Yaguang sheet-metal 3D stamping configurator, Tier-1 OEM cases, individual certificate gallery, or tenant CAPTCHA RFQ flow."
+    }
+  ]
+}

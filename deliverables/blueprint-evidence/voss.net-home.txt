@@ -1,0 +1,83 @@
+{
+  "id": "peer-voss-home",
+  "requested_url": "https://www.voss.net/en/",
+  "kind": "peer",
+  "status": 200,
+  "final_url": "https://www.voss.net/en/",
+  "title": "Homepage | VOSS",
+  "bodyBg": "rgb(255, 254, 251)",
+  "bodyFont": "\"Helvetica neue LT Pro\", sans-serif",
+  "h1Text": "VOSS: Your system partner for fluid management",
+  "h1Font": "\"Helvetica neue LT Pro\", sans-serif",
+  "h1Size": "64px",
+  "navCount": 15,
+  "navSample": [
+    {
+      "text": "Skip main navigation",
+      "href": "#content"
+    },
+    {
+      "text": "DE",
+      "href": "/de/"
+    },
+    {
+      "text": "EN",
+      "href": "/en/"
+    },
+    {
+      "text": "Downloads",
+      "href": "/en/downloads/"
+    },
+    {
+      "text": "CAD",
+      "href": "/en/cad/"
+    },
+    {
+      "text": "Find a sales partner",
+      "href": "/en/find-a-sales-partner/"
+    },
+    {
+      "text": "DE",
+      "href": "/de/"
+    },
+    {
+      "text": "EN",
+      "href": "/en/"
+    },
+    {
+      "text": "Industry solutions",
+      "href": "/en/industry-solutions/"
+    },
+    {
+      "text": "All Industries",
+      "href": "/en/industry-solutions/"
+    },
+    {
+      "text": "Automobile",
+      "href": "/en/industry-solutions/industry/automobile/"
+    },
+    {
+      "text": "Mobile machinery",
+      "href": "/en/industry-solutions/industry/mobile-machinery/"
+    }
+  ],
+  "h2Sample": [
+    "Discover our innovative solutions, perfectly tailored to your requirements",
+    "Passion for innovation",
+    "Data Centers",
+    "Industry 4.0",
+    "Future Mobility",
+    "Technologies for new energy and propulsion systems",
+    "VOSS product highlights",
+    "Printed material that creates knowledge",
+    "Know-how, technology and a clear set of values",
+    "Thinking globally, taking responsibility",
+    "Become part of the VOSS family",
+    "News from the world of VOSS"
+  ],
+  "canvasCount": 0,
+  "imgCount": 22,
+  "textExcerpt": "Skip main navigation Search Downloads CAD Find a sales partner EN Industry solutions All Industries Automobile Mobile machinery Stationary machinery Agricultural technology Rail vehicle technology Marine and offshore Energy generation and storage Energy infrastructure Data Centers Products All categories Ready-to-install lines Modules Quick connect systems Tube couplings Valves Sensors Measuring couplings Manifolds and in-line connectors Pre-assembly devices and tools Company About us Expertise Responsibility and sustainability For suppliers Locations News & Know-how News Press Know-how Career Career at VOSS Vacancies What we do What we stand for Career opportunities Professionals Students and graduates Pupils and apprentices All about applying Contact Contact VOSS: Your system partner for fluid management VOSS develops and produces innovative line and connection systems for mobile and s",
+  "screenshot": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\blueprint-evidence\\peer-voss-home.png",
+  "screenshot_sha256": "079b4112c769bdc80ddf13ee44ccd4ab35ec8b02aa111a8101e1d49968cae853"
+}

@@ -3,9 +3,10 @@ import Link from 'next/link'
 import { ArrowRight, CheckCircle2, Layers } from 'lucide-react'
 import { SectionHeading } from '@/components/site/section-heading'
 import { Reveal } from '@/components/motion/reveal'
-import { equipment, plants, scaleStats, workshops } from '@/lib/site'
-import { productsInSeries, series } from '@/lib/products'
-import { certificates, oemCases } from '@/lib/cases'
+import { r2Url } from '@/lib/media-r2'
+import { equipment, faqEntries, plants, scaleStats, workshops, type FaqEntry } from '@/lib/site'
+import { products as defaultProducts, productsInSeries, series as defaultSeries, type Product, type Series } from '@/lib/products'
+import { certificates as defaultCerts, oemCases as defaultCases, type Certificate, type OemCase } from '@/lib/cases'
 import { CertificateGallery } from '@/components/quality/certificate-gallery'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 
@@ -24,7 +25,7 @@ export function StatsBand() {
             </p>
             <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-lg border border-hairline bg-white">
               <Image
-                src="/images/factory/robotic-stamping-line.png"
+                src={r2Url('equipment/robotic-stamping-cell.jpg')}
                 alt="Automated stamping press line with robotic arms on the Yaguang factory floor"
                 fill
                 sizes="(min-width:1024px) 520px, 100vw"
@@ -69,7 +70,13 @@ export function StatsBand() {
   )
 }
 
-export function SeriesShowcase() {
+export function SeriesShowcase({
+  seriesList = defaultSeries,
+  productList = defaultProducts,
+}: {
+  seriesList?: Series[]
+  productList?: Product[]
+}) {
   return (
     <section id="featured-products" aria-labelledby="series-title" className="border-b border-hairline bg-white py-20 lg:py-28">
       <Reveal className="mx-auto max-w-[1320px] px-5 lg:px-8">
@@ -87,7 +94,7 @@ export function SeriesShowcase() {
         </span>
 
         <ul className="mt-14 grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-4">
-          {series.map((s, i) => (
+          {seriesList.map((s, i) => (
             <li key={s.id} className={i % 2 === 1 ? 'lg:mt-10' : ''}>
               <Link href={`/products?series=${s.id}`} className="group block">
                 <div className="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-lg border border-hairline bg-white">
@@ -100,14 +107,14 @@ export function SeriesShowcase() {
                       className="object-contain p-5 transition-transform duration-500 group-hover:scale-[1.04]"
                     />
                   ) : (
-                    <Layers className="size-14 text-slate-300" strokeWidth={1} aria-hidden />
+                    <Layers className="size-14 text-neutral-300" strokeWidth={1} aria-hidden />
                   )}
                   <span className="absolute left-3.5 top-3 font-mono text-[11px] text-steel">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                 </div>
                 <h3 className="mt-4 text-lg font-semibold leading-snug tracking-tight group-hover:text-brand">{s.title}</h3>
-                <p className="mt-1 font-mono text-xs text-steel">{productsInSeries(s.id).length} models</p>
+                <p className="mt-1 font-mono text-xs text-steel">{productsInSeries(s.id, productList).length} models</p>
                 <p className="mt-2.5 text-sm leading-relaxed text-steel">{s.blurb}</p>
               </Link>
             </li>
@@ -130,7 +137,7 @@ export function CapabilityBand() {
           <ul className="mt-10 divide-y divide-hairline border-y border-hairline">
             {plants.map((p, i) => (
               <li key={p.name} className="flex items-baseline gap-5 py-4">
-                <span className="font-mono text-xs text-slate-400">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-mono text-xs text-steel">{String(i + 1).padStart(2, '0')}</span>
                 <span className="flex-1 text-[15px] font-medium">{p.name}</span>
                 <span className="hidden font-mono text-xs uppercase tracking-[0.1em] text-steel sm:block">{p.kind}</span>
               </li>
@@ -142,7 +149,7 @@ export function CapabilityBand() {
           <h3 className="mt-4 text-2xl font-semibold tracking-tight">300+ metal processing machines across Jiangsu & Shandong.</h3>
           <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-lg border border-hairline bg-white">
             <Image
-              src="/images/factory/hq-gate.jpg"
+              src={r2Url('company/hq-gate.jpg')}
               alt="Jiangsu Yaguang Metal Products headquarters manufacturing campus gate"
               fill
               sizes="(min-width:1024px) 580px, 100vw"
@@ -171,7 +178,7 @@ export function ToolingMetrologyBand() {
       <Reveal className="mx-auto grid max-w-[1320px] items-center gap-12 px-5 lg:grid-cols-[1.05fr_1fr] lg:gap-20 lg:px-8">
         <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-hairline bg-white">
           <Image
-            src="/images/quality/salt-spray-lab.jpg"
+            src={r2Url('quality/salt-spray-lab.jpg')}
             alt="In-house Yaguang salt-spray corrosion and metrology testing laboratory"
             fill
             sizes="(min-width:1024px) 620px, 100vw"
@@ -205,28 +212,45 @@ export function ToolingMetrologyBand() {
   )
 }
 
-export function CasesPreview() {
+export function CasesPreview({ cases = defaultCases }: { cases?: OemCase[] }) {
   return (
     <section id="oem-case-programs" aria-labelledby="cases-title" className="border-b border-hairline bg-white py-20 lg:py-28">
       <Reveal className="mx-auto max-w-[1320px] px-5 lg:px-8">
         <SectionHeading
           eyebrow="OEM cases"
           title="Trusted by Tier-1 appliance brands."
-          description="Cooperative production programs with leading refrigerator and air-conditioner manufacturers."
+          description="Long-term cooperative programs with global refrigerator and HVAC manufacturers, supported by verified supply-share milestones."
         >
           <Link href="/cases" className="inline-flex items-center gap-2 text-sm font-medium text-brand hover:underline">
-            All OEM programs <ArrowRight className="size-4" aria-hidden />
+            All OEM programs & assemblies <ArrowRight className="size-4" aria-hidden />
           </Link>
         </SectionHeading>
         <span id="cases-title" className="sr-only">
           OEM programs
         </span>
-        <ul className="mt-14 grid border-t border-hairline sm:grid-cols-2 lg:grid-cols-4">
-          {oemCases.map((c) => (
-            <li key={c.id} className="border-b border-hairline py-8 sm:pr-6 lg:[&:not(:nth-child(4n+1))]:border-l lg:[&:not(:nth-child(4n+1))]:pl-6">
-              <p className="text-2xl font-semibold tracking-tight lg:text-3xl">{c.name}</p>
-              <p className="mt-2 font-mono text-xs uppercase tracking-[0.1em] text-steel">{c.sector}</p>
-              <p className="mt-2 text-xs leading-relaxed text-steel">{c.programs[0]}</p>
+        <ul className="mt-14 grid border-t border-hairline sm:grid-cols-2 lg:grid-cols-3">
+          {cases.map((c) => (
+            <li
+              key={c.id}
+              className="flex flex-col border-b border-hairline py-8 sm:pr-6 lg:[&:not(:nth-child(3n+1))]:border-l lg:[&:not(:nth-child(3n+1))]:pl-6"
+            >
+              <div className="flex items-baseline justify-between gap-2">
+                <p className="text-2xl font-semibold tracking-tight lg:text-3xl">{c.name}</p>
+              </div>
+              <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-brand">{c.shareBadge}</p>
+              <p className="mt-1 font-mono text-xs uppercase tracking-[0.08em] text-steel">{c.sector}</p>
+              <p className="mt-3 text-sm leading-relaxed text-steel">{c.summary}</p>
+              {c.gallery[0] && (
+                <div className="relative mt-5 aspect-[16/9] overflow-hidden rounded-md border border-hairline bg-white">
+                  <Image
+                    src={c.gallery[0].imageUrl}
+                    alt={c.gallery[0].title}
+                    fill
+                    sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 100vw"
+                    className="object-contain p-3"
+                  />
+                </div>
+              )}
             </li>
           ))}
         </ul>
@@ -235,23 +259,23 @@ export function CasesPreview() {
   )
 }
 
-export function CertificatesBand() {
+export function CertificatesBand({ certs = defaultCerts }: { certs?: Certificate[] }) {
   return (
     <section id="certificates-trust" aria-labelledby="certs-title" className="border-b border-hairline bg-white py-20 lg:py-28">
       <Reveal className="mx-auto max-w-[1320px] px-5 lg:px-8">
         <SectionHeading
           eyebrow="Quality & certificates"
           title="Certified systems and partner honors."
-          description="Select any card to inspect the certificate at full resolution."
+          description={`All ${certs.length} registered quality certificates, production licenses, and OEM supplier awards are individually inspectable.`}
         >
           <Link href="/quality" className="inline-flex items-center gap-2 text-sm font-medium text-brand hover:underline">
-            Quality & certificates <ArrowRight className="size-4" aria-hidden />
+            View all {certs.length} certificates <ArrowRight className="size-4" aria-hidden />
           </Link>
         </SectionHeading>
         <span id="certs-title" className="sr-only">
           Certificates
         </span>
-        <CertificateGallery items={certificates.slice(0, 4)} className="mt-12" />
+        <CertificateGallery items={certs.slice(0, 8)} className="mt-12" />
       </Reveal>
     </section>
   )
@@ -264,14 +288,7 @@ const workflowSteps = [
   { step: '04', title: '30-Day Batch Dispatch', detail: 'Automated 200T–630T stamping, electrostatic coating, outgoing inspection, and scheduled delivery from 500 pcs MOQ.' },
 ]
 
-const quickFaqs = [
-  { q: 'What is your standard MOQ and sample lead time?', a: 'Standard MOQ is 500 pcs per part number. Tooling and initial samples typically complete within 30 days depending on progressive die complexity.' },
-  { q: 'What materials and tolerances are supported?', a: 'We stamp galvanized steel, cold-rolled steel, and aluminum alloy across 0.27–2.0 mm gauges, holding ±0.2–0.3 mm repeatability.' },
-  { q: 'How do you control surface durability for outdoor HVAC parts?', a: 'Our in-house electrostatic powder-coating line works alongside our salt-spray, adhesion, and film-thickness testing laboratory.' },
-  { q: 'Can you share OEM annual capacity details during sourcing?', a: 'Yes. Verified OEM capacity and plant allocation details across Taizhou, Huzhou, Yangzhou, and Qingdao are shared directly during quotation.' },
-]
-
-export function WorkflowFaqBand() {
+export function WorkflowFaqBand({ faqs = faqEntries.slice(0, 4) }: { faqs?: FaqEntry[] }) {
   return (
     <section id="oem-workflow-faq" aria-labelledby="workflow-title" className="bg-white py-20 lg:py-28">
       <Reveal className="mx-auto max-w-[1320px] px-5 lg:px-8">
@@ -307,7 +324,7 @@ export function WorkflowFaqBand() {
               </Link>
             </div>
             <Accordion type="single" collapsible className="mt-8 border-t border-hairline">
-              {quickFaqs.map((f, idx) => (
+              {faqs.map((f, idx) => (
                 <AccordionItem key={f.q} value={`home-faq-${idx}`} className="border-hairline">
                   <AccordionTrigger className="py-4 text-left text-[15px] font-medium hover:no-underline">
                     <span className="flex items-start gap-2.5">

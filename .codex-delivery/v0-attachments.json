@@ -1,0 +1,102 @@
+{
+  "attachments": [
+    {
+      "role": "logo",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/brand/yaguang-logo.png",
+      "type": "image/png",
+      "sha256": "3ad60c83bff695f31e91a813ffa5ce4396a2f5f82160092c76467fbbf7d5501f",
+      "bytes": 14683
+    },
+    {
+      "role": "banner_1",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/banner/1.jpg",
+      "type": "image/jpeg",
+      "sha256": "c12b49f22f4ee6a61caf3bf8f2db7f0a40fee955f3f1aa16aa2cf6a1787b58dc",
+      "bytes": 2558326
+    },
+    {
+      "role": "banner_2",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/banner/2.jpg",
+      "type": "image/jpeg",
+      "sha256": "835ae7fd2eaf67b1d30dc1611113e5754a22303125329562cfa5b0639cbce322",
+      "bytes": 3716469
+    },
+    {
+      "role": "banner_3",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/banner/3.jpg",
+      "type": "image/jpeg",
+      "sha256": "a774a9b8bb82628ea6d88b5b4c3bce23866c7d526f9216d71e5e89bd813067a3",
+      "bytes": 2532274
+    },
+    {
+      "role": "product_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ref-backplate.jpg",
+      "type": "image/jpeg",
+      "sha256": "ff260bab89b0fdb26b8dc1c497dba3308bbab21ad576cd123e73c8b35f80ec1b",
+      "bytes": 221951
+    },
+    {
+      "role": "product_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ref-chassis.jpg",
+      "type": "image/jpeg",
+      "sha256": "045dcaa27e8f8463aff540ca19fef27a9ea6eed8103cbb71494db0b8a36a54f1",
+      "bytes": 561515
+    },
+    {
+      "role": "product_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ref-door-shell.jpg",
+      "type": "image/jpeg",
+      "sha256": "d79e1299f1ac03a64d04ca01f5bec8b4214bafc387be010d872ef0d4b82f6b77",
+      "bytes": 163072
+    },
+    {
+      "role": "product_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ac-chassis.jpg",
+      "type": "image/jpeg",
+      "sha256": "fd82989a6e13c21129a13b499355dcccbd64ddca6109733897df17d68061b180",
+      "bytes": 503507
+    },
+    {
+      "role": "product_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/ac-control-box.jpg",
+      "type": "image/jpeg",
+      "sha256": "b3a5d75b4187d1e30911a7040eaeb14dc6913f9654423e27bcdf13521ef37af6",
+      "bytes": 682790
+    },
+    {
+      "role": "product_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/products/alu-drip-tray.jpg",
+      "type": "image/jpeg",
+      "sha256": "fa8e7dc003a212cf909fd1c43f6cb1e4d491be18684f7239949fab723c26d5f7",
+      "bytes": 251781
+    },
+    {
+      "role": "factory_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/factory/hq-gate.jpg",
+      "type": "image/jpeg",
+      "sha256": "1f7db19095ec0a06c6c48d0ce2fef1f606fb9476c92420750c631f9ec0694be8",
+      "bytes": 3095105
+    },
+    {
+      "role": "factory_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/factory/robotic-stamping-line.png",
+      "type": "image/png",
+      "sha256": "2175960ed1c01f601722a7b7e5d0721c7ac02289cb6d68422de34dcc0cdb14f8",
+      "bytes": 527589
+    },
+    {
+      "role": "cert_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/quality/iso9001-en.jpg",
+      "type": "image/jpeg",
+      "sha256": "62908223acb46e2caa862606ba7097a84831a23bfc183d5852b43edff70efd54",
+      "bytes": 6179
+    },
+    {
+      "role": "qc_rep",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/yaguangmetal/v0-input/quality/salt-spray-lab.jpg",
+      "type": "image/jpeg",
+      "sha256": "1351199fd65e0cc604c720fff1933270afaa49bebc60b8bde37551d70529a4b7",
+      "bytes": 2141942
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "cltx_01m8rx9snqe04rg88dp4541zep",
+      "object": "usage_event",
+      "type": "message",
+      "promptCost": "0.72502999095949",
+      "completionCost": "0.58670660904051",
+      "totalCost": "1.3117366",
+      "chatId": "nuKxzlUEc6i",
+      "messageId": "HKbpMGcqB0KFdXFkFYFqyAzEJk7cq3f6",
+      "userId": "BWA9miaEH8cDhPXRWP3sHjSD",
+      "user": {
+        "id": "BWA9miaEH8cDhPXRWP3sHjSD",
+        "object": "user",
+        "name": "Rober Lu",
+        "email": "luqite@gmail.com",
+        "avatar": "https://vercel.com/api/www/avatar/?u=luqite",
+        "createdAt": "2025-12-19T06:45:49.420Z"
+      },
+      "createdAt": "2026-12-01T13:39:26.007Z"
+    }
+  ],
+  "pagination": {
+    "hasMore": true,
+    "nextCursor": "eyJvIjoiZXlKMklqb3hMQ0p3Y21Wa2FXTmhkR1VpT2lJek5UVmlNelZsTURnNVlUVTNPV1JtTWpJd00yUmtNR1JrTm1JMlpUQXpNVGczT1RBM1lXTTVNMlkzWWpBeE5tTTNaVGt6WldJd01EQTFORE5rWkdFeUlpd2lZM1Z5YzI5eUlqb2lWM2xKZVUxRVNUSk1WRVY0VEZSTmQxWkVSWGxQYWxVeVQycFJNVXhxVlRST1JtOXBURU5LYW1KSVVqUllla0Y0WWxSb2QwOUhWalZQUjJSdFpXNVNhVmxZWnpCamJscDVZMGhGZVUweU5EQkpiREFpZlEifQ",
+    "nextUrl": "https://api.v0.dev/v1/reports/usage?limit=100&cursor=eyJvIjoiZXlKMklqb3hMQ0p3Y21Wa2FXTmhkR1VpT2lJek5UVmlNelZsTURnNVlUVTNPV1JtTWpJd00yUmtNR1JrTm1JMlpUQXpNVGczT1RBM1lXTTVNMlkzWWpBeE5tTTNaVGt6WldJd01EQTFORE5rWkdFeUlpd2lZM1Z5YzI5eUlqb2lWM2xKZVUxRVNUSk1WRVY0VEZSTmQxWkVSWGxQYWxVeVQycFJNVXhxVlRST1JtOXBURU5LYW1KSVVqUllla0Y0WWxSb2QwOUhWalZQUjJSdFpXNVNhVmxZWnpCamJscDVZMGhGZVUweU5EQkpiREFpZlEifQ&chatId=nuKxzlUEc6i"
+  },
+  "meta": {
+    "totalCount": 1
+  }
+}

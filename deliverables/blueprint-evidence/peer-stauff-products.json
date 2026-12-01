@@ -1,0 +1,149 @@
+{
+  "id": "peer-stauff-products",
+  "url": "https://stauff.com/en/category",
+  "status": 200,
+  "title": "Products | STAUFF",
+  "navs": [
+    {
+      "text": "Online Shop",
+      "href": "/en/category"
+    },
+    {
+      "text": "Blog",
+      "href": "/en/blog"
+    },
+    {
+      "text": "Products and Services",
+      "href": "/en/products-and-services"
+    },
+    {
+      "text": "STAUFF Offering",
+      "href": "/en/products-and-services/stauff-offering"
+    },
+    {
+      "text": "Components",
+      "href": "/en/category"
+    },
+    {
+      "text": "Systems",
+      "href": "/en/products-and-services/stauff-offering/systems"
+    },
+    {
+      "text": "Services",
+      "href": "/en/products-and-services/stauff-offering/services"
+    },
+    {
+      "text": "STAUFF: Now",
+      "href": "/en/products-and-services/stauff-offering/stauff-now"
+    },
+    {
+      "text": "Industries and Application",
+      "href": "/en/products-and-services/industries-and-applications"
+    },
+    {
+      "text": "Mobile Applications",
+      "href": "/en/products-and-services/industries-and-applications/mobile-applications"
+    },
+    {
+      "text": "Industrial Applications",
+      "href": "/en/products-and-services/industries-and-applications/industrial-applications"
+    },
+    {
+      "text": "Marine Applications",
+      "href": "/en/products-and-services/industries-and-applications/marine-applications"
+    },
+    {
+      "text": "Oil and Gas Applications",
+      "href": "/en/products-and-services/industries-and-applications/oil-and-gas"
+    },
+    {
+      "text": "Technical Retail",
+      "href": "/en/products-and-services/industries-and-applications/specialised-technical-retail"
+    },
+    {
+      "text": "Data Centres",
+      "href": "/en/products-and-services/industries-and-applications/data-centre-infrastructure"
+    },
+    {
+      "text": "Rail Vehicles",
+      "href": "/en/products-and-services/industries-and-applications/rail-applications"
+    },
+    {
+      "text": "Digital Resources",
+      "href": "/en/products-and-services/digital-resources"
+    },
+    {
+      "text": "Product Catalogues",
+      "href": "/en/products-and-services/digital-resources/product-documents/product-catalogues"
+    },
+    {
+      "text": "Product Documents",
+      "href": "/en/products-and-services/digital-resources/product-documents/product-documents"
+    },
+    {
+      "text": "Product Videos",
+      "href": "/en/products-and-services/digital-resources/product-videos"
+    },
+    {
+      "text": "Online CAD Database",
+      "href": "/en/products-and-services/digital-resources/cad/online-cad-database"
+    },
+    {
+      "text": "Online Filter Interchange",
+      "href": "/en/products-and-services/digital-resources/filter-interchange"
+    },
+    {
+      "text": "Online Filter Calculator",
+      "href": "/en/products-and-services/digital-resources/filter-calculator"
+    },
+    {
+      "text": "About STAUFF",
+      "href": "/en/about-stauff"
+    },
+    {
+      "text": "Compliance",
+      "href": "/en/about-stauff/compliance"
+    },
+    {
+      "text": "STAUFF Germany",
+      "href": "/en/about-stauff/stauff-germany"
+    },
+    {
+      "text": "Management",
+      "href": "/en/about-stauff/stauff-germany/management"
+    },
+    {
+      "text": "Facts and Figures",
+      "href": "/en/about-stauff/stauff-germany/facts-and-figures"
+    },
+    {
+      "text": "Corporate Policies",
+      "href": "/en/about-stauff/stauff-germany/corporate-policy"
+    },
+    {
+      "text": "Locations in Germany",
+      "href": "/en/about-us/sites/germany"
+    }
+  ],
+  "headings": [
+    "We have a STAUFF sales unit in your region.",
+    "Original STAUFF Port-to-Port Components, System Components and Reservoir Components",
+    "STAUFF Clamps",
+    "STAUFF Connect",
+    "STAUFF Flanges",
+    "STAUFF Manipulated Pipes and Tubes",
+    "STAUFF Hose Connectors",
+    "STAUFF Hose",
+    "STAUFF Hose Assemblies",
+    "STAUFF Quick Release Couplings",
+    "STAUFF Valves",
+    "STAUFF Test",
+    "STAUFF Diagtronics",
+    "STAUFF Filtration Technology",
+    "STAUFF Hydraulic Accessories",
+    "STAUFF E-Learnings"
+  ],
+  "text": "EN DE Register & Login Products and Services Online Shop About STAUFF Blog News Help Centre / Products Original STAUFF Port-to-Port Components, System Components and Reservoir Components For more than 50 years, the companies of STAUFF Group have been developing, manufacturing and distributing pipework equipment and hydraulic components for mechanical and plant engineering and for service and industrial maintenance. The overall range currently includes about 50,000 standard products in ten categories as well as numerous special and system solutions according to customer’s specifications or based on our in-house development. With the STAUFF Digital Platform available at www.stauff.com, commercial customers and users of STAUFF products can not only inform themselves in all detail about the 50,000 components typically available from stock, but also directly purchase these online without complex registration. STAUFF Clamps STAUFF Connect STAUFF Flanges STAUFF Manipulated Pipes and Tubes STAUFF Hose Connectors STAUFF Hose STAUFF Hose Assemblies STAUFF Quick Release Couplings STAUFF Valves STAUFF Test STAUFF Diagtronics STAUFF Filtration Technology STAUFF Hydraulic Accessories STAUFF E-Le",
+  "screenshot": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\blueprint-evidence\\peer-stauff-products.png",
+  "screenshot_sha256": "135d1e63d6d5c68aadd275bd28abf1f608f1afa08f17e6e81ef7f4a85c223897"
+}

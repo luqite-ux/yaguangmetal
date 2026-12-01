@@ -1,0 +1,80 @@
+{
+  "id": "peer-stauff-home",
+  "requested_url": "https://stauff.com/en/",
+  "kind": "peer",
+  "status": 200,
+  "final_url": "https://stauff.com/en/",
+  "title": "Premium manufacturer for hydraulics and fluid technology | STAUFF",
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyFont": "HelveticaNeueLTW1G-Roman, \"Noto Sans SC\", Arial, sans-serif",
+  "h1Text": "Hydraulic and Fluid Power Port-to-Port Solutions",
+  "h1Font": "HelveticaNeueLTW1G-Bold, \"Noto Sans SC\", Arial, sans-serif",
+  "h1Size": "36px",
+  "navCount": 16,
+  "navSample": [
+    {
+      "text": "Online Shop",
+      "href": "/en/category"
+    },
+    {
+      "text": "Blog",
+      "href": "/en/blog"
+    },
+    {
+      "text": "Products and Services",
+      "href": "/en/products-and-services"
+    },
+    {
+      "text": "STAUFF Offering",
+      "href": "/en/products-and-services/stauff-offering"
+    },
+    {
+      "text": "Components",
+      "href": "/en/category"
+    },
+    {
+      "text": "Systems",
+      "href": "/en/products-and-services/stauff-offering/systems"
+    },
+    {
+      "text": "Services",
+      "href": "/en/products-and-services/stauff-offering/services"
+    },
+    {
+      "text": "STAUFF: Now",
+      "href": "/en/products-and-services/stauff-offering/stauff-now"
+    },
+    {
+      "text": "Industries and Application",
+      "href": "/en/products-and-services/industries-and-applications"
+    },
+    {
+      "text": "Mobile Applications",
+      "href": "/en/products-and-services/industries-and-applications/mobile-applications"
+    },
+    {
+      "text": "Industrial Applications",
+      "href": "/en/products-and-services/industries-and-applications/industrial-applications"
+    },
+    {
+      "text": "Marine Applications",
+      "href": "/en/products-and-services/industries-and-applications/marine-applications"
+    }
+  ],
+  "h2Sample": [
+    "We have a STAUFF sales unit in your region.",
+    "For reliable filtration in mobile machinery: New SFM medium-pressure filters from STAUFF",
+    "STAUFF Solutions for Data Centre Infrastructure",
+    "New to the range: STAUFF MCS multi-couplers for efficient hydraulic connections",
+    "STAUFF in 90 Seconds",
+    "Your Advantages with STAUFF",
+    "News from STAUFF",
+    "Upcoming Events",
+    "Your Payment Options in the STAUFF Online Shop"
+  ],
+  "canvasCount": 0,
+  "imgCount": 29,
+  "textExcerpt": "EN DE Register & Login Products and Services Online Shop About STAUFF Blog News Help Centre For reliable filtration in mobile machinery: New SFM medium-pressure filters from STAUFF Lightweight, robust and cost-effective: the new SFM series from STAUFF. Learn more 01 02 03 STAUFF Solutions for Data Centre Infrastructure Comprehensive solutions for fluid conveyance, fastening, connection and infrastructure in data centres Learn more 01 02 03 New to the range: STAUFF MCS multi-couplers for efficient hydraulic connections Easy connection and disconnection of multiple lines with the new STAUFF multi-couplers Learn more 01 02 03 Hydraulic and Fluid Power Port-to-Port Solutions Premium Manufacturer of Original STAUFF Hydraulic and Fluid Power Components from own Design and Production, Ready-to-Install Pipe, Tube and Hose Assemblies and Value-Added Services Components Comprehensive product range",
+  "screenshot": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\blueprint-evidence\\peer-stauff-home.png",
+  "screenshot_sha256": "489019ed8d0c4699109a61536c800c10959f6b9c9a1928023d0f01eb5a958275"
+}
