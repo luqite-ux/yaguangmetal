@@ -139,12 +139,13 @@ export function HeroCarousel({ banners, heroOverride }: { banners?: string[]; he
               <Image
                 src={s.src}
                 alt=""
-                fill
+                width={1920}
+                height={800}
                 loading="eager"
                 fetchPriority={i === 0 ? 'high' : 'low'}
                 priority={i === 0}
                 sizes="100vw"
-                className="object-cover md:!object-center"
+                className="h-full w-full object-cover md:!object-center"
                 style={{ objectPosition: s.mobilePosition }}
               />
               <div
