@@ -4,7 +4,7 @@ import { RfqForm } from './rfq-form'
 
 export function RfqSection() {
   return (
-    <section id="rfq-form" className="border-t border-hairline bg-white py-20 lg:py-28" aria-labelledby="rfq-title">
+    <section id="rfq-form" data-section-id="rfq-conversion" className="border-t border-hairline bg-white py-20 lg:py-28" aria-labelledby="rfq-title">
       <div className="mx-auto grid max-w-[1320px] gap-14 px-5 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-8">
         <div>
           <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-brand">Request for quotation</p>
