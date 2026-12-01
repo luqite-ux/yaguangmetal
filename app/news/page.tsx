@@ -35,7 +35,7 @@ export default async function NewsPage() {
             </div>
             <h2 className="mt-5 text-xl font-semibold tracking-tight text-ink">No technical bulletins published yet</h2>
             <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-steel">
-              Published articles from the enterprise portal will appear here automatically. In the meantime, browse our 20 canonical metal stamping assemblies or request capability specifications directly.
+              Published articles from the enterprise portal will appear here automatically. In the meantime, browse our 20 precision metal stamping assemblies or request capability specifications directly.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link

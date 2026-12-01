@@ -17,6 +17,7 @@
       "ids": []
     }
   ],
-  "decision": "undecided",
-  "items": []
+  "decision": "none",
+  "items": [],
+  "reason": "YaguangMetal implements dedicated #FFFFFF procedural Three.js stamping configurator, HeroCarousel, Radix Accordion, and IntersectionObserver Reveal (components/motion/reveal.tsx) with reduced-motion SVG Blueprint fallback; audited ANLI WebComponents (#f2f1e9/#edf3f0 styles) are incompatible with white-surface design system."
 }

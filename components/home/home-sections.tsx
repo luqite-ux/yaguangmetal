@@ -82,7 +82,7 @@ export function SeriesShowcase({
       <Reveal className="mx-auto max-w-[1320px] px-5 lg:px-8">
         <SectionHeading
           eyebrow="Product catalog"
-          title="Four series, twenty canonical models."
+          title="Four series, twenty standard models."
           description="Stamped assemblies for refrigerators and air conditioners, tubular furniture frames and aluminum refrigeration parts."
         >
           <Link href="/products" className="inline-flex items-center gap-2 text-sm font-medium text-brand hover:underline">

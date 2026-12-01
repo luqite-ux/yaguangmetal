@@ -111,6 +111,7 @@ export function HeroCarousel({ banners, heroOverride }: { banners?: string[]; he
 
   return (
     <section
+      id="hero-carousel"
       aria-roledescription="carousel"
       aria-label="Featured capabilities"
       className="relative w-full overflow-hidden bg-white"
@@ -139,6 +140,8 @@ export function HeroCarousel({ banners, heroOverride }: { banners?: string[]; he
                 src={s.src}
                 alt=""
                 fill
+                loading="eager"
+                fetchPriority={i === 0 ? 'high' : 'low'}
                 priority={i === 0}
                 sizes="100vw"
                 className="object-cover md:!object-center"

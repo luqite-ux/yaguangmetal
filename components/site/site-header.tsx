@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, ChevronDown, Menu } from 'lucide-react'
 import { Sheet, SheetContent, SheetTitle, SheetTrigger, SheetClose } from '@/components/ui/sheet'
 import { navLinks } from '@/lib/site'
@@ -20,6 +20,8 @@ export function SiteHeader() {
   const [megaOpen, setMegaOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [mobileProducts, setMobileProducts] = useState(false)
+  const headerRef = useRef<HTMLElement>(null)
+  const triggerRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
     setMegaOpen(false)
@@ -29,14 +31,27 @@ export function SiteHeader() {
   useEffect(() => {
     if (!megaOpen) return
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setMegaOpen(false)
+      if (e.key === 'Escape') {
+        setMegaOpen(false)
+        triggerRef.current?.focus()
+      }
+    }
+    const onPointerDown = (e: PointerEvent) => {
+      if (headerRef.current && !headerRef.current.contains(e.target as Node)) {
+        setMegaOpen(false)
+      }
     }
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    window.addEventListener('pointerdown', onPointerDown)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      window.removeEventListener('pointerdown', onPointerDown)
+    }
   }, [megaOpen])
 
   return (
     <header
+      ref={headerRef}
       className="sticky top-0 z-50 border-b border-hairline bg-white"
       onMouseLeave={() => setMegaOpen(false)}
     >
@@ -75,6 +90,7 @@ export function SiteHeader() {
                       {link.label}
                     </Link>
                     <button
+                      ref={triggerRef}
                       type="button"
                       aria-expanded={megaOpen}
                       aria-controls="mega-menu"
@@ -205,17 +221,25 @@ export function SiteHeader() {
                 <p className="mt-3 text-2xl font-semibold leading-tight tracking-tight">
                   4 series.
                   <br />
-                  20 canonical models.
+                  20 standard models.
                 </p>
               </div>
-              <Link href="/products" className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-brand">
+              <Link
+                href="/products"
+                onClick={() => setMegaOpen(false)}
+                className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-brand"
+              >
                 Browse all products <ArrowRight className="size-4" aria-hidden />
               </Link>
             </div>
             <ul className="grid grid-cols-4 gap-5">
               {series.map((s) => (
                 <li key={s.id}>
-                  <Link href={`/products?series=${s.id}`} className="group block">
+                  <Link
+                    href={`/products?series=${s.id}`}
+                    onClick={() => setMegaOpen(false)}
+                    className="group block"
+                  >
                     <div className="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-lg border border-hairline bg-white">
                       {s.image && (
                         <Image

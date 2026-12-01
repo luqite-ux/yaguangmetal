@@ -10,18 +10,23 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: 'Products',
     description:
-      'Twenty canonical OEM models across refrigerator stamped assemblies, AC & HVAC components, tubular steel furniture frames and aluminum refrigeration parts.',
+      'Twenty precision OEM stamped models across refrigerator stamped assemblies, AC & HVAC components, tubular steel furniture frames and aluminum refrigeration parts.',
     ...override,
   }
 }
 
-export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ series?: string }> }) {
-  const [{ series: requested }, categories, products, snapshot] = await Promise.all([
+export default async function ProductsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ series?: string; category?: string }>
+}) {
+  const [{ series: requestedSeries, category: requestedCategory }, categories, products, snapshot] = await Promise.all([
     searchParams,
     getCategoriesData(),
     getProductsData(),
     getSiteContentSafe('en'),
   ])
+  const requested = requestedSeries || requestedCategory
   const mappedSeries = requested ? CATEGORY_SLUG_TO_SERIES[requested] : undefined
   const initial: SeriesId | 'all' =
     mappedSeries && categories.some((s) => s.id === mappedSeries) ? mappedSeries : 'all'

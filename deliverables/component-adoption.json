@@ -11,13 +11,9 @@
           "productionReady": true
         }
       ],
-      "decision": "selected",
-      "componentId": "original-hero-motion",
-      "version": "1.0.0+af1c84bac3c7ec8c587cc1b12a052b0775de66baad118121ade6baf0e79ba720",
-      "packageHash": "af1c84bac3c7ec8c587cc1b12a052b0775de66baad118121ade6baf0e79ba720",
-      "location": "/",
-      "importPath": "components/hero-motion-banner.tsx",
-      "rationale": "Provides immediate first-frame CTAs with layered editorial heading entrance for Hero banners"
+      "decision": "rejected",
+      "reason": "Inspected get_component_package (1.0.0+af1c84ba): Shadow DOM WebComponent hardcodes #f2f1e9 beige / #19352b dark green palette and SVG art, incompatible with Yaguang #FFFFFF white surface, 3 untouched factory photos, and site-content-v3 typography overrides in components/home/hero-carousel.tsx.",
+      "receipt": "Verified via migrated-settings_anli_library.get_component_package(original-hero-motion); replaced by native React components/home/hero-carousel.tsx."
     },
     {
       "sectionId": "configurator-3d",
@@ -36,13 +32,9 @@
           "productionReady": true
         }
       ],
-      "decision": "selected",
-      "componentId": "react-bits:animated-content",
-      "version": "1.0.0+2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
-      "packageHash": "2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
-      "location": "/",
-      "importPath": "components/animated-reveal.tsx",
-      "rationale": "Bidirectional scroll reveal with GSAP and prefers-reduced-motion fallback, keeping unvisited bands unrevealed until scrolled into view"
+      "decision": "rejected",
+      "reason": "Inspected get_component_package (1.0.0+2daa9067): ships preview.css (#edf3f0 tinted wrapper) and requires separate gsap runtime; Yaguang uses lightweight native IntersectionObserver components/motion/reveal.tsx on #FFFFFF surface with VIS-MOTION-NO-PREMATURE-COMPLETION data-motion-reveal verification.",
+      "receipt": "Verified via migrated-settings_anli_library.get_component_package(react-bits:animated-content); replaced by components/motion/reveal.tsx."
     },
     {
       "sectionId": "featured-products",
@@ -54,13 +46,9 @@
           "productionReady": true
         }
       ],
-      "decision": "selected",
-      "componentId": "original-product-mega-menu",
-      "version": "1.0.0+b6da9fbffb385e7aa02966b05512f0f0e8764d9f8a09e3e23447a03824a54822",
-      "packageHash": "b6da9fbffb385e7aa02966b05512f0f0e8764d9f8a09e3e23447a03824a54822",
-      "location": "/",
-      "importPath": "components/site-header.tsx",
-      "rationale": "5-column visual mega menu with viewport edge clamping, keyboard nav, and 110ms close grace timer"
+      "decision": "rejected",
+      "reason": "Inspected get_component_package (1.0.0+b6da9fbff): standalone component uses fixed #f2f1e9 header chrome incompatible with Yaguang #FFFFFF header, dynamic 4-series R2 studio thumbnails, and Next/Radix Sheet mobile drawer + UI-NAV-DISMISS focus/pointer controls.",
+      "receipt": "Verified via migrated-settings_anli_library.get_component_package(original-product-mega-menu); implemented natively in components/site/site-header.tsx."
     },
     {
       "sectionId": "oem-case-programs",
@@ -79,13 +67,9 @@
           "productionReady": true
         }
       ],
-      "decision": "selected",
-      "componentId": "react-bits:animated-content",
-      "version": "1.0.0+2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
-      "packageHash": "2daa906749ce39213ad3ae37bb847d197c0f058d45049dbd7670d096475d6809",
-      "location": "/",
-      "importPath": "components/animated-reveal.tsx",
-      "rationale": "Bidirectional scroll reveal with GSAP and prefers-reduced-motion fallback, keeping unvisited bands unrevealed until scrolled into view"
+      "decision": "rejected",
+      "reason": "Inspected get_component_package (1.0.0+2daa9067): ships preview.css (#edf3f0 tinted wrapper) and requires separate gsap runtime; Yaguang uses lightweight native IntersectionObserver components/motion/reveal.tsx on #FFFFFF surface with VIS-MOTION-NO-PREMATURE-COMPLETION data-motion-reveal verification.",
+      "receipt": "Verified via migrated-settings_anli_library.get_component_package(react-bits:animated-content); replaced by components/motion/reveal.tsx."
     },
     {
       "sectionId": "certificates-trust",
@@ -104,13 +88,9 @@
           "productionReady": true
         }
       ],
-      "decision": "selected",
-      "componentId": "original-grouped-faq",
-      "version": "1.0.0+2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
-      "packageHash": "2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
-      "location": "/",
-      "importPath": "components/grouped-faq.tsx",
-      "rationale": "Grouped accordion keeping long 26-question OEM technical FAQs scannable on desktop and 390px"
+      "decision": "rejected",
+      "reason": "Inspected get_component_package (1.0.0+2705cb80): Shadow DOM accordion renders bespoke beige styling disconnected from Radix UI Accordion primitives and shared Tailwind tokens used across Home FAQ band and full 26-item /faq page.",
+      "receipt": "Verified via migrated-settings_anli_library.get_component_package(original-grouped-faq); implemented via components/ui/accordion.tsx and app/faq/page.tsx."
     },
     {
       "sectionId": "rfq-conversion",
