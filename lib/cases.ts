@@ -83,8 +83,8 @@ export const oemCases: OemCase[] = [
       'Evaporator guide strips, wire-tube cold plates & partitions',
     ],
     gallery: [
-      { title: 'Midea Top Cover Stamped Panel', imageUrl: r2Url('cases/midea-top-cover-panel.jpg') },
-      { title: 'Midea Evaporator Guide Rail', imageUrl: r2Url('cases/midea-guide-rail-strip.jpg') },
+      { title: 'Midea Outdoor Hood & Top Cover Plate', imageUrl: r2Url('products/exhaust-hood-top-cover-plate-1.jpg') },
+      { title: 'Midea Condenser Tube-Sheet End Plate', imageUrl: r2Url('products/condenser-tube-sheet-end-plate-1.jpg') },
       { title: 'Midea Evaporator Coil & Cold Plate', imageUrl: r2Url('cases/midea-evaporator-coil-plate.jpg') },
     ],
   },

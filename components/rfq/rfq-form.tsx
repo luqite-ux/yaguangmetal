@@ -106,7 +106,7 @@ export function RfqForm() {
         </div>
 
         <Field>
-          <FieldLabel htmlFor="rfq-phone">Phone / WhatsApp</FieldLabel>
+          <FieldLabel htmlFor="rfq-phone">Telephone / Mobile</FieldLabel>
           <Input id="rfq-phone" name="phone" type="tel" required autoComplete="tel" placeholder="+country code number" value={values.phone} onChange={set('phone')} />
         </Field>
 
@@ -124,7 +124,7 @@ export function RfqForm() {
                     <button
                       type="button"
                       onClick={() => remove(slug)}
-                      className="grid size-5 place-items-center rounded-full text-steel hover:bg-slate-100 hover:text-ink"
+                      className="grid size-5 place-items-center rounded-full text-steel hover:bg-neutral-100 hover:text-ink"
                       aria-label={`Remove ${p.name}`}
                     >
                       <X className="size-3" aria-hidden />

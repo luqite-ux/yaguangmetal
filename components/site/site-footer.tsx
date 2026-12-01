@@ -15,6 +15,7 @@ export function SiteFooter() {
                 alt="Yaguang Metal logo"
                 width={48}
                 height={48}
+                loading="lazy"
                 className="h-12 w-auto object-contain"
               />
               <span className="text-base font-semibold leading-tight">

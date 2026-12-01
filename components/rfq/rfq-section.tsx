@@ -31,7 +31,7 @@ export function RfqSection() {
             <div className="flex gap-4">
               <Phone className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden />
               <div>
-                <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-steel">Phone / WhatsApp</dt>
+                <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-steel">Telephone / Mobile</dt>
                 <dd className="mt-1">
                   <a href={company.phoneHref} className="font-mono font-medium hover:text-brand">
                     {company.phone}
