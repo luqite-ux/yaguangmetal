@@ -145,7 +145,7 @@ export function HeroCarousel({ banners, heroOverride }: { banners?: string[]; he
                 fetchPriority={i === 0 ? 'high' : 'low'}
                 priority={i === 0}
                 sizes="100vw"
-                className="h-full w-full object-cover md:!object-center"
+                className="absolute inset-0 h-full w-full object-cover md:!object-center"
                 style={{ objectPosition: s.mobilePosition }}
               />
               <div

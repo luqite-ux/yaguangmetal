@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "gitSha": "ec577684f8f182a7b3ef1ded0a4cb7d55edd9f16",
+  "browser": "OTHER_BROWSER",
+  "checkedAt": "2026-12-01T17:59:25.123Z",
+  "pageUrl": "https://yaguangmetal.vercel.app/",
+  "viewports": {
+    "desktop": {
+      "visibleSections": [
+        "hero-carousel",
+        "configurator-3d",
+        "manufacturing-footprint",
+        "featured-products",
+        "oem-case-programs",
+        "tooling-qc-metrology",
+        "certificates-trust",
+        "oem-workflow-faq",
+        "rfq-conversion"
+      ],
+      "navigation": [
+        {
+          "label": "Home",
+          "route": "/",
+          "level": 0
+        },
+        {
+          "label": "Products",
+          "route": "/products",
+          "level": 0
+        },
+        {
+          "label": "Refrigerator Stamped Assemblies",
+          "route": "/products?category=refrigerator-stamped-assemblies",
+          "level": 1
+        },
+        {
+          "label": "AC & HVAC Components",
+          "route": "/products?category=ac-hvac-components",
+          "level": 1
+        },
+        {
+          "label": "Aluminum Refrigeration Components",
+          "route": "/products?category=aluminum-refrigeration-components",
+          "level": 1
+        },
+        {
+          "label": "Tubular Steel Furniture Frames",
+          "route": "/products?category=tubular-steel-furniture-frames",
+          "level": 1
+        },
+        {
+          "label": "OEM Cases",
+          "route": "/cases",
+          "level": 0
+        },
+        {
+          "label": "Quality & Certificates",
+          "route": "/quality",
+          "level": 0
+        },
+        {
+          "label": "About & Facilities",
+          "route": "/about",
+          "level": 0
+        },
+        {
+          "label": "FAQ",
+          "route": "/faq",
+          "level": 0
+        },
+        {
+          "label": "Contact & RFQ",
+          "route": "/contact",
+          "level": 0
+        }
+      ],
+      "productLinks": [
+        {
+          "customerProduct": "10 Refrigerator Steel Stamped Components (Backplate, Bottom Plate, Chassis, Reinforcing Bracket, Beams, Door Shell, Compressor Cover)",
+          "category": "Refrigerator Stamped Assemblies",
+          "route": "/products?category=refrigerator-stamped-assemblies"
+        },
+        {
+          "customerProduct": "8 AC & HVAC Stamped Assemblies (Outdoor Chassis, Control Boxes, Duct Partitions, Condenser End Plate, Top Cover)",
+          "category": "AC & HVAC Components",
+          "route": "/products?category=ac-hvac-components"
+        },
+        {
+          "customerProduct": "Aluminum Defrost Drip Tray (0.5–1.5 mm Aluminum Alloy)",
+          "category": "Aluminum Refrigeration Components",
+          "route": "/products?category=aluminum-refrigeration-components"
+        },
+        {
+          "customerProduct": "Indoor-Outdoor Cold-Rolled Steel Chair Frame (1.2–2.0 mm Tube)",
+          "category": "Tubular Steel Furniture Frames",
+          "route": "/products?category=tubular-steel-furniture-frames"
+        }
+      ],
+      "screenshot": {
+        "path": "deliverables/blueprint-evidence/home-desktop.png",
+        "sha256": "54810b62201dd95751d6434def953bae8bc32207fb04340a6df41ed430044c80"
+      }
+    },
+    "mobile390": {
+      "visibleSections": [
+        "hero-carousel",
+        "configurator-3d",
+        "manufacturing-footprint",
+        "featured-products",
+        "oem-case-programs",
+        "tooling-qc-metrology",
+        "certificates-trust",
+        "oem-workflow-faq",
+        "rfq-conversion"
+      ],
+      "navigation": [
+        {
+          "label": "Home",
+          "route": "/",
+          "level": 0
+        },
+        {
+          "label": "Products",
+          "route": "/products",
+          "level": 0
+        },
+        {
+          "label": "Refrigerator Stamped Assemblies",
+          "route": "/products?category=refrigerator-stamped-assemblies",
+          "level": 1
+        },
+        {
+          "label": "AC & HVAC Components",
+          "route": "/products?category=ac-hvac-components",
+          "level": 1
+        },
+        {
+          "label": "Aluminum Refrigeration Components",
+          "route": "/products?category=aluminum-refrigeration-components",
+          "level": 1
+        },
+        {
+          "label": "Tubular Steel Furniture Frames",
+          "route": "/products?category=tubular-steel-furniture-frames",
+          "level": 1
+        },
+        {
+          "label": "OEM Cases",
+          "route": "/cases",
+          "level": 0
+        },
+        {
+          "label": "Quality & Certificates",
+          "route": "/quality",
+          "level": 0
+        },
+        {
+          "label": "About & Facilities",
+          "route": "/about",
+          "level": 0
+        },
+        {
+          "label": "FAQ",
+          "route": "/faq",
+          "level": 0
+        },
+        {
+          "label": "Contact & RFQ",
+          "route": "/contact",
+          "level": 0
+        }
+      ],
+      "productLinks": [
+        {
+          "customerProduct": "10 Refrigerator Steel Stamped Components (Backplate, Bottom Plate, Chassis, Reinforcing Bracket, Beams, Door Shell, Compressor Cover)",
+          "category": "Refrigerator Stamped Assemblies",
+          "route": "/products?category=refrigerator-stamped-assemblies"
+        },
+        {
+          "customerProduct": "8 AC & HVAC Stamped Assemblies (Outdoor Chassis, Control Boxes, Duct Partitions, Condenser End Plate, Top Cover)",
+          "category": "AC & HVAC Components",
+          "route": "/products?category=ac-hvac-components"
+        },
+        {
+          "customerProduct": "Aluminum Defrost Drip Tray (0.5–1.5 mm Aluminum Alloy)",
+          "category": "Aluminum Refrigeration Components",
+          "route": "/products?category=aluminum-refrigeration-components"
+        },
+        {
+          "customerProduct": "Indoor-Outdoor Cold-Rolled Steel Chair Frame (1.2–2.0 mm Tube)",
+          "category": "Tubular Steel Furniture Frames",
+          "route": "/products?category=tubular-steel-furniture-frames"
+        }
+      ],
+      "screenshot": {
+        "path": "deliverables/blueprint-evidence/home-mobile-390.png",
+        "sha256": "78be88e6e5bc142a166db988f5b7a36889b08dc8f4da2a074db43689f09c3930"
+      }
+    }
+  }
+}

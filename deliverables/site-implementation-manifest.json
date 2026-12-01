@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "gitSha": "ec577684f8f182a7b3ef1ded0a4cb7d55edd9f16",
+  "routes": [
+    "/",
+    "/products",
+    "/products?category=refrigerator-stamped-assemblies",
+    "/products?category=ac-hvac-components",
+    "/products?category=aluminum-refrigeration-components",
+    "/products?category=tubular-steel-furniture-frames",
+    "/cases",
+    "/quality",
+    "/about",
+    "/faq",
+    "/contact"
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "route": "/",
+      "level": 0
+    },
+    {
+      "label": "Products",
+      "route": "/products",
+      "level": 0
+    },
+    {
+      "label": "Refrigerator Stamped Assemblies",
+      "route": "/products?category=refrigerator-stamped-assemblies",
+      "level": 1
+    },
+    {
+      "label": "AC & HVAC Components",
+      "route": "/products?category=ac-hvac-components",
+      "level": 1
+    },
+    {
+      "label": "Aluminum Refrigeration Components",
+      "route": "/products?category=aluminum-refrigeration-components",
+      "level": 1
+    },
+    {
+      "label": "Tubular Steel Furniture Frames",
+      "route": "/products?category=tubular-steel-furniture-frames",
+      "level": 1
+    },
+    {
+      "label": "OEM Cases",
+      "route": "/cases",
+      "level": 0
+    },
+    {
+      "label": "Quality & Certificates",
+      "route": "/quality",
+      "level": 0
+    },
+    {
+      "label": "About & Facilities",
+      "route": "/about",
+      "level": 0
+    },
+    {
+      "label": "FAQ",
+      "route": "/faq",
+      "level": 0
+    },
+    {
+      "label": "Contact & RFQ",
+      "route": "/contact",
+      "level": 0
+    }
+  ],
+  "productTaxonomy": [
+    {
+      "customerProduct": "10 Refrigerator Steel Stamped Components (Backplate, Bottom Plate, Chassis, Reinforcing Bracket, Beams, Door Shell, Compressor Cover)",
+      "category": "Refrigerator Stamped Assemblies",
+      "route": "/products?category=refrigerator-stamped-assemblies"
+    },
+    {
+      "customerProduct": "8 AC & HVAC Stamped Assemblies (Outdoor Chassis, Control Boxes, Duct Partitions, Condenser End Plate, Top Cover)",
+      "category": "AC & HVAC Components",
+      "route": "/products?category=ac-hvac-components"
+    },
+    {
+      "customerProduct": "Aluminum Defrost Drip Tray (0.5–1.5 mm Aluminum Alloy)",
+      "category": "Aluminum Refrigeration Components",
+      "route": "/products?category=aluminum-refrigeration-components"
+    },
+    {
+      "customerProduct": "Indoor-Outdoor Cold-Rolled Steel Chair Frame (1.2–2.0 mm Tube)",
+      "category": "Tubular Steel Furniture Frames",
+      "route": "/products?category=tubular-steel-furniture-frames"
+    }
+  ],
+  "homepageSections": [
+    {
+      "sectionId": "hero-carousel",
+      "selector": "#hero-carousel",
+      "visibleTitle": "Establish 1988 precision metal stamping authority with 3 untouched factory/product banners and immediate procurement entry",
+      "sourceFile": "components/home/hero-carousel.tsx",
+      "sourceHash": "80a1edce00bbfae37c80160f641e8b23642aa685fbcbb1d469d2ba8019a0bbe3",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "configurator-3d",
+      "selector": "#configurator-3d",
+      "visibleTitle": "Deliver interactive business-driven procedural Three.js sheet-metal stamping configurator with real procurement parameters linked to RFQ",
+      "sourceFile": "components/configurator/configurator.tsx",
+      "sourceHash": "f1c9231706961c6bfc36895bd885c50c45dcb55d86180ea438442a5b2ea5daff",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "manufacturing-footprint",
+      "selector": "#manufacturing-footprint",
+      "visibleTitle": "Prove enterprise production capacity across 6 specialized facilities and 4 workshop departments",
+      "sourceFile": "components/home/home-sections.tsx",
+      "sourceHash": "79e9130eb7c5af0a1ef21578df98cd71b7ddc502962cb9ff13d1ac9751cccff8",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "featured-products",
+      "selector": "#featured-products",
+      "visibleTitle": "Enable buyers to compare stamped steel and aluminum assemblies across all 4 product series with exact engineering metrics",
+      "sourceFile": "components/home/home-sections.tsx",
+      "sourceHash": "79e9130eb7c5af0a1ef21578df98cd71b7ddc502962cb9ff13d1ac9751cccff8",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "oem-case-programs",
+      "selector": "#oem-case-programs",
+      "visibleTitle": "Showcase real Tier-1 appliance OEM cooperative brands, annual supply share, and application scenarios",
+      "sourceFile": "components/home/home-sections.tsx",
+      "sourceHash": "79e9130eb7c5af0a1ef21578df98cd71b7ddc502962cb9ff13d1ac9751cccff8",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "tooling-qc-metrology",
+      "selector": "#tooling-qc-metrology",
+      "visibleTitle": "Demonstrate 200T-630T press capacity, in-house mold shop, and ISO/RoHS inspection instrumentation",
+      "sourceFile": "components/home/home-sections.tsx",
+      "sourceHash": "79e9130eb7c5af0a1ef21578df98cd71b7ddc502962cb9ff13d1ac9751cccff8",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "certificates-trust",
+      "selector": "#certificates-trust",
+      "visibleTitle": "Individually display every official certificate, production license, and Tier-1 client commendation plaque",
+      "sourceFile": "components/home/home-sections.tsx",
+      "sourceHash": "79e9130eb7c5af0a1ef21578df98cd71b7ddc502962cb9ff13d1ac9751cccff8",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "oem-workflow-faq",
+      "selector": "#oem-workflow-faq",
+      "visibleTitle": "Answer pre-qualification OEM questions on MOQ 500 pcs, 30-day samples, tooling, and QC response without warranty policy violations",
+      "sourceFile": "components/home/home-sections.tsx",
+      "sourceHash": "79e9130eb7c5af0a1ef21578df98cd71b7ddc502962cb9ff13d1ac9751cccff8",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    },
+    {
+      "sectionId": "rfq-conversion",
+      "selector": "#rfq-conversion",
+      "visibleTitle": "Convert qualified engineering and procurement visitors with a configurator-bound RFQ form and mandatory 4-digit CAPTCHA",
+      "sourceFile": "components/rfq/rfq-section.tsx",
+      "sourceHash": "5e109c8235b15306cc1a3b1faaafd818d813ae5513c40506186c3fa59031e327",
+      "desktopVisible": true,
+      "mobile390Visible": true
+    }
+  ],
+  "componentMounts": [],
+  "v0PromptBinding": {
+    "path": "deliverables/v0-prompt.txt",
+    "sha256": "c46c8de7cbbb0cf849b73f865e5e01bb803b7efbf7442680eda6739069686339"
+  },
+  "browserEvidence": {
+    "path": "deliverables/blueprint-evidence/final-browser-evidence.json",
+    "sha256": "82efd3c9bf8e510bd9825db356881eb44ae9e7d6e5e01e9fe5e3796f3659479c"
+  }
+}
