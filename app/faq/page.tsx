@@ -26,7 +26,7 @@ export default async function FaqPage() {
           title="Procurement questions, answered."
           description="Practical technical and commercial guidance for buyers evaluating Jiangsu Yaguang OEM sheet-metal stamping."
         />
-        <Accordion type="single" collapsible className="mt-14 max-w-3xl border-t border-hairline">
+        <Accordion type="multiple" className="mt-14 max-w-3xl border-t border-hairline">
           {faqs.map((f, i) => (
             <AccordionItem key={f.q} value={`q${i}`} className="border-hairline">
               <AccordionTrigger className="py-5 text-left text-base font-medium hover:no-underline">
