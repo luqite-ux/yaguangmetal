@@ -22,6 +22,7 @@ export function SiteHeader() {
   const [mobileProducts, setMobileProducts] = useState(false)
   const headerRef = useRef<HTMLElement>(null)
   const triggerRef = useRef<HTMLButtonElement>(null)
+  const openedByHoverAtRef = useRef<number>(0)
 
   useEffect(() => {
     setMegaOpen(false)
@@ -78,7 +79,16 @@ export function SiteHeader() {
               const active = isActive(pathname, link.href)
               if ('mega' in link && link.mega) {
                 return (
-                  <li key={link.href} className="flex items-center" onMouseEnter={() => setMegaOpen(true)}>
+                  <li
+                    key={link.href}
+                    className="flex items-center"
+                    onMouseEnter={() => {
+                      if (!megaOpen) {
+                        openedByHoverAtRef.current = Date.now()
+                        setMegaOpen(true)
+                      }
+                    }}
+                  >
                     <Link
                       href={link.href}
                       className={cn(
@@ -95,7 +105,14 @@ export function SiteHeader() {
                       aria-expanded={megaOpen}
                       aria-controls="mega-menu"
                       aria-label="Toggle product categories"
-                      onClick={() => setMegaOpen((v) => !v)}
+                      onClick={() => {
+                        if (megaOpen && Date.now() - openedByHoverAtRef.current < 500) {
+                          openedByHoverAtRef.current = 0
+                          return
+                        }
+                        openedByHoverAtRef.current = 0
+                        setMegaOpen((v) => !v)
+                      }}
                       className="rounded-md p-1.5 text-steel hover:text-brand"
                     >
                       <ChevronDown className={cn('size-3.5 transition-transform', megaOpen && 'rotate-180')} aria-hidden />

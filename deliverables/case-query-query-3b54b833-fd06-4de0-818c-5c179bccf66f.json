@@ -1,0 +1,41 @@
+{
+  "context": {
+    "projectId": "project-0f3c31b2-6409-479e-a136-c566b7a07113",
+    "runId": "run-b5a0f0dd-777f-42fe-9c43-623f8ac75500",
+    "purpose": "build"
+  },
+  "localRequestId": "query-3b54b833-fd06-4de0-818c-5c179bccf66f",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "5",
+    "query": "metal"
+  },
+  "at": "2026-12-01T16:05:31.144Z",
+  "status": 200,
+  "response": {
+    "total": 0,
+    "limit": 5,
+    "items": [],
+    "meta": {
+      "searchVersion": "fuzzy-v2",
+      "normalizedIndustry": null,
+      "normalizedRegion": null,
+      "normalizedSort": "relevance",
+      "concepts": [
+        "metal"
+      ],
+      "rawTerms": [
+        "metal"
+      ],
+      "ignoredGenericTerms": false,
+      "matchDetails": [],
+      "experimental": true,
+      "requestId": "query-3b54b833-fd06-4de0-818c-5c179bccf66f",
+      "traceStatus": "recorded",
+      "responseHash": "7c149a08a1e1bb789717adf2cb72a2141838d095e89a6e9483e8a6eabfa3ccae",
+      "contextStatus": "linked",
+      "transport": "mcp"
+    }
+  }
+}
