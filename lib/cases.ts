@@ -29,10 +29,10 @@ export const oemCases: OemCase[] = [
       'BM21 embossed rear plates & upper door hinges',
     ],
     gallery: [
-      { title: 'Haier 1252 Vertical Stamped Backplate', imageUrl: r2Url('cases/haier-1252-vertical-back-assembly.jpg') },
-      { title: 'Haier 4703 Perforated Top Beam', imageUrl: r2Url('cases/haier-4703-top-beam-stamped.jpg') },
-      { title: 'Haier BM21 Embossed Rear Plate', imageUrl: r2Url('cases/haier-bm21-backplate-embossed.jpg') },
-      { title: 'Haier Upper Hinge Stamped Pair', imageUrl: r2Url('cases/haier-upper-hinge-pair.jpg') },
+      { title: 'Haier 1252 Vertical Stamped Backplate', imageUrl: r2Url('cases/haier-1252-vertical-back-assembly-hd.jpg') },
+      { title: 'Haier 4703 Perforated Top Beam', imageUrl: r2Url('cases/haier-4703-top-beam-stamped-hd.jpg') },
+      { title: 'Haier Upper Hinge Stamped Pair', imageUrl: r2Url('cases/haier-bm21-backplate-embossed-hd.jpg') },
+      { title: 'Haier BM21 Embossed Rear Plate', imageUrl: r2Url('cases/haier-upper-hinge-pair-hd.jpg') },
     ],
   },
   {
@@ -66,9 +66,9 @@ export const oemCases: OemCase[] = [
       'Split AC outdoor chassis, electrical boxes & partitions',
     ],
     gallery: [
-      { title: 'Hisense 915 Center Beam Assembly', imageUrl: r2Url('cases/hisense-915-middle-beam.jpg') },
-      { title: 'Hisense 722 Upper Front Beam', imageUrl: r2Url('cases/hisense-722-upper-beam.jpg') },
-      { title: 'Hisense 572 Punched Vertical Beam', imageUrl: r2Url('cases/hisense-572-vertical-beam.jpg') },
+      { title: 'Hisense 915 Center Beam Assembly', imageUrl: r2Url('cases/hisense-915-middle-beam-hd.jpg') },
+      { title: 'Hisense 722 Upper Front Beam', imageUrl: r2Url('cases/hisense-722-upper-beam-hd.jpg') },
+      { title: 'Hisense 572 Punched Vertical Beam', imageUrl: r2Url('cases/hisense-572-vertical-beam-hd.jpg') },
     ],
   },
   {
@@ -85,7 +85,7 @@ export const oemCases: OemCase[] = [
     gallery: [
       { title: 'Midea Outdoor Hood & Top Cover Plate', imageUrl: r2Url('products/exhaust-hood-top-cover-plate-1.jpg') },
       { title: 'Midea Condenser Tube-Sheet End Plate', imageUrl: r2Url('products/condenser-tube-sheet-end-plate-1.jpg') },
-      { title: 'Midea Evaporator Coil & Cold Plate', imageUrl: r2Url('cases/midea-evaporator-coil-plate.jpg') },
+      { title: 'Midea Evaporator Coil & Cold Plate', imageUrl: r2Url('cases/midea-evaporator-coil-plate-hd.jpg') },
     ],
   },
   {
@@ -100,8 +100,8 @@ export const oemCases: OemCase[] = [
       'Precision appliance stamping verified by salt-spray labs',
     ],
     gallery: [
-      { title: 'Samsung Multi-Layer Evaporator 1', imageUrl: r2Url('cases/samsung-wire-evaporator-1.jpg') },
-      { title: 'Samsung Finned Evaporator 2', imageUrl: r2Url('cases/samsung-wire-evaporator-2.jpg') },
+      { title: 'Samsung Multi-Layer Evaporator 1', imageUrl: r2Url('cases/samsung-wire-evaporator-1-hd.jpg') },
+      { title: 'Samsung Finned Evaporator 2', imageUrl: r2Url('cases/samsung-wire-evaporator-2-hd.jpg') },
       { title: 'Samsung Quality Excellence Plaque', imageUrl: r2Url('certificates/12-samsung-quality-excellence-2010.jpg') },
     ],
   },
@@ -118,9 +118,9 @@ export const oemCases: OemCase[] = [
       'Sanyo stamped compressor cover & base support plates',
     ],
     gallery: [
-      { title: 'Sanyo Compressor Support Plate', imageUrl: r2Url('cases/sanyo-compressor-plate.jpg') },
+      { title: 'Sanyo Compressor Support Plate', imageUrl: r2Url('cases/sanyo-compressor-plate-hd.jpg') },
       { title: 'Frestech Key Supplier Plaque', imageUrl: r2Url('certificates/13-frestech-key-supplier-2006.jpg') },
-      { title: 'Deep-Drawn Aluminum Drip Tray', imageUrl: r2Url('cases/haier-defrost-drip-tray.jpg') },
+      { title: 'Deep-Drawn Aluminum Drip Tray', imageUrl: r2Url('cases/haier-defrost-drip-tray-hd.jpg') },
     ],
   },
 ]

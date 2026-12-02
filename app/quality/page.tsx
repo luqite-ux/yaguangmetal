@@ -38,13 +38,13 @@ export default async function QualityPage() {
         />
 
         <div className="mt-16 grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-20">
-          <div className="relative aspect-[2/1] overflow-hidden rounded-lg border border-hairline">
+          <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-hairline bg-white">
             <Image
-              src={r2Url('quality/salt-spray-lab.jpg')}
-              alt="Salt-spray corrosion testing laboratory with glazed inspection windows"
+              src={r2Url('quality/optical-projector-2d.jpg')}
+              alt="QA engineer inspecting stamped metal part tolerances on a 2D optical measurement projector"
               fill
               sizes="(min-width:1024px) 700px, 100vw"
-              className="object-cover object-[50%_88%]"
+              className="object-cover object-center"
             />
           </div>
           <div>

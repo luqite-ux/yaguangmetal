@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { ArrowRight, CheckCircle2, Layers } from 'lucide-react'
 import { SectionHeading } from '@/components/site/section-heading'
 import { Reveal } from '@/components/motion/reveal'
+import { CountUpNumber } from '@/components/motion/count-up'
 import { r2Url } from '@/lib/media-r2'
 import { equipment, faqEntries, plants, scaleStats, workshops, type FaqEntry } from '@/lib/site'
 import { products as defaultProducts, productsInSeries, series as defaultSeries, type Product, type Series } from '@/lib/products'
@@ -44,7 +45,7 @@ export function StatsBand() {
                   }`}
                 >
                   <dd className="font-mono text-4xl font-medium tracking-tight sm:text-5xl lg:text-6xl">
-                    {s.value}
+                    <CountUpNumber value={s.value} />
                     {'unit' in s && <span className="ml-1 text-2xl text-steel">{s.unit}</span>}
                   </dd>
                   <dt className="mt-3 text-sm font-medium">{s.label}</dt>
@@ -55,7 +56,9 @@ export function StatsBand() {
             <ul className="mt-8 grid gap-x-8 gap-y-3 sm:grid-cols-2">
               {workshops.map((w) => (
                 <li key={w.label} className="flex items-baseline gap-3 text-sm">
-                  <span className="font-mono text-lg font-medium text-brand">{w.count}</span>
+                  <span className="font-mono text-lg font-medium text-brand">
+                    <CountUpNumber value={w.count} durationMs={850} />
+                  </span>
                   <span>
                     {w.label}
                     <span className="block text-xs text-steel">{w.detail}</span>
@@ -94,31 +97,36 @@ export function SeriesShowcase({
         </span>
 
         <ul className="mt-14 grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-4">
-          {seriesList.map((s, i) => (
-            <li key={s.id} className={i % 2 === 1 ? 'lg:mt-10' : ''}>
-              <Link href={`/products?series=${s.id}`} className="group block">
-                <div className="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-lg border border-hairline bg-white">
-                  {s.image ? (
-                    <Image
-                      src={s.image}
-                      alt={s.title}
-                      fill
-                      sizes="(min-width:1024px) 300px, (min-width:768px) 45vw, 100vw"
-                      className="object-contain p-5 transition-transform duration-500 group-hover:scale-[1.04]"
-                    />
-                  ) : (
-                    <Layers className="size-14 text-neutral-300" strokeWidth={1} aria-hidden />
-                  )}
-                  <span className="absolute left-3.5 top-3 font-mono text-[11px] text-steel">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                </div>
-                <h3 className="mt-4 text-lg font-semibold leading-snug tracking-tight group-hover:text-brand">{s.title}</h3>
-                <p className="mt-1 font-mono text-xs text-steel">{productsInSeries(s.id, productList).length} models</p>
-                <p className="mt-2.5 text-sm leading-relaxed text-steel">{s.blurb}</p>
-              </Link>
-            </li>
-          ))}
+          {seriesList.map((s, i) => {
+            const count = productsInSeries(s.id, productList).length
+            return (
+              <li key={s.id}>
+                <Link href={`/products?series=${s.id}`} className="group block">
+                  <div className="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-lg border border-hairline bg-white">
+                    {s.image ? (
+                      <Image
+                        src={s.image}
+                        alt={s.title}
+                        fill
+                        sizes="(min-width:1024px) 320px, (min-width:768px) 45vw, 100vw"
+                        className="object-contain p-1.5 transition-transform duration-500 group-hover:scale-[1.04]"
+                      />
+                    ) : (
+                      <Layers className="size-14 text-neutral-300" strokeWidth={1} aria-hidden />
+                    )}
+                    <span className="absolute left-3.5 top-3 font-mono text-[11px] text-steel">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                  </div>
+                  <h3 className="mt-4 text-lg font-semibold leading-snug tracking-tight group-hover:text-brand">{s.title}</h3>
+                  <p className="mt-1 font-mono text-xs text-steel">
+                    {count} {count === 1 ? 'model' : 'models'}
+                  </p>
+                  <p className="mt-2.5 text-sm leading-relaxed text-steel">{s.blurb}</p>
+                </Link>
+              </li>
+            )
+          })}
         </ul>
       </Reveal>
     </section>
@@ -147,13 +155,13 @@ export function CapabilityBand() {
         <div>
           <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-brand">Campus & equipment</p>
           <h3 className="mt-4 text-2xl font-semibold tracking-tight">300+ metal processing machines across Jiangsu & Shandong.</h3>
-          <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-lg border border-hairline bg-white">
+          <div className="relative mt-6 aspect-[2/1] overflow-hidden rounded-lg border border-hairline bg-white">
             <Image
               src={r2Url('company/hq-gate.jpg')}
               alt="Jiangsu Yaguang Metal Products headquarters manufacturing campus gate"
               fill
               sizes="(min-width:1024px) 580px, 100vw"
-              className="object-cover"
+              className="object-cover object-left"
             />
           </div>
           <ul className="mt-6 grid gap-x-8 sm:grid-cols-2">
@@ -178,11 +186,11 @@ export function ToolingMetrologyBand() {
       <Reveal className="mx-auto grid max-w-[1320px] items-center gap-12 px-5 lg:grid-cols-[1.05fr_1fr] lg:gap-20 lg:px-8">
         <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-hairline bg-white">
           <Image
-            src={r2Url('quality/salt-spray-lab.jpg')}
-            alt="In-house Yaguang salt-spray corrosion and metrology testing laboratory"
+            src={r2Url('company/mold-workshop.jpg')}
+            alt="In-house Yaguang progressive die and mold workshop with overhead crane and tooling stations"
             fill
             sizes="(min-width:1024px) 620px, 100vw"
-            className="object-cover object-[50%_75%]"
+            className="object-cover object-center"
           />
         </div>
         <div>

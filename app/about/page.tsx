@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { SectionHeading } from '@/components/site/section-heading'
+import { Reveal } from '@/components/motion/reveal'
+import { CountUpNumber } from '@/components/motion/count-up'
 import { r2Url } from '@/lib/media-r2'
 import { scaleStats, workshops } from '@/lib/site'
 import { getTenantSettingsData } from '@/lib/data-loader'
@@ -40,17 +42,19 @@ export default async function AboutPage() {
           />
         </div>
 
-        <dl className="mt-12 grid grid-cols-2 border-t border-hairline lg:grid-cols-5">
-          {scaleStats.map((s) => (
-            <div key={s.label} className="border-b border-hairline py-6 pr-4 lg:border-b-0">
-              <dd className="font-mono text-4xl font-medium tracking-tight">
-                {s.value}
-                {'unit' in s && <span className="ml-1 text-lg text-steel">{s.unit}</span>}
-              </dd>
-              <dt className="mt-2 text-sm font-medium">{s.label}</dt>
-            </div>
-          ))}
-        </dl>
+        <Reveal>
+          <dl className="mt-12 grid grid-cols-2 border-t border-hairline lg:grid-cols-5">
+            {scaleStats.map((s) => (
+              <div key={s.label} className="border-b border-hairline py-6 pr-4 lg:border-b-0">
+                <dd className="font-mono text-4xl font-medium tracking-tight">
+                  <CountUpNumber value={s.value} />
+                  {'unit' in s && <span className="ml-1 text-lg text-steel">{s.unit}</span>}
+                </dd>
+                <dt className="mt-2 text-sm font-medium">{s.label}</dt>
+              </div>
+            ))}
+          </dl>
+        </Reveal>
 
         <div className="mt-24 grid gap-14 lg:grid-cols-2 lg:gap-24">
           <section aria-labelledby="story">
@@ -87,7 +91,13 @@ export default async function AboutPage() {
             {branches.map((p) => (
               <li key={p.name} className="overflow-hidden rounded-lg border border-hairline bg-white">
                 <div className="relative aspect-[16/10] w-full bg-white">
-                  <Image src={p.image} alt={p.name} fill sizes="(min-width:1024px) 400px, 48vw" className="object-cover" />
+                  <Image
+                    src={p.image}
+                    alt={p.name}
+                    fill
+                    sizes="(min-width:1024px) 400px, 48vw"
+                    className={p.image.includes('hq-gate') ? 'object-cover object-left' : 'object-cover'}
+                  />
                 </div>
                 <div className="border-t border-hairline p-4">
                   <div className="flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-[0.12em]">

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "gitSha": "f09b9748c22494f863905943d1c7aeb707255d86",
+  "gitSha": "7b6f937b22a55899f9e3c30f2b5eae59e11e25a7",
   "routes": [
     "/",
     "/products",
@@ -183,6 +183,6 @@
   },
   "browserEvidence": {
     "path": "deliverables/blueprint-evidence/final-browser-evidence.json",
-    "sha256": "93fabbc61f010d6f151b9582a2ec3dd46da89df2b86bad302e259b816ca2bf7f"
+    "sha256": "b9899155f9a24992ab3e2246f6bbc90fb4d06e59bb428976afe7e5b20c46d85d"
   }
 }

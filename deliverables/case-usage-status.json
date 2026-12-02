@@ -6,7 +6,7 @@
   },
   "scope": "current-run-only",
   "otherRunIds": [],
-  "checkedAt": "2026-12-01T18:26:23.516Z",
+  "checkedAt": "2026-12-01T23:22:45.523Z",
   "complete": true,
   "issues": [],
   "pending": 0,
@@ -138,6 +138,22 @@
       "pageUrl": "https://yaguangmetal.vercel.app",
       "notes": "viewport=mobile_390; gitSha=6c0298ec2ed564b4686bc93c02925a7a00d11701; Yaguang Metal mobile_390 delivery SHA 6c0298ec",
       "image": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-usage-assets\\event-4015323f-ff46-4f3d-912e-d58ffcafecfc.image",
+      "sent": true
+    },
+    {
+      "eventId": "event-18c74e0c-3652-43ae-80af-d16663e6dd05",
+      "requestId": "query-3b54b833-fd06-4de0-818c-5c179bccf66f",
+      "pageUrl": "https://yaguangmetal.com",
+      "notes": "viewport=desktop; gitSha=7b6f937b22a55899f9e3c30f2b5eae59e11e25a7; Yaguang Metal formal https://yaguangmetal.com desktop delivery SHA 7b6f937b",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-usage-assets\\event-18c74e0c-3652-43ae-80af-d16663e6dd05.image",
+      "sent": true
+    },
+    {
+      "eventId": "event-2bb18390-0eec-4edb-85bb-8f4741e4db4a",
+      "requestId": "query-3b54b833-fd06-4de0-818c-5c179bccf66f",
+      "pageUrl": "https://yaguangmetal.com",
+      "notes": "viewport=mobile_390; gitSha=7b6f937b22a55899f9e3c30f2b5eae59e11e25a7; Yaguang Metal formal https://yaguangmetal.com mobile_390 delivery SHA 7b6f937b",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\yaguangmetal\\deliverables\\case-usage-assets\\event-2bb18390-0eec-4edb-85bb-8f4741e4db4a.image",
       "sent": true
     }
   ],

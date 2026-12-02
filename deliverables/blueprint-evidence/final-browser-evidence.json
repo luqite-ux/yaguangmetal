@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "gitSha": "f09b9748c22494f863905943d1c7aeb707255d86",
+  "gitSha": "7b6f937b22a55899f9e3c30f2b5eae59e11e25a7",
   "browser": "OTHER_BROWSER",
-  "checkedAt": "2026-12-01T23:08:50.569Z",
+  "checkedAt": "2026-12-01T23:19:57.835Z",
   "pageUrl": "https://yaguangmetal.com/",
   "viewports": {
     "desktop": {
@@ -98,7 +98,7 @@
       ],
       "screenshot": {
         "path": "deliverables/blueprint-evidence/home-desktop.png",
-        "sha256": "65fa103d78371c1a1c4b3d6b7b69dc066f06a520bb9ed8f741ebdb515548ceb9"
+        "sha256": "be272f81fedb4b3c6c36f04aa42e91c62a6272f077db3861bb7aef344193a3e9"
       }
     },
     "mobile390": {
@@ -194,7 +194,7 @@
       ],
       "screenshot": {
         "path": "deliverables/blueprint-evidence/home-mobile-390.png",
-        "sha256": "be557c2c3b3bcfcb79eb5992e92763b6de220db29d9477f5bffdb2f27c259ef0"
+        "sha256": "4c3f98d9add3e5c3dc8386093019247e317235b8bce2cab5344e26a936dc66d9"
       }
     }
   }

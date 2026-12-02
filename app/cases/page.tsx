@@ -3,6 +3,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { SectionHeading } from '@/components/site/section-heading'
+import { Reveal } from '@/components/motion/reveal'
+import { CountUpNumber } from '@/components/motion/count-up'
 import { getTenantSettingsData } from '@/lib/data-loader'
 import { getSiteContentSafe, siteContentMetadata } from '@/lib/site-content/site-content'
 
@@ -28,20 +30,24 @@ export default async function CasesPage() {
           description="Multi-plant OEM metal stamping cooperation spanning Haier (54% supply share), LG Electronics (30%+), Hisense (40% combined), Midea, Samsung, Sanyo, Frestech, and Aucma."
         />
 
-        <dl className="mt-14 grid grid-cols-2 border-y border-hairline sm:grid-cols-4">
-          {[
-            ['54%', 'Haier Procurement Share', 'RMB 190M annual supply'],
-            ['30%+', 'LG Procurement Share', 'RMB 240M + 10M annual supply'],
-            ['40%', 'Hisense Combined Share', 'RMB 80M Huzhou AC + RMB 60M Yangzhou'],
-            ['3%', 'Aucma Share', 'RMB 10M annual cold-chain hardware'],
-          ].map(([stat, label, note], i) => (
-            <div key={label} className={`py-6 ${i > 0 ? 'sm:border-l sm:border-hairline sm:pl-6' : 'pr-4'}`}>
-              <dd className="font-mono text-3xl font-semibold tracking-tight text-brand lg:text-4xl">{stat}</dd>
-              <dt className="mt-2 text-sm font-medium text-ink">{label}</dt>
-              <p className="mt-0.5 text-xs text-steel">{note}</p>
-            </div>
-          ))}
-        </dl>
+        <Reveal>
+          <dl className="mt-14 grid grid-cols-2 border-y border-hairline sm:grid-cols-4">
+            {[
+              ['54%', 'Haier Procurement Share', 'RMB 190M annual supply'],
+              ['30%+', 'LG Procurement Share', 'RMB 240M + 10M annual supply'],
+              ['40%', 'Hisense Combined Share', 'RMB 80M Huzhou AC + RMB 60M Yangzhou'],
+              ['3%', 'Aucma Share', 'RMB 10M annual cold-chain hardware'],
+            ].map(([stat, label, note], i) => (
+              <div key={label} className={`py-6 ${i > 0 ? 'sm:border-l sm:border-hairline sm:pl-6' : 'pr-4'}`}>
+                <dd className="font-mono text-3xl font-semibold tracking-tight text-brand lg:text-4xl">
+                  <CountUpNumber value={stat} />
+                </dd>
+                <dt className="mt-2 text-sm font-medium text-ink">{label}</dt>
+                <p className="mt-0.5 text-xs text-steel">{note}</p>
+              </div>
+            ))}
+          </dl>
+        </Reveal>
 
         <ul className="mt-16 divide-y divide-hairline border-b border-hairline">
           {cases.map((c, i) => (

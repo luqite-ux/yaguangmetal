@@ -3,13 +3,13 @@
   "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
   "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
   "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
-  "deploymentSha": "f09b9748c22494f863905943d1c7aeb707255d86",
+  "deploymentSha": "7b6f937b22a55899f9e3c30f2b5eae59e11e25a7",
   "guardVersion": "1",
   "check": "renewalRecovery",
   "result": "PASS",
   "productionVerified": true,
-  "probeDeployment": "dpl_Ep2tv3BEy2f41dQeLxPU2MCc1tWb",
-  "cleanDeployment": "dpl_CyGYiaA2BgMDitpHz4shQy92pCSC",
+  "probeDeployment": "dpl_BTh5DEot45u9aNeYMsTy7U5MHRms",
+  "cleanDeployment": "dpl_9waJnnXv1uu8ugmBuR1dXbXx53u7",
   "evidence": {
     "mode": "active",
     "path": "/",
@@ -17,7 +17,7 @@
     "expiredMarker": false,
     "brandVisible": true,
     "location": null,
-    "verifiedAt": "2026-12-01T23:07:15.136Z"
+    "verifiedAt": "2026-12-01T23:19:12.260Z"
   },
-  "verifiedAt": "2026-12-01T23:07:49.679Z"
+  "verifiedAt": "2026-12-01T23:19:41.774Z"
 }

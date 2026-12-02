@@ -154,9 +154,9 @@ export function HeroCarousel({ banners, heroOverride }: { banners?: string[]; he
                   'pointer-events-none absolute inset-0',
                   s.tone === 'light'
                     ? s.align === 'left'
-                      ? 'bg-neutral-950/35 sm:bg-transparent sm:bg-gradient-to-r sm:from-neutral-950/65 sm:via-neutral-950/30 sm:to-transparent'
-                      : 'bg-neutral-950/40 sm:bg-transparent sm:bg-gradient-to-l sm:from-neutral-950/65 sm:via-neutral-950/30 sm:to-transparent'
-                    : 'bg-white/75 sm:bg-transparent sm:bg-gradient-to-l sm:from-white/85 sm:via-white/45 sm:to-transparent',
+                      ? 'bg-neutral-950/20 sm:bg-transparent sm:bg-gradient-to-r sm:from-neutral-950/28 sm:via-transparent sm:to-transparent'
+                      : 'bg-neutral-950/20 sm:bg-transparent sm:bg-gradient-to-l sm:from-neutral-950/28 sm:via-transparent sm:to-transparent'
+                    : 'bg-white/30 sm:bg-none sm:bg-transparent',
                 )}
               />
               <div
