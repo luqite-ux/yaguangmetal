@@ -3,7 +3,7 @@
   "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
   "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
   "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
-  "deploymentSha": "7b6f937b22a55899f9e3c30f2b5eae59e11e25a7",
+  "deploymentSha": "bf23b87628b71b1601ba7249c320315e904865d2",
   "guardVersion": "1",
   "check": "backendRegistration",
   "result": "PASS",
@@ -13,5 +13,5 @@
     "enforcement_enabled": false,
     "guard_version": "1"
   },
-  "verifiedAt": "2026-12-01T23:19:41.774Z"
+  "verifiedAt": "2026-12-02T01:41:35.265Z"
 }

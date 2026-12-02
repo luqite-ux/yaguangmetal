@@ -3,11 +3,11 @@
   "taskId": "46feb94f-2d20-489d-bf69-f6756d393b67",
   "customerTenantId": "75225583-f223-467e-b621-488cd56efa26",
   "environmentId": "prj_G7kGIonlfL1jUkLOXelLrqFzDesj",
-  "deploymentSha": "7b6f937b22a55899f9e3c30f2b5eae59e11e25a7",
+  "deploymentSha": "bf23b87628b71b1601ba7249c320315e904865d2",
   "guardVersion": "1",
   "host": "yaguangmetal.com",
-  "probeDeployment": "dpl_BTh5DEot45u9aNeYMsTy7U5MHRms",
-  "cleanDeployment": "dpl_9waJnnXv1uu8ugmBuR1dXbXx53u7",
+  "probeDeployment": "dpl_FkvraRmxtzHnfuMu69me1qTnQR6J",
+  "cleanDeployment": "dpl_4eZ4mWSGywWtPpmYuT6NGE1DsExm",
   "result": "PASS",
   "checks": {
     "normal": {
@@ -17,7 +17,7 @@
       "expiredMarker": false,
       "brandVisible": true,
       "location": null,
-      "verifiedAt": "2026-12-01T23:19:09.666Z"
+      "verifiedAt": "2026-12-02T01:41:03.431Z"
     },
     "simulatedExpired": {
       "home": {
@@ -27,7 +27,7 @@
         "expiredMarker": true,
         "brandVisible": true,
         "location": null,
-        "verifiedAt": "2026-12-01T23:19:10.128Z"
+        "verifiedAt": "2026-12-02T01:41:04.248Z"
       },
       "products": {
         "mode": "expired",
@@ -36,7 +36,7 @@
         "expiredMarker": true,
         "brandVisible": true,
         "location": null,
-        "verifiedAt": "2026-12-01T23:19:10.423Z"
+        "verifiedAt": "2026-12-02T01:41:04.750Z"
       }
     },
     "renewalRecovery": {
@@ -46,7 +46,7 @@
       "expiredMarker": false,
       "brandVisible": true,
       "location": null,
-      "verifiedAt": "2026-12-01T23:19:12.260Z"
+      "verifiedAt": "2026-12-02T01:41:06.943Z"
     },
     "adminReachable": {
       "login": {
@@ -56,7 +56,7 @@
         "expiredMarker": false,
         "brandVisible": true,
         "location": null,
-        "verifiedAt": "2026-12-01T23:19:13.308Z"
+        "verifiedAt": "2026-12-02T01:41:07.596Z"
       },
       "adminRedirect": {
         "mode": "expired",
@@ -64,8 +64,8 @@
         "http": 307,
         "expiredMarker": false,
         "brandVisible": false,
-        "location": "/admin/login?guard_probe=431641ce-01da-408f-a4d4-6964cde8369e-1796167153308&reason=unauthorized",
-        "verifiedAt": "2026-12-01T23:19:13.602Z"
+        "location": "/admin/login?guard_probe=06715c9c-2352-4e53-b6c5-5f8a2a65c813-1796175667596&reason=unauthorized",
+        "verifiedAt": "2026-12-02T01:41:08.029Z"
       },
       "icon": {
         "mode": "expired",
@@ -74,7 +74,7 @@
         "expiredMarker": false,
         "brandVisible": true,
         "location": null,
-        "verifiedAt": "2026-12-01T23:19:14.238Z"
+        "verifiedAt": "2026-12-02T01:41:08.960Z"
       }
     }
   },
@@ -82,5 +82,5 @@
     "result": "PASS",
     "remainingEnvCount": 0
   },
-  "completedAt": "2026-12-01T23:19:41.774Z"
+  "completedAt": "2026-12-02T01:41:35.265Z"
 }
