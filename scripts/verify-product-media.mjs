@@ -23,5 +23,11 @@ if (oemCasesSection.includes('17-lg-cost-competitiveness-1st.jpg')) {
 if (oemCasesSection.includes('samsung-wire-evaporator-3.jpg')) {
   throw new Error('oemCases still references uncleaned samsung-wire-evaporator-3.jpg')
 }
+if (oemCasesSection.includes('13-frestech-key-supplier-2006.jpg')) {
+  throw new Error('oemCases still references certificates/13-frestech-key-supplier-2006.jpg')
+}
+if (oemCasesSection.includes('haier-4703-top-beam-stamped-hd.jpg')) {
+  throw new Error('oemCases still references off-white haier-4703-top-beam-stamped-hd.jpg')
+}
 
 console.log(`PASS verify-product-media: ${productEntries.length}/40 product URLs on -v2, oemCases LG award removed.`)

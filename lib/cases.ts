@@ -30,7 +30,7 @@ export const oemCases: OemCase[] = [
     ],
     gallery: [
       { title: 'Haier 1252 Vertical Stamped Backplate', imageUrl: r2Url('cases/haier-1252-vertical-back-assembly-hd.jpg') },
-      { title: 'Haier 4703 Perforated Top Beam', imageUrl: r2Url('cases/haier-4703-top-beam-stamped-hd.jpg') },
+      { title: 'Haier 4703 Perforated Top Beam', imageUrl: r2Url('products/upper-front-beam-1.jpg') },
       { title: 'Haier Upper Hinge Stamped Pair', imageUrl: r2Url('cases/haier-bm21-backplate-embossed-hd.jpg') },
       { title: 'Haier BM21 Embossed Rear Plate', imageUrl: r2Url('cases/haier-upper-hinge-pair-hd.jpg') },
     ],
@@ -119,7 +119,7 @@ export const oemCases: OemCase[] = [
     ],
     gallery: [
       { title: 'Sanyo Compressor Support Plate', imageUrl: r2Url('cases/sanyo-compressor-plate-hd.jpg') },
-      { title: 'Frestech Key Supplier Plaque', imageUrl: r2Url('certificates/13-frestech-key-supplier-2006.jpg') },
+      { title: 'Commercial Cold-Chain Structural Beam', imageUrl: r2Url('products/lower-beam-1.jpg') },
       { title: 'Deep-Drawn Aluminum Drip Tray', imageUrl: r2Url('cases/haier-defrost-drip-tray-hd.jpg') },
     ],
   },
