@@ -48,7 +48,7 @@ export const oemCases: OemCase[] = [
       'Yangzhou refrigerator structural stamping line supply',
     ],
     gallery: [
-      { title: 'LG Cost Competitiveness 1st Place', imageUrl: r2Url('certificates/17-lg-cost-competitiveness-1st.jpg') },
+      { title: 'Refrigerator Bottom Steel Plate Assembly', imageUrl: r2Url('products/bottom-steel-plate-assembly-1.jpg') },
       { title: 'Compressor Base Chassis Assembly', imageUrl: r2Url('products/refrigerator-chassis-assembly-1.jpg') },
       { title: 'Stamped Refrigerator Backplate', imageUrl: r2Url('products/rear-backplate-assembly-1.jpg') },
     ],

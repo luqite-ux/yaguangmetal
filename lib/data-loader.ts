@@ -182,7 +182,7 @@ const fetchTenantSettingsCached = unstable_cache(
       return defaults
     }
   },
-  ['yaguang-tenant-settings-v1'],
+  ['yaguang-tenant-settings-v2'],
   { revalidate: 60 },
 )
 
@@ -218,7 +218,7 @@ const fetchCategoriesCached = unstable_cache(
       return fallbackSeries
     }
   },
-  ['yaguang-categories-v1'],
+  ['yaguang-categories-v2'],
   { revalidate: 60 },
 )
 
@@ -302,7 +302,7 @@ const fetchProductsCached = unstable_cache(
       return fallbackProducts
     }
   },
-  ['yaguang-products-v1'],
+  ['yaguang-products-v2'],
   { revalidate: 60 },
 )
 
